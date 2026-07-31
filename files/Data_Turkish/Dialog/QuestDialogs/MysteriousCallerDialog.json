@@ -1,0 +1,135 @@
+{
+	"list" : 
+	[
+		{
+			"entries" : 
+			[
+				{
+					"audio" : "Dialog - Npc",
+					"lines" : 
+					[
+						{
+							"duration" : 4.0,
+							"sound" : "hubert_q01_02_01",
+							"text" : "Hey! Hey! Sen Wonk elemanısın, değil mi? Yıldızlara şükürler olsun ki geldin, bu robotlar etrafı darmadağın ediyor!"
+						}
+					],
+					"name" : "FirstEncounter",
+					"speaker" : "#{DIALOG_NAME_HUBERT}"
+				},
+				{
+					"audio" : "Dialog - Npc",
+					"lines" : 
+					[
+						{
+							"duration" : 4.0,
+							"sound" : "hubert_q01_03_01",
+							"text" : "Haydi Wonk adamı! Onlara patronun kim olduğunu göster!"
+						}
+					],
+					"name" : "Combat1",
+					"speaker" : "#{DIALOG_NAME_HUBERT}"
+				},
+				{
+					"audio" : "Dialog - Npc",
+					"lines" : 
+					[
+						{
+							"duration" : 4.0,
+							"sound" : "hubert_q01_03_02",
+							"text" : "Ez şu teneke kutularını!"
+						}
+					],
+					"name" : "Combat2",
+					"speaker" : "#{DIALOG_NAME_HUBERT}"
+				},
+				{
+					"audio" : "Dialog - Npc",
+					"lines" : 
+					[
+						{
+							"duration" : 4.0,
+							"sound" : "hubert_q01_04_01",
+							"text" : "Vay canına Wonk adamı, o robotlara günlerini gerçekten gösterdin!"
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "hubert_q01_04_02",
+							"text" : "Şikayet ettiğimden değil, merkez yönetiminin ne kadar meşgul olduğunu biliyorum."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "hubert_q01_04_03",
+							"text" : "Ama faturalarımı tam da bu yüzden ödüyorum, evet efendim. Hubert F. Armer, Wonk'un bu işi halledeceğini bilir!"
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "hubert_q01_04_04",
+							"text" : "Peki gezegen destek ekibinin geri kalanı nerede?"
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "hubert_q01_04_05",
+							"text" : "Bekle. Yani sadece sen misin? Hayır, bu olmaz. Bu hiç ama hiç olmaz."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "hubert_q01_04_06",
+							"text" : "Ben bir çiftçi ve bahçıvanım, savaşçı değilim. Tüm hayatımda hiç bu kadar cesur olmamıştım."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "hubert_q01_04_07",
+							"text" : "Ve diğer herkes... Şey, benden daha beter durumdalar. Bunun yaşanmaması gerekiyordu."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "hubert_q01_04_08",
+							"text" : "O robotları Wonk'tan satın aldığımızda hayatımızı kolaylaştıracaklarını sanıyorduk."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "hubert_q01_04_09",
+							"text" : "Ve öyle de yaptılar... Biz de daha fazlasını aldık. Tüm işleri onlara yaptırdık."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "hubert_q01_04_10",
+							"text" : "Sonra bir şeyler oldu ve... Şey, hepsi katil robotlara dönüştü."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "hubert_q01_04_11",
+							"text" : "Hiçbir uyarı da yapmadılar. Bir tanesi ot biçme makinesini doğrudan yüzüme doğru çalıştırdı. Yıldızlara şükür ki çiziksiz kurtuldum."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "hubert_q01_04_12",
+							"text" : "Biliyor musun, burada sadece sen olduğuna göre merak ediyordum. Teneke kutuları parçalama konusunda yetenekli görünüyorsun."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "hubert_q01_04_13",
+							"text" : "Eski çiftlik alanının orada bir grup Ot Robotu (Haybot) var. Zaman zaman çıkıp bize saldırıyorlar."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "hubert_q01_04_14",
+							"text" : "Gidip onları temizleyebilir misin? Eğer yaparsan sana çok minnettar kalırız."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "hubert_q01_04_15",
+							"text" : "Yapar mısın? Harika, bu kulağa müzik gibi geliyor! Onlardan kurtulduğunda bana haber ver."
+						}
+					],
+					"name" : "PostFight",
+					"speaker" : "#{DIALOG_NAME_HUBERT}"
+				}
+			],
+			"speaker" : "#{DIALOG_NAME_HUBERT}",
+			"title" : "Stranger in Need",
+			"uuid" : "f69bfef8-ab83-4896-9ad1-5ce883d6f8ac"
+		}
+	]
+}

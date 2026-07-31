@@ -1,0 +1,186 @@
+{
+	"list" : 
+	[
+		{
+			"entries" : 
+			[
+				{
+					"audio" : "Dialog - Npc",
+					"hideInLogbook" : true,
+					"lines" : 
+					[
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q07_04_07",
+							"text" : "Stop. Tossing me. Around. Ya clanker!"
+						}
+					],
+					"name" : "Jump",
+					"speaker" : "#{DIALOG_NAME_LORENZO}"
+				},
+				{
+					"audio" : "Dialog - Npc",
+					"hideInLogbook" : true,
+					"lines" : 
+					[
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_q07_04_09",
+							"text" : "The head! Get its friggin' head!"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_q07_04_11",
+							"text" : "The head! Bust its head open!"
+						}
+					],
+					"name" : "Downed",
+					"speaker" : "#{DIALOG_NAME_LORENZO}"
+				},
+				{
+					"audio" : "Dialog - Npc",
+					"hideInLogbook" : true,
+					"lines" : 
+					[
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_q07_04_05",
+							"text" : "Oh, you got it real mad now!"
+						}
+					],
+					"name" : "Volley",
+					"speaker" : "#{DIALOG_NAME_LORENZO}"
+				},
+				{
+					"audio" : "Dialog - Npc",
+					"hideInLogbook" : true,
+					"lines" : 
+					[
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_q07_04_12",
+							"text" : "He’s on the ropes. Get him!"
+						}
+					],
+					"name" : "FirstPhaseDone",
+					"speaker" : "#{DIALOG_NAME_LORENZO}"
+				},
+				{
+					"audio" : "Dialog - Npc",
+					"hideInLogbook" : true,
+					"lines" : 
+					[
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_q07_04_03",
+							"text" : "Choke on it, ya pile of scrap!"
+						}
+					],
+					"name" : "SecondPhaseDone",
+					"speaker" : "#{DIALOG_NAME_LORENZO}"
+				},
+				{
+					"audio" : "Dialog - Npc",
+					"hideInLogbook" : true,
+					"lines" : 
+					[
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_q07_04_01",
+							"text" : "Get me outta this hunk-a-junk!"
+						}
+					],
+					"name" : "MilleAdded_01",
+					"speaker" : "#{DIALOG_NAME_LORENZO}"
+				},
+				{
+					"audio" : "Dialog - Npc",
+					"hideInLogbook" : true,
+					"lines" : 
+					[
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_q07_04_02",
+							"text" : "Ah, lugnuts!"
+						}
+					],
+					"name" : "MilleAdded_02",
+					"speaker" : "#{DIALOG_NAME_LORENZO}"
+				},
+				{
+					"audio" : "Dialog - Npc",
+					"hideInLogbook" : true,
+					"lines" : 
+					[
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_q07_04_04",
+							"text" : "Aw no, there’s trash in my mouth! (followed by sounds of Lorenzo spitting )"
+						}
+					],
+					"name" : "MilleAdded_03",
+					"speaker" : "#{DIALOG_NAME_LORENZO}"
+				},
+				{
+					"audio" : "Dialog - Npc",
+					"hideInLogbook" : true,
+					"lines" : 
+					[
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_q07_04_06",
+							"text" : "Bet it felt that one!"
+						}
+					],
+					"name" : "MilleAdded_04",
+					"speaker" : "#{DIALOG_NAME_LORENZO}"
+				},
+				{
+					"audio" : "Dialog - Npc",
+					"hideInLogbook" : true,
+					"lines" : 
+					[
+						{
+							"duration" : 6.0,
+							"sound" : "lorenzo_q07_04_08",
+							"text" : "Whoo! Whack that clanker!"
+						}
+					],
+					"name" : "MilleAdded_05",
+					"speaker" : "#{DIALOG_NAME_LORENZO}"
+				},
+				{
+					"audio" : "Dialog - Npc",
+					"hideInLogbook" : true,
+					"lines" : 
+					[
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q07_04_10",
+							"text" : "Pow! Right in the noggin!"
+						}
+					],
+					"name" : "MilleAdded_06",
+					"speaker" : "#{DIALOG_NAME_LORENZO}"
+				},
+				{
+					"audio" : "Dialog - Npc",
+					"hideInLogbook" : true,
+					"lines" : 
+					[
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_q07_04_13",
+							"text" : "What are ya waiting for? Bust it up already!"
+						}
+					],
+					"name" : "MilleAdded_07",
+					"speaker" : "#{DIALOG_NAME_LORENZO}"
+				}
+			],
+			"speaker" : "#{DIALOG_NAME_LORENZO}",
+			"title" : "Trashbot Fight",
+			"uuid" : "e8db95b6-8701-428b-97d0-ac4583d3551b"
+		}
+	]
+}

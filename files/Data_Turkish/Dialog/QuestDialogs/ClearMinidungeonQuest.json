@@ -1,0 +1,122 @@
+{
+	"list" : 
+	[
+		{
+			"entries" : 
+			[
+				{
+					"audio" : "Dialog - NpcPhone",
+					"lines" : 
+					[
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_q03_01_01",
+							"text" : "I gotta tell ya, Wonk man, those tomatoes were a breath of fresh air."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "hubert_q03_01_02",
+							"text" : "Yes sireee, all red and juicey and big as a woc's head. Should last us a while."
+						},
+						{
+							"duration" : 5.0,
+							"sound" : "hubert_q03_01_03",
+							"text" : "By the way! That scrap gun you just received. I gotta warn ya… The crosshair’s bent and the launcher can barely send them spuds flyin’ but hey: it’s that or nothin'!"
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "hubert_q03_01_04",
+							"text" : "Now, I hate ta ask you for another thing after everythin' you done for everybody."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "hubert_q03_01_05",
+							"text" : "But it's sort of a...personal request, you understand. Not the kinda thing I could tell you over the phone."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "hubert_q03_01_06",
+							"text" : "If you could hop on by, I can fill you in. No pressure. You coming yet?"
+						},
+						{
+							"duration" : 8.0,
+							"sound" : "hubert_q03_01_07",
+							"text" : "No pressure of course. See you soon!"
+						}
+					],
+					"name" : "Delivery"
+				},
+				{
+					"audio" : "Dialog - Npc",
+					"lines" : 
+					[
+						{
+							"duration" : 4.0,
+							"sound" : "hubert_q03_02_01",
+							"text" : "There you are! So, there’s this one thing I gotta tell ya…"
+						},
+						{
+							"duration" : 6.0,
+							"sound" : "hubert_q03_02_02",
+							"text" : "See, I used to have this little um, personal retreat I’d use for… side stuff."
+						},
+						{
+							"duration" : 6.0,
+							"sound" : "hubert_q03_02_03",
+							"text" : "And by side stuff I mean growin’ non-Wonk regulated produce. For sellin’."
+						},
+						{
+							"duration" : 6.0,
+							"sound" : "hubert_q03_02_04",
+							"text" : "I know, I know. That's a user policy violation but it ain't like I was hurtin' anybody."
+						},
+						{
+							"duration" : 6.0,
+							"sound" : "hubert_q03_02_05",
+							"text" : "Thing is, I had to scramble outta there when the bots went cuckoo. Haven't been able to get to it since."
+						},
+						{
+							"duration" : 6.0,
+							"sound" : "hubert_q03_02_06",
+							"text" : "It should have gone on lockdown but some bots might've gotten trapped inside…"
+						},
+						{
+							"duration" : 6.0,
+							"sound" : "hubert_q03_02_07",
+							"text" : "If’n you could clear it out though, we could have some extra space for crops."
+						},
+						{
+							"duration" : 5.0,
+							"sound" : "hubert_q03_02_08",
+							"text" : "We could keep outta your hair that way. No more packin' tomatoes or nothin'."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "hubert_q03_02_09",
+							"text" : "An’ who knows? Maybe you’ll find some new things to grow, too!"
+						},
+						{
+							"duration" : 5.0,
+							"sound" : "hubert_q03_02_10",
+							"text" : "What's that? You'll do it? Thunderation, I knew we could count on ya!"
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "hubert_q03_02_11",
+							"text" : "Now here's the key. I only got the one, so don't lose it."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_q03_02_12",
+							"text" : "Be careful out there, you hear?"
+						}
+					],
+					"name" : "ClearMinidungeonRequestA"
+				}
+			],
+			"speaker" : "#{DIALOG_NAME_HUBERT}",
+			"title" : "Delving Deep",
+			"uuid" : "f485c36f-7e33-49fd-a4fb-5b6ddc0c3e8d"
+		}
+	]
+}

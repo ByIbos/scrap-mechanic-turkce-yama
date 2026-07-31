@@ -1,0 +1,331 @@
+<!-- TODO: Replace usages -->
+<Font name="HandbookTitle">
+</Font>
+<Font name="HandbookSubTitle">
+</Font>
+<Font name="HandbookSubTitleItalic">
+</Font>
+<Font name="HandbookPageCount">
+	<Data type="String" value="0123456789/"/>
+</Font>
+<Font name="HandbookDescriptionLarge">
+</Font>
+<Font name="HandbookDescriptionSmall">
+</Font>
+<Font name="HandbookInstructionLarge">
+</Font>
+<Font name="HandbookInstructionMedium">
+</Font>
+<Font name="HandbookInstructionSmall">
+</Font>
+<Font name="HandbookLogicDescription">
+</Font>
+<Font name="HandbookFAQQuestion">
+</Font>
+<Font name="HandbookFAQAnswer">
+</Font>
+
+<Font name="SM_Header">
+	<Data type="Override" value="Allow all"/>
+</Font>
+<Font name="SM_HeaderNarrow">
+	<Data type="Override" value="Allow all"/>
+</Font>
+<Font name="SM_HeaderSmall">
+	<Data type="Override" value="Allow all"/>
+</Font>
+<Font name="SM_HeaderSmallNarrow">
+	<Data type="Override" value="Allow all"/>
+</Font>
+<Font name="SM_ItemTitle">
+	<Data type="Override" value="Allow all"/>
+</Font>
+<Font name="SM_TextTiny">
+	<!-- item descriptions -->
+	<Data type="Override" value="Allow all"/>
+</Font>
+<Font name="SM_TextSmall">
+	<!-- chat messages -->
+	<Data type="Override" value="Allow all"/>
+</Font>
+<Font name="SM_Text">
+	<!-- popup messages -->
+	<Data type="Override" value="Allow all"/>
+</Font>
+<Font name="SM_UserName">
+	<Data type="Override" value="Allow all"/>
+</Font>
+<Font name="SM_SearchText">
+	<Data type="Override" value="Allow all"/>
+</Font>
+<Font name="SM_ToolTipText">
+	<Data type="Override" value="Allow all"/>
+</Font>
+<Font name="SM_ButtonSmallBold">
+	<Data type="Override" value="Allow all"/>
+</Font>
+<Font name="SM_ButtonSmall">
+	<Data type="Override" value="Allow all"/>
+</Font>
+<Font name="SM_ButtonLarge">
+	<Data type="Override" value="Allow all"/>
+</Font>
+<Font name="SM_ListItem">
+	<!-- Challenge names -->
+	<Data type="Override" value="Allow all"/>
+</Font>
+<Font name="SM_HeaderMedium">
+	<!-- Notification manager shape names -->
+	<Data type="Override" value="Allow all"/>
+</Font>
+<Font name="SM_HeaderLarge_Medium">
+	<Data type="String" value="PRODUCTION"/>
+	<Data type="String" value="MUSIC"/>
+	<Data type="String" value="VOICE ACTING"/>
+	<Data type="String" value="SPECIAL THANKS"/>
+
+	<!-- Popup manager predefined messages -->
+	<Data type="Tag" value="WARNING_TUNNELING_TITLE"/>
+	<Data type="Tag" value="ERRMSG_TITLE_FAILED_TO_LOAD_WORLD"/>
+	<Data type="Tag" value="ERRMSG_TITLE_CONNECTION_FAILED"/>
+	<Data type="Tag" value="ERRMSG_TITLE_CONNECTION_LOST"/>
+	<Data type="Tag" value="ERRMSG_TITLE_ERROR"/>
+	<Data type="Tag" value="ERRMSG_TITLE_WARNING"/>
+	<Data type="Tag" value="WARNING"/>
+
+	<!-- Ok messages -->
+	<Data type="Tag" value="ERRMSG_TITLE_ALERT"/>
+	<Data type="Tag" value="ERRMSG_TITLE_SORRY"/>
+
+	<!-- Loading bar messages -->
+	<Data type="Tag" value="STEAM_WORKSHOP_DOWNLOADING"/>
+	<Data type="Tag" value="STEAM_WORKSHOP_SHARING"/>
+	<Data type="Tag" value="STEAM_WORKSHOP_UPDATING"/>
+	<Data type="Tag" value="STEAM_WORKSHOP_UPLOADING"/>
+
+	<!-- Input messages -->
+	<Data type="Tag" value="CONTAINER_AMOUNT"/>
+	<Data type="Tag" value="CONTROLLER_TEXTSIGN_ENTER_TEXT"/>
+
+	<!-- YN Messages -->
+	<Data type="Tag" value="MENU_YN_MESSAGE_RESTORE_TITLE_1"/>
+	<Data type="Tag" value="MENU_YN_MESSAGE_RESTORE_TITLE_2"/>
+	<Data type="Tag" value="MENU_YN_TITLE_ARE_YOU_SURE"/>
+	<Data type="Tag" value="MENU_YN_MESSAGE_DELETE_BLUEPRINT"/>
+	<Data type="Tag" value="MENU_YN_TITLE_DELETE_GAME"/>
+	<Data type="Tag" value="MENU_INGAME_EXIT"/>
+	<Data type="Tag" value="CHALLENGE_RESTART"/>
+	<Data type="Tag" value="DELETE"/>
+
+	<!-- YNC Messages -->
+	<Data type="Tag" value="CHALLENGE_BUILDER_SAVE_BEFORE_EXIT"/>
+
+	<!-- Key actions -->
+	<Data type="Tag" value="MENU_OPTIONS_CONTROLS_MOVE_FORWARD"/>
+	<Data type="Tag" value="MENU_OPTIONS_CONTROLS_MOVE_BACKWARD"/>
+	<Data type="Tag" value="MENU_OPTIONS_CONTROLS_STRAFE_LEFT"/>
+	<Data type="Tag" value="MENU_OPTIONS_CONTROLS_STRAFE_RIGHT"/>
+	<Data type="Tag" value="MENU_OPTIONS_CONTROLS_JUMP"/>
+	<Data type="Tag" value="MENU_OPTIONS_CONTROLS_CRAWL"/>
+	<Data type="Tag" value="MENU_OPTIONS_CONTROLS_SPRINT"/>
+	<Data type="Tag" value="MENU_OPTIONS_CONTROLS_USE"/>
+	<Data type="Tag" value="MENU_OPTIONS_CONTROLS_INVENTORY"/>
+	<Data type="Tag" value="MENU_OPTIONS_CONTROLS_SECONDARY"/>
+	<Data type="Tag" value="MENU_OPTIONS_CONTROLS_PRIMARY"/>
+	<Data type="Tag" value="MENU_OPTIONS_CONTROLS_ROTATION_NEXT"/>
+	<Data type="Tag" value="MENU_OPTIONS_CONTROLS_ROTATION_PREVIOUS"/>
+	<Data type="Tag" value="MENU_OPTIONS_CONTROLS_LIFT_UP"/>
+	<Data type="Tag" value="MENU_OPTIONS_CONTROLS_LIFT_DOWN"/>
+	<Data type="Tag" value="MENU_OPTIONS_CONTROLS_HOTBAR_NEXT"/>
+	<Data type="Tag" value="MENU_OPTIONS_CONTROLS_HOTBAR_PREVIOUS"/>
+	<Data type="Tag" value="MENU_OPTIONS_CONTROLS_HOTBAR_ITEM_1"/>
+	<Data type="Tag" value="MENU_OPTIONS_CONTROLS_HOTBAR_ITEM_2"/>
+	<Data type="Tag" value="MENU_OPTIONS_CONTROLS_HOTBAR_ITEM_3"/>
+	<Data type="Tag" value="MENU_OPTIONS_CONTROLS_HOTBAR_ITEM_4"/>
+	<Data type="Tag" value="MENU_OPTIONS_CONTROLS_HOTBAR_ITEM_5"/>
+	<Data type="Tag" value="MENU_OPTIONS_CONTROLS_HOTBAR_ITEM_6"/>
+	<Data type="Tag" value="MENU_OPTIONS_CONTROLS_HOTBAR_ITEM_7"/>
+	<Data type="Tag" value="MENU_OPTIONS_CONTROLS_HOTBAR_ITEM_8"/>
+	<Data type="Tag" value="MENU_OPTIONS_CONTROLS_HOTBAR_ITEM_9"/>
+	<Data type="Tag" value="MENU_OPTIONS_CONTROLS_HOTBAR_ITEM_10"/>
+	<Data type="Tag" value="MENU_OPTIONS_CONTROLS_HOTBAR_NEXT_PAGE"/>
+	<Data type="Tag" value="MENU_OPTIONS_CONTROLS_HOTBAR_PREVIOUS_PAGE"/>
+	<Data type="Tag" value="MENU_OPTIONS_CONTROLS_HOTBAR_SELECT_1"/>
+	<Data type="Tag" value="MENU_OPTIONS_CONTROLS_HOTBAR_SELECT_2"/>
+	<Data type="Tag" value="MENU_OPTIONS_CONTROLS_HOTBAR_SELECT_3"/>
+	<Data type="Tag" value="MENU_OPTIONS_CONTROLS_RESET"/>
+	<Data type="Tag" value="MENU_OPTIONS_CONTROLS_ZOOM_IN"/>
+	<Data type="Tag" value="MENU_OPTIONS_CONTROLS_ZOOM_OUT"/>
+	<Data type="Tag" value="MENU_OPTIONS_CONTROLS_CHAT"/>
+	<Data type="Tag" value="MENU_OPTIONS_CONTROLS_HANDBOOK"/>
+	<Data type="Tag" value="MENU_OPTIONS_CONTROLS_LOGBOOK"/>
+	<Data type="Tag" value="MENU_OPTIONS_CONTROLS_CANCEL"/>
+	<Data type="Tag" value="MENU_OPTIONS_CONTROLS_TINKER"/>
+	<Data type="Tag" value="MENU_OPTIONS_CONTROLS_FORCE_BUILD"/>
+
+	<!-- Notification text -->
+	<Data type="Tag" value="QUEST_CLEARRUINS_TITLE"/>
+	<Data type="Tag" value="QUEST_DELIVERVEGETABLES_TITLE"/>
+	<Data type="Tag" value="INFO_PANEL_TITLE"/>
+	<Data type="Tag" value="SCHEMATICBOT_TITLE"/>
+</Font>
+<Font name="SM_Button">
+	<Data type="Tag" value="MENU_YN_CANCEL"/>
+	<Data type="Tag" value="CRAFT"/>
+	<Data type="Tag" value="GARAGE_DISASSEMBLE"/>
+	<Data type="Tag" value="GARAGE_LOAD"/>
+	<Data type="Tag" value="HANDBOOK_TAB_BASICS"/>
+	<Data type="Tag" value="HANDBOOK_TAB_TIPS"/>
+	<Data type="Tag" value="MENU_YN_NO"/>
+	<Data type="Tag" value="MENU_YN_OK"/>
+	<Data type="Tag" value="MENU_YN_YES"/>
+	<Data type="Tag" value="SCHEMATICBOT_SCAN"/>
+	<Data type="Tag" value="UNLOCK"/>
+</Font>
+<Font name="SM_ButtonTiny">
+	<Data type="Override" value="Allow all"/>
+</Font>
+<Font name="SM_TextLabel">
+	<!-- mod box: mod name, creator name -->
+	<Data type="Override" value="Allow all"/>
+</Font>
+<Font name="SM_LabelTiny">
+	<!-- editor font -->
+	<Data type="Override" value="Allow all"/>
+</Font>
+<Font name="SM_TextLarge">
+	<Data type="Override" value="Allow all"/>
+</Font>
+<Font name="SM_HeaderXLarge_Wide">
+	<Data type="String" value="CREDITS"/>
+	<Data type="String" value="Q"/>
+</Font>
+<Font name="SM_LabelMini">
+	<Data type="String" value="0123456789"/>
+	<Data type="Tag" value="HIDEOUT_RECEIVE"/>
+	<Data type="Tag" value="HIDEOUT_TRADE"/>
+</Font>
+<Font name="SM_SliderLabel">
+	<Data type="String" value="0123456789"/>
+	<Data type="Tag" value="SLIDER_MIN"/>
+	<Data type="Tag" value="BALANCED_CAPS"/>
+	<Data type="Tag" value="SLIDER_LIMIT"/>
+</Font>
+<Font name="SM_NumberMini">
+	<Data type="String" value="0123456789*x"/>
+</Font>
+<Font name="SM_NumberTiny">
+	<Data type="String" value="0123456789*x"/>
+</Font>
+<Font name="SM_HotbarBinding">
+	<!-- key bindings -->
+	<Data type="Override" value="Allow all"/>
+</Font>
+<Font name="X_Hud_ItemStack">
+	<Data type="String" value="0123456789"/>
+</Font>
+<Font name="X_Hud_PlayerName">
+	<Data type="Override" value="Allow all"/>
+</Font>
+<Font name="X_Hud_Interaction">
+	<!-- interaction texts, key bindings -->
+	<Data type="Override" value="Allow all"/>
+</Font>
+<Font name="X_Hud_Alert">
+	<!-- interaction texts, key bindings -->
+	<Data type="Override" value="Allow all"/>
+</Font>
+<Font name="SM_IntlText">
+	<Data type="Override" value="Allow all"/>
+</Font>
+<Font name="SM_Digital">
+	<Data type="String" value="0123456789:"/>
+</Font>
+<Font name="SM_Digital_Alarm">
+	<Data type="String" value="0123456789:"/>
+</Font>
+<Font name="SM_TechNumbers">
+	<Data type="String" value="0123456789"/>
+</Font>
+<Font name="SM_DisplayNumbers">
+	<Data type="String" value="ab0123456789.,+-swAt"/>
+</Font>
+<Font name="SM_DisplayNumbersBig">
+	<Data type="String" value="ab0123456789.,+-swAt"/>
+</Font>
+<Font name="SM_Language_Latin">
+	<Data type="Tag" value="MENU_OPTIONS_DISPLAY_LANGUAGE_NATIVE_BRAZILIAN"/>
+	<Data type="Tag" value="MENU_OPTIONS_DISPLAY_LANGUAGE_NATIVE_ENGLISH"/>
+	<Data type="Tag" value="MENU_OPTIONS_DISPLAY_LANGUAGE_NATIVE_FRENCH"/>
+	<Data type="Tag" value="MENU_OPTIONS_DISPLAY_LANGUAGE_NATIVE_GERMAN"/>
+	<Data type="Tag" value="MENU_OPTIONS_DISPLAY_LANGUAGE_NATIVE_ITALIAN"/>
+	<Data type="Tag" value="MENU_OPTIONS_DISPLAY_LANGUAGE_NATIVE_POLISH"/>
+	<Data type="Tag" value="MENU_OPTIONS_DISPLAY_LANGUAGE_NATIVE_SPANISH"/>
+	<Data type="Tag" value="MENU_OPTIONS_DISPLAY_LANGUAGE_NATIVE_TURKISH"/>
+</Font>
+<Font name="SM_Language_Cyrillic">
+	<Data type="Tag" value="MENU_OPTIONS_DISPLAY_LANGUAGE_NATIVE_RUSSIAN"/>
+</Font>
+<Font name="SM_Language_Japanese">
+	<Data type="Tag" value="MENU_OPTIONS_DISPLAY_LANGUAGE_NATIVE_JAPANESE"/>
+</Font>
+<Font name="SM_Language_Korean">
+	<Data type="Tag" value="MENU_OPTIONS_DISPLAY_LANGUAGE_NATIVE_KOREAN"/>
+</Font>
+<Font name="SM_Language_Chinese">
+	<Data type="Tag" value="MENU_OPTIONS_DISPLAY_LANGUAGE_NATIVE_CHINESE"/>
+</Font>
+<Font name="SM_HeaderLarge_Wide">
+	<Data type="Tag" value="WONKSTORE_TITLE"/>
+	<Data type="Tag" value="CONTROLLER_ENGINE_GAS_TITLE"/>
+	<Data type="Tag" value="CONTROLLER_ENGINE_ELECTRIC_TITLE"/>
+	<Data type="Tag" value="CONTAINER_TITLE_REFINERY"/>
+	<Data type="Tag" value="ASSEMBLE_CREATION"/>
+	<Data type="Tag" value="HIDEOUT_TITLE"/>
+	<Data type="Tag" value="INTERACTABLE_BEARINGMODE_TITLE"/>
+	<Data type="Tag" value="INTERACTABLE_TEXTSIGN_TITLE"/>
+	<Data type="Tag" value="INVENTORY_TITLE"/>
+	<Data type="Tag" value="MININGHUB_DISPENSER_TITLE_2"/>
+	<Data type="Tag" value="REACTOR_TITLE"/>
+	<Data type="Tag" value="SEAT_UPGRADE_TITLE"/>
+	<Data type="Tag" value="TURRET_SEAT_UPGRADE_TITLE"/>
+	<Data type="Tag" value="CHEST_TITLE_LOST_ITEMS"/>
+</Font>
+<Font name="SM_LabelMini">
+	<Data type="Tag" value="WONKSTORE_CREDITS"/>
+</Font>
+<Font name="SM_GameName">
+	<Data type="Tag" value="DIALOG_NAME_FARMER"/>
+</Font>
+<Font name="SM_HeaderTiny">
+	<Data type="Tag" value="CONNECTIONS"/>
+	<Data type="Tag" value="CONTROLLER_UPGRADE"/>
+	<Data type="Tag" value="DESCRIPTION_CAPS"/>
+	<Data type="Tag" value="HIDEOUT_TRADING"/>
+	<Data type="Tag" value="INTERACTABLE_BEARINGMODE_DIFFERENTIAL_STEERING"/>
+	<Data type="Tag" value="INTERACTABLE_BEARINGMODE_LEFT"/>
+	<Data type="Tag" value="INTERACTABLE_BEARINGMODE_RIGHT"/>
+	<Data type="Tag" value="INTERACTABLE_BEARINGMODE_STANDARD"/>
+	<Data type="Tag" value="INTERACTABLE_TEXTSIGN_EXAMPLE"/>
+	<Data type="Tag" value="LOGBOOK_ACTIVE_QUESTS"/>
+	<Data type="Tag" value="LOGBOOK_BEACONS"/>
+	<Data type="Tag" value="LOGBOOK_COMPLETED_QUESTS"/>
+	<Data type="Tag" value="LOGBOOK_DAYS"/>
+	<Data type="Tag" value="LOGBOOK_DIALOG"/>
+	<Data type="Tag" value="LOGBOOK_GARAGE"/>
+	<Data type="Tag" value="LOGBOOK_ITEMS"/>
+	<Data type="Tag" value="LOGBOOK_TIME"/>
+	<Data type="Tag" value="MATERIAL"/>
+	<Data type="Tag" value="OXYGEN"/>
+	<Data type="Tag" value="POWER"/>
+	<Data type="Tag" value="RAID"/>
+	<Data type="Tag" value="RESPONSE"/>
+	<Data type="Tag" value="SETTINGS"/>
+	<Data type="Tag" value="WARNING"/>
+</Font>
+<Font name="SM_SubHeader">
+	<Data type="Tag" value="LEVEL"/>
+</Font>
+<Font name="SM_TabSmall">
+	<Data type="Tag" value="SCHEMATICBOT_DIRECTIONS"/>
+</Font>

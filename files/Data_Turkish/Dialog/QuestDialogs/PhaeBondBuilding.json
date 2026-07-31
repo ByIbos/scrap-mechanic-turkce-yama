@@ -1,0 +1,299 @@
+{
+	"list" : 
+	[
+		{
+			"entries" : 
+			[
+				{
+					"audio" : "Dialog - NpcPhone",
+					"lines" : 
+					[
+						{
+							"duration" : 3.0,
+							"sound" : "phae_bb09_01",
+							"text" : "What’s up, dynamo? I didn’t mean to pry but…"
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "phae_bb09_02",
+							"text" : "I saw your personnel file, when I was going over the transmission logs."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "phae_bb09_03",
+							"text" : "First planetary job, huh? And you get sent to this?"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "phae_bb09_04",
+							"text" : "Talk about rough."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "phae_bb09_05",
+							"text" : "My first job was in an asteroid mining field. Talk about textbook…"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "phae_bb09_06",
+							"text" : "All I did was clean solar panels, maintain comms dishes…"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "phae_bb09_07",
+							"text" : "I remember thinking ‘I just wish something would happen.’"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "phae_bb09_08",
+							"text" : "Careful what you wish for, huh?"
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "phae_bb09_09",
+							"text" : "The important thing is…you got thrown into the water. Had to sink or swim."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "phae_bb09_10",
+							"text" : "But you flew, dynamo. You flew."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "phae_bb09_11",
+							"text" : "So, whenever you feel sad or exhausted…"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "phae_bb09_12",
+							"text" : "Just think about how far you've come. It's been a long way."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "phae_bb09_13",
+							"text" : "But you pulled through."
+						},
+						{
+							"duration" : 2.0,
+							"sound" : "phae_bb09_14",
+							"text" : "Good luck, dynamo."
+						}
+
+					],
+					"name" : "phae_bondbuilder1",
+					"speaker" : "#{DIALOG_NAME_PHAE}"
+				}
+			],
+			"hideInLogbook" : true,
+			"speaker" : "#{DIALOG_NAME_PHAE}",
+			"title" : "Phae Bond Builder 1",
+			"uuid" : "9b83e2ff-0d53-4c8e-b646-085ee9faa6bf"
+		},
+		{
+			"entries" : 
+			[
+				{
+					"audio" : "Dialog - NpcPhone",
+					"lines" : 
+					[
+						{
+							"duration" : 4.0,
+							"sound" : "phae_bb10_01",
+							"text" : "Hey dynamo, you know what I was thinking about all that time we were locked down there?"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "phae_bb10_02",
+							"text" : "Where I'd go, when we got out. After we settled Wonk, anyway."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "phae_bb10_03",
+							"text" : "There’s this place, out in the Eagle Nebula, called the Pillars of Creation."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "phae_bb10_04",
+							"text" : "They’re these gas columns stretching for light years."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "phae_bb10_05",
+							"text" : "Like they’re holding up the universe."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "phae_bb10_06",
+							"text" : "They’re so far away, Wonk hasn’t even gotten to ‘em. Nobody has."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "phae_bb10_07",
+							"text" : "It’s pristine, like the day they were made. No people, no clankers…"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "phae_bb10_08",
+							"text" : "No Wonk signs blaring in the dark."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "phae_bb10_09",
+							"text" : "It’d just be me and the universe, quiet as can be."
+						},
+						{
+							"duration" : 2.0,
+							"sound" : "phae_bb10_10",
+							"text" : "Ain’t that nice."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "phae_bb10_11",
+							"text" : "*sigh*"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "phae_bb10_12",
+							"text" : "Just something to think about. Keeps me sane."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "phae_bb10_13",
+							"text" : "You should go somewhere nice too. I think you earned it."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "phae_bb10_14",
+							"text" : "Alright. Back to work for me. Keep it up, dynamo!"
+						}
+
+					],
+					"name" : "phae_bondbuilder2",
+					"speaker" : "#{DIALOG_NAME_PHAE}"
+				}
+			],
+			"hideInLogbook" : true,
+			"speaker" : "#{DIALOG_NAME_PHAE}",
+			"title" : "Phae Bond Builder 2",
+			"uuid" : "266895d1-df7d-4cb3-ba9a-f2cf71e19bde"
+		},
+		{
+			"entries" : 
+			[
+				{
+					"audio" : "Dialog - NpcPhone",
+					"lines" : 
+					[
+						{
+							"duration" : 3.0,
+							"sound" : "phae_bb11_01",
+							"text" : "You know, Wonk wasn’t even my first job."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "phae_bb11_02",
+							"text" : "I used to work with Goormet Food Station, as a cook."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "phae_bb11_03",
+							"text" : "Of course, they called us ‘smart chefs.’ So I thought I was that too."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "phae_bb11_04",
+							"text" : "On account of how we just pressed a bunch of buttons and food came out."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "phae_bb11_05",
+							"text" : "But I did my best. I really did. Told everyone how proud of it I was."
+						},
+						{
+							"duration" : 5.0,
+							"sound" : "phae_bb11_06",
+							"text" : "I was in charge of the Spagootti. This pasta ball that plopped right into the boiler."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "phae_bb11_07",
+							"text" : "I did that for six months before I suggested, maybe we could use a mold?"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "phae_bb11_08",
+							"text" : "Make ‘em look like dinosaurs or wocs or something."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "phae_bb11_09",
+							"text" : "Fired on the spot. ‘Doesn’t follow company policy’ they said."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "phae_bb11_10",
+							"text" : "Worked in construction after that. Then landscaping. Then marketing, somehow."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "phae_bb11_11",
+							"text" : "Every single time, I’d make a suggestion or I’d try somethin’ different…"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "phae_bb11_12",
+							"text" : "BOOM, out the door, don’t let it hit you on the way out."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "phae_bb11_13",
+							"text" : "So I tried Wonk. They told me I could work anywhere, be my own boss."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "phae_bb11_14",
+							"text" : "Didn’t have to see people, unless I wanted to."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "phae_bb11_15",
+							"text" : "All that mattered was gettin’ the job done."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "phae_bb11_16",
+							"text" : "And I was happy, for a while. I really was. It was everythin’ to me."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "phae_bb11_17",
+							"text" : "I got so caught up in it, I didn’t even see the shady stuff happenin’."
+						},
+						{
+							"duration" : 5.0,
+							"sound" : "phae_bb11_18",
+							"text" : "Because I had a job. And a job, they’d told me, was everything. It was who I was."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "phae_bb11_19",
+							"text" : "Until it wasn’t. And now…now I guess I can just be me."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "phae_bb11_20",
+							"text" : "So…be you, dynamo. Okay? Just be you."
+						}
+
+					],
+					"name" : "phae_bondbuilder3",
+					"speaker" : "#{DIALOG_NAME_PHAE}"
+				}
+			],
+			"hideInLogbook" : true,
+			"speaker" : "#{DIALOG_NAME_PHAE}",
+			"title" : "Phae Bond Builder 3",
+			"uuid" : "e3464f65-f0e9-46b8-b584-ac73034bcd5f"
+		}
+	]
+}

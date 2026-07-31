@@ -1,0 +1,68 @@
+{
+	"list" : 
+	[
+		{
+			"entries" : 
+			[
+				{
+					"audio" : "Dialog - Npc",
+					"lines" : 
+					[
+						{
+							"animation" : "emote_wave",
+							"duration" : 3.0,
+							"sound" : "lorenzo_bi01_01",
+							"text" : "Ayyy, there’s my favorite Mechanic!"
+						}
+					],
+					"name" : "lorenzo_bark_01",
+					"speaker" : "#{DIALOG_NAME_LORENZO}"
+				},
+				{
+					"audio" : "Dialog - Npc",
+					"lines" : 
+					[
+						{
+							"animation" : "emote_doublethumbup",
+							"duration" : 2.0,
+							"sound" : "lorenzo_bi01_02",
+							"text" : "Looking good, hotshot!" 
+						}
+					],
+					"name" : "lorenzo_bark_02",
+					"speaker" : "#{DIALOG_NAME_LORENZO}"
+				},
+				{
+					"audio" : "Dialog - Npc",
+					"lines" : 
+					[
+						{
+							"duration" : 2.0,
+							"sound" : "lorenzo_bi01_03",
+							"text" : "You good, Mechanic?" 
+						}
+					],
+					"name" : "lorenzo_bark_03",
+					"speaker" : "#{DIALOG_NAME_LORENZO}"
+				},
+				{
+					"audio" : "Dialog - Npc",
+					"lines" : 
+					[
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_bi01_04",
+							"text" : "Look who decided to show up! Ah, the Scrap Mechanic." 
+						}
+					],
+					"name" : "lorenzo_bark_04",
+					"speaker" : "#{DIALOG_NAME_LORENZO}"
+				}
+			],
+			"hideInLogbook" : true,
+			"speaker" : "#{DIALOG_NAME_LORENZO}",
+			"title" : "Barks Lorenzo",
+			"uuid" : "86cf1646-a7e3-4882-81b0-6700565e5942"
+		}
+	]
+}

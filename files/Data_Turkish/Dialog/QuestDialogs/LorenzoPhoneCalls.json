@@ -1,0 +1,363 @@
+{
+	"list" : 
+	[
+		{
+			"entries" : 
+			[
+				{
+					"audio" : "Dialog - NpcPhone",
+					"lines" : 
+					[
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_c01_01_01",
+							"text" : "Ey, hotshot! It’s your pal, Lorenzo!"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_c01_01_02",
+							"text" : "I see that lil woc’s still tailing you, huh?"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_c01_01_03",
+							"text" : "Reminds me of this pooch I had back when I was a kid."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_c01_01_04",
+							"text" : "Lil’ Maltese I called Lucky. He had that thing about him."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_c01_01_05",
+							"text" : "Made everything turn out just right, you know? "
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_c01_01_06",
+							"text" : "Or at least it seemed like it."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_c01_01_07",
+							"text" : "He’d stick with me all day so I taught him to make himself useful, you dig?"
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_c01_01_08",
+							"text" : "Got him to hold my glowstick in his mouth so I could see in the dark."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_c01_01_09",
+							"text" : "Most precious thing you ever done seen. Useful, too."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_c01_01_10",
+							"text" : "Man, I miss that dog."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_c01_01_11",
+							"text" : "Anyway, think about it, okay? Lorenzo…out."
+						}
+					],
+					"name" : "lorenzo_babywoc",
+					"speaker" : "#{DIALOG_NAME_LORENZO}"
+				}
+			],
+			"hideInLogbook" : true,
+			"speaker" : "#{DIALOG_NAME_LORENZO}",
+			"title" : "Lorenzo Baby Woc",
+			"uuid" : "ee38e94e-700c-48f6-96f3-49f5a9c94341"
+		},
+		{
+			"entries" : 
+			[
+				{
+					"audio" : "Dialog - NpcPhone",
+					"lines" : 
+					[
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_c02_01_01",
+							"text" : "*whistles* Mama mia, hotshot, you’re loaded."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_c02_01_02",
+							"text" : "What? You don’t know what those are?"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_c02_01_03",
+							"text" : "Aw, no, hotshot. That won’t do, no."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_c02_01_04",
+							"text" : "You’re telling me you’ve been hauling these rocks just ‘cause they’re shiny?"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_c02_01_05",
+							"text" : "You’re sitting on some primo gem right there, brother."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_c02_01_06",
+							"text" : "I mean, it’s useless otherwise, but rich weirdos?"
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_c02_01_07",
+							"text" : "They would pay a fortune for that kinda stuff back home."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_c02_01_08",
+							"text" : "I say you sell ‘em now. Make bank. Go back home and live large."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_c02_01_09",
+							"text" : "Just don’t break ‘em, okay. Ain’t no refunds in space."
+						},
+						{
+							"duration" : 2.0,
+							"sound" : "lorenzo_q15_02_11",
+							"text" : "Lorenzo out."
+						}
+					],
+					"name" : "lorenzo_artifacts",
+					"speaker" : "#{DIALOG_NAME_LORENZO}"
+				}
+			],
+			"hideInLogbook" : true,
+			"speaker" : "#{DIALOG_NAME_LORENZO}",
+			"title" : "Lorenzo Artifacts",
+			"uuid" : "78bcf76e-fa46-4938-85a7-bdd956f35bbe"
+		},
+		{
+			"entries" : 
+			[
+				{
+					"audio" : "Dialog - NpcPhone",
+					"lines" : 
+					[
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_bc01_01_01",
+							"text" : "You know, I don’t like to nag, I’m not that kinda guy."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_bc01_01_02",
+							"text" : "But used to be, a Mechanic would make things, you know what I’m sayin'?"
+						},
+						{
+							"duration" : 6.0,
+							"sound" : "lorenzo_bc01_01_03",
+							"text" : "He’d follow the rules, put his heart into it. Used to be, you’d tell someone to make a car and they’d make a car."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_bc01_01_04",
+							"text" : "They wouldn’t stack a suspension on a bearing between two blocks and call it a day!"
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_bc01_01_05",
+							"text" : "You seen that new stuff these youngsters keep piling up all over the place?"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_bc01_01_06",
+							"text" : "Hunks a’ junk running on suspension glitches!"
+						},
+						{
+							"duration" : 5.0,
+							"sound" : "lorenzo_bc01_01_07",
+							"text" : "You try that back in my day and...ah, who am I kidding; I’d have done that too, if I could get away with it."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_bc01_01_08",
+							"text" : "Anyways, best of luck out there. Lorenzo out."
+						}
+
+					],
+					"name" : "lorenzo_bonus_1",
+					"speaker" : "#{DIALOG_NAME_LORENZO}"
+				}
+			],
+			"hideInLogbook" : true,
+			"speaker" : "#{DIALOG_NAME_LORENZO}",
+			"title" : "Lorenzo Bonus Call 1",
+			"uuid" : "da693138-f62b-40c6-84fb-a1809534d272"
+		},
+		{
+			"entries" : 
+			[
+				{
+					"audio" : "Dialog - NpcPhone",
+					"lines" : 
+					[
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_bc02_01_01",
+							"text" : "Wanna know what I’m missing? People. Used to be, I couldn’t stand ‘em."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_bc02_01_02",
+							"text" : "Thought my wife nagging and my kids screaming was the worst thing in the world."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_bc02_01_03",
+							"text" : "You know what you deserve? I’d tell myself. A nice place away from everybody."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_bc02_01_04",
+							"text" : "Quiet and lonely and green as far as the eye can see."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_bc02_01_05",
+							"text" : "Careful what you wish for, am I right?"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_bc02_01_06",
+							"text" : "Then again, I coulda done without all the killer clankers."
+						},
+						{
+							"duration" : 2.0,
+							"sound" : "lorenzo_bc02_01_07",
+							"text" : "Anyway, Lorenzo out."
+						}
+					],
+					"name" : "lorenzo_bonus_2",
+					"speaker" : "#{DIALOG_NAME_LORENZO}"
+				}
+			],
+			"hideInLogbook" : true,
+			"speaker" : "#{DIALOG_NAME_LORENZO}",
+			"title" : "Lorenzo Bonus Call 2",
+			"uuid" : "c36c6fc1-04e4-4375-98be-bf2f9c3cc940"
+		},
+		{
+			"entries" : 
+			[
+				{
+					"audio" : "Dialog - NpcPhone",
+					"lines" : 
+					[
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_bc03_01_01",
+							"text" : "I need you to listen reeeal close, okay? There’s something out there."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_bc03_01_02",
+							"text" : "I don’t know if it’s one a’ those crazy clankers or something that Wonk let loose."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_bc03_01_03",
+							"text" : "But I hear it stomping at night, all over the place, fiddling with my stuff."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_bc03_01_04",
+							"text" : "It’s gone by the time I wake up, but I know what I heard damn it!"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_bc03_01_05",
+							"text" : "My gramps said that’s what gremlins sound like. You know: those tiny, hairy little saboteurs that break down spaceships?"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_bc03_01_06",
+							"text" : "They… I can hear the little lugnut right now. I’m gonna get it."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_bc03_01_07",
+							"text" : "ALL RIGHT YA STUMPY LITTLE GOBLIN. LORENZO’S COMING FOR YA!"
+						}
+					],
+					"name" : "lorenzo_bonus_3",
+					"speaker" : "#{DIALOG_NAME_LORENZO}"
+				}
+			],
+			"hideInLogbook" : true,
+			"speaker" : "#{DIALOG_NAME_LORENZO}",
+			"title" : "Lorenzo Bonus Call 3",
+			"uuid" : "c9c7f367-569b-4faa-8a67-88c40e9acaa5"
+		},
+		{
+			"entries" : 
+			[
+				{
+					"audio" : "Dialog - NpcPhone",
+					"lines" : 
+					[
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_bc04_01_01",
+							"text" : "So uh, turns out, weren’t no gremlin. Just some woc."
+						},
+						{
+							"duration" : 5.0,
+							"sound" : "lorenzo_bc04_01_02",
+							"text" : "Nearly bashed his udders in with my wrench. All because it was chewin' at my wirin'!"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_bc04_01_03",
+							"text" : "And here I thought he was a gremlin! Can you believe that?"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_bc04_01_04",
+							"text" : "Me, a grown man, believing in gremlins. How stupid is-"
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_bc04_01_05",
+							"text" : "*Banging noises*"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_bc04_01_06",
+							"text" : "sufferin’ sprockets you stupid woc, why can’t you-"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_bc04_01_07",
+							"text" : "*Louder banging*"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_bc04_01_08",
+							"text" : "I’m gonna have to call you back, hotshot!"
+						}
+					],
+					"name" : "lorenzo_bonus_4",
+					"speaker" : "#{DIALOG_NAME_LORENZO}"
+				}
+			],
+			"hideInLogbook" : true,
+			"speaker" : "#{DIALOG_NAME_LORENZO}",
+			"title" : "Lorenzo Bonus Call 4",
+			"uuid" : "57af0a9f-343b-45bd-bc99-face6d77e536"
+		}
+	]
+}

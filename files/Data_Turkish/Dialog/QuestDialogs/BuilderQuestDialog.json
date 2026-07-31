@@ -1,0 +1,758 @@
+{
+	"list" : 
+	[
+		{
+			"entries" : 
+			[
+				{
+					"lines" : 
+					[
+						{
+							"animation" : "talk",
+							"duration" : 4.0,
+							"text" : "Sufferin’ stars, I set the forest on fire tryin' to start my jetpack."
+						},
+						{
+							"duration" : 4.0,
+							"text" : "If I had a catapult, I could get myself out of this mess!"
+						}
+					],
+					"name" : "StartQuest"
+				},
+				{
+					"lines" : 
+					[
+						{
+							"animation" : "talk",
+							"duration" : 4.0,
+							"text" : "Ah, she's a beauty! Here: a reward for a job well done."
+						},
+						{
+							"duration" : 4.0,
+							"text" : "Just gotta tweak it a little first. Hm, this'll take a while..."
+						}
+					],
+					"name" : "FinishQuest"
+				}
+			],
+			"hideInLogbook" : true,
+			"speaker" : "#{DIALOG_NAME_BUILDERQUEST_SCRAPPER}",
+			"title" : "BuilderQuest Catapult",
+			"uuid" : "018f3aec-883d-4774-ad27-d199d199e0b9"
+		},
+		{
+			"entries" : 
+			[
+				{
+					"lines" : 
+					[
+						{
+							"animation" : "talk",
+							"duration" : 4.0,
+							"text" : "Dag nabbit, I went and got myself caught in this cage."
+						},
+						{
+							"duration" : 4.0,
+							"text" : " I gotta get myself out. Get me a crowbar, will you?"
+						}
+					],
+					"name" : "StartQuest"
+				},
+				{
+					"lines" : 
+					[
+						{
+							"animation" : "talk",
+							"duration" : 4.0,
+							"text" : "Glory be! Now that's a crowbar. Here: something for your trouble."
+						},
+						{
+							"duration" : 4.0,
+							"text" : " Dang it, this is way too big to handle! Back to the drawin' board…"
+						}
+					],
+					"name" : "FinishQuest"
+				}
+			],
+			"hideInLogbook" : true,
+			"speaker" : "#{QUEST_CROWBAR_CHARACTER}",
+			"title" : "BuilderQuest Crowbar",
+			"uuid" : "8edddcc1-65e0-4959-81fc-23f01a02f7e2"
+		},
+		{
+			"entries" : 
+			[
+				{
+					"lines" : 
+					[
+						{
+							"animation" : "talk",
+							"duration" : 4.0,
+							"text" : "You’re that Mechanic, right? Them dang bots been ruinin' my stuff."
+						},
+						{
+							"duration" : 4.0,
+							"text" : "Say, could you get me a sledgehammer? I'll make it worth your while..."
+						}
+					],
+					"name" : "StartQuest"
+				},
+				{
+					"lines" : 
+					[
+						{
+							"animation" : "talk",
+							"duration" : 4.0,
+							"text" : "Haha! Them clankers are scrap, I tell ya! Um, hold on..."
+						},
+						{
+							"duration" : 4.0,
+							"text" : "I can't lift this. Dang. Guess it's time I started working out."
+						}
+					],
+					"name" : "FinishQuest"
+				}
+			],
+			"hideInLogbook" : true,
+			"speaker" : "#{QUEST_SLEDGEHAMMER_CHARACTER}",
+			"title" : "BuilderQuest Sledgehammer",
+			"uuid" : "d2899ab9-237c-41d2-8287-a7b93c842af8"
+		},
+		{
+			"entries" : 
+			[
+				{
+					"lines" : 
+					[
+						{
+							"animation" : "talk",
+							"duration" : 4.0,
+							"text" : "Hey Mechanic. I stepped out to pick some corn and got myself lost!"
+						},
+						{
+							"duration" : 4.0,
+							"text" : "If I had a compass, I could find my way back. How about it?"
+						}
+					],
+					"name" : "StartQuest"
+				},
+				{
+					"lines" : 
+					[
+						{
+							"animation" : "talk",
+							"duration" : 4.0,
+							"text" : "Woohoo! That should do it! Here: for your trouble."
+						},
+						{
+							"duration" : 4.0,
+							"text" : "Now which way's north? Ah, I’ll figure it out."
+						}
+					],
+					"name" : "FinishQuest"
+				}
+			],
+			"hideInLogbook" : true,
+			"speaker" : "#{QUEST_COMPASS_CHARACTER}",
+			"title" : "BuilderQuest Compass",
+			"uuid" : "48365742-b4a7-4e52-bd73-4de6fd410fc7"
+		},
+		{
+			"entries" : 
+			[
+				{
+					"lines" : 
+					[
+						{
+							"animation" : "talk",
+							"duration" : 4.0,
+							"text" : "It'll be night soon, and it gets mighty chilly around these parts."
+						},
+						{
+							"duration" : 4.0,
+							"text" : "If I had a saw blade, I could cut those trees down in a jiffy!"
+						}
+					],
+					"name" : "StartQuest"
+				},
+				{
+					"lines" : 
+					[
+						{
+							"animation" : "talk",
+							"duration" : 4.0,
+							"text" : "That's what I'm talking about! Here; it ain't much, but thanks."
+						},
+						{
+							"duration" : 4.0,
+							"text" : "Now how do I get this dang thing started?"
+						}
+					],
+					"name" : "FinishQuest"
+				}
+			],
+			"hideInLogbook" : true,
+			"speaker" : "#{DIALOG_NAME_BUILDERQUEST_SCRAPPER}",
+			"title" : "BuilderQuest Sawblade",
+			"uuid" : "78a428c8-5672-466b-a804-c13c6384036b"
+		},
+		{
+			"entries" : 
+			[
+				{
+					"lines" : 
+					[
+						{
+							"animation" : "talk",
+							"duration" : 2.0,
+							"text" : "..."
+						}
+					],
+					"name" : "StartQuest"
+				},
+				{
+					"lines" : 
+					[
+						{
+							"duration" : 2.0,
+							"text" : "...!"
+						}
+					],
+					"name" : "FinishQuest"
+				}
+			],
+			"hideInLogbook" : true,
+			"speaker" : "#{QUEST_POOP_CHARACTER}",
+			"title" : "BuilderQuest Cardboard",
+			"uuid" : "49d37b5c-244c-478a-a864-eec7f4ee82ed"
+		},
+		{
+			"entries" : 
+			[
+				{
+					"lines" : 
+					[
+						{
+							"animation" : "talk",
+							"duration" : 2.5,
+							"text" : "....?"
+						}
+					],
+					"name" : "StartQuest"
+				},
+				{
+					"lines" : 
+					[
+						{
+							"duration" : 2.0,
+							"text" : "!!!"
+						}
+					],
+					"name" : "FinishQuest"
+				}
+			],
+			"hideInLogbook" : true,
+			"speaker" : "#{QUEST_TOTEBOTKEY_CHARACTER}",
+			"title" : "BuilderQuest Totebot",
+			"uuid" : "b9f4a6c8-c188-4aae-a8e0-5d80914ba4b1"
+		},
+		{
+			"entries" : 
+			[
+				{
+					"lines" : 
+					[
+						{
+							"animation" : "talk",
+							"duration" : 4.0,
+							"text" : "Uh muh get me a nice bed…git all cozy."
+						},
+						{
+							"duration" : 3.0,
+							"text" : "So cold...*starts snoring again*"
+						}
+					],
+					"name" : "StartQuest"
+				},
+				{
+					"lines" : 
+					[
+						{
+							"animation" : "talk",
+							"duration" : 3.0,
+							"text" : "Whuh? Whut’s...oh that’s nice."
+						},
+						{
+							"duration" : 4.0,
+							"text" : "Here…here you go...uh*resumes cartoonish snoring*"
+						}
+					],
+					"name" : "FinishQuest"
+				}
+			],
+			"hideInLogbook" : true,
+			"speaker" : "#{QUEST_COZYBED_CHARACTER}",
+			"title" : "BuilderQuest Cozybed",
+			"uuid" : "93957719-4372-4685-818b-67f2f6fa8c88"
+		},
+		{
+			"entries" : 
+			[
+				{
+					"audio" : "Dialog - Npc",
+					"lines" : 
+					[
+						{
+							"animation" : "ko_talk",
+							"duration" : 3.0,
+							"sound" : "farmer_talk_ko01",
+							"text" : "Ow. Ow, ow ow."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "farmer_talk_ko02",
+							"text" : "Dang bot…gots me good."
+						}
+					],
+					"name" : "StartQuest"
+				},
+				{
+					"lines" : 
+					[
+						{
+							"animation" : "talk",
+							"duration" : 4.0,
+							"text" : "Suffering stars, Mechanic, thanks for that! Here!"
+						},
+						{
+							"duration" : 4.0,
+							"text" : "Now, where’s that dag nabbin’ clanker? When I get my hands on it..."
+						}
+					],
+					"name" : "FinishQuest"
+				}
+			],
+			"hideInLogbook" : true,
+			"speaker" : "#{QUEST_BAGUETTE_CHARACTER}",
+			"title" : "BuilderQuest Baguette",
+			"uuid" : "641e2aff-5481-46bf-95c9-e79671d2278e"
+		},
+		{
+			"entries" : 
+			[
+				{
+					"lines" : 
+					[
+						{
+							"animation" : "talk",
+							"duration" : 4.0,
+							"text" : "You’re the one’s been goin’ around scrappin’ clankers, right?"
+						},
+						{
+							"duration" : 4.0,
+							"text" : "Can you get me this many Totebot heads? It’s for a good cause."
+						}
+					],
+					"name" : "StartQuest"
+				},
+				{
+					"lines" : 
+					[
+						{
+							"animation" : "talk",
+							"duration" : 4.0,
+							"text" : "Yippee! That’s what I’m talking about. Here. A lil’ somethin’ for ya."
+						},
+						{
+							"duration" : 4.0,
+							"text" : "Now turn that crank for me, will ya? Woo-ee!"
+						}
+					],
+					"name" : "FinishQuest"
+				}
+			],
+			"hideInLogbook" : true,
+			"speaker" : "#{DIALOG_NAME_BUILDERQUEST_SCRAPPER}",
+			"title" : "BuilderQuest Music Box",
+			"uuid" : "e33c4bf3-c49d-48ab-818d-513fea3c0eec"
+		},
+		{
+			"entries" : 
+			[
+				{
+					"lines" : 
+					[
+						{
+							"animation" : "talk",
+							"duration" : 3.0,
+							"text" : "..."
+						}
+					],
+					"name" : "StartQuest"
+				},
+				{
+					"lines" : 
+					[
+						{
+							"animation" : "talk",
+							"duration" : 3.0,
+							"text" : "...?"
+						}
+					],
+					"name" : "FinishQuest"
+				}
+			],
+			"hideInLogbook" : true,
+			"speaker" : "#{QUEST_CORNHEART_CHARACTER}",
+			"title" : "BuilderQuest Corn Heart",
+			"uuid" : "6742fa9c-abd2-452d-8a2a-ada1c54172fc"
+		},
+		{
+			"entries" : 
+			[
+				{
+					"lines" : 
+					[
+						{
+							"animation" : "talk",
+							"duration" : 4.0,
+							"text" : "Suffering stars, I can't drive through this river!"
+						},
+						{
+							"duration" : 3.0,
+							"text" : "If’n only I had a bridge..."
+						}
+					],
+					"name" : "StartQuest"
+				},
+				{
+					"lines" : 
+					[
+						{
+							"animation" : "talk",
+							"duration" : 4.0,
+							"text" : "Hot dog, you’re the best! I’ll be on the other side in a jiffy."
+						}
+					],
+					"name" : "FinishQuest"
+				}
+			],
+			"hideInLogbook" : true,
+			"speaker" : "#{DIALOG_NAME_BUILDERQUEST_SCRAPPER}",
+			"title" : "BuilderQuest Steel Bridge",
+			"uuid" : "1040ebf7-9e34-4e77-9274-dea8becf06c7"
+		},
+		{
+			"entries" : 
+			[
+				{
+					"lines" : 
+					[
+						{
+							"animation" : "talk",
+							"duration" : 4.0,
+							"text" : "Them clankers went and broke my glockenspiel."
+						},
+						{
+							"duration" : 4.0,
+							"text" : "I’d give anything to make some music again..."
+						}
+					],
+					"name" : "StartQuest"
+				},
+				{
+					"lines" : 
+					[
+						{
+							"animation" : "talk",
+							"duration" : 3.0,
+							"text" : "I’ll be danged; she’s a beauty!"
+						},
+						{
+							"duration" : 4.0,
+							"text" : "Oh, thank you Mechanic, a million times thank you!"
+						}
+					],
+					"name" : "FinishQuest"
+				}
+			],
+			"hideInLogbook" : true,
+			"speaker" : "#{QUEST_XYLOPHONE_CHARACTER}",
+			"title" : "BuilderQuest Xylophone",
+			"uuid" : "d462e503-3591-437f-a1c6-aad2e555dcc8"
+		},
+		{
+			"entries" : 
+			[
+				{
+					"lines" : 
+					[
+						{
+							"animation" : "talk",
+							"duration" : 4.0,
+							"text" : "I jus’ wanted a little honey. Look what them bees done to me!"
+						},
+						{
+							"duration" : 4.0,
+							"text" : "If I could pass like one of the...hm..."
+						}
+					],
+					"name" : "StartQuest"
+				},
+				{
+					"lines" : 
+					[
+						{
+							"animation" : "talk",
+							"duration" : 4.0,
+							"text" : "Hoo-ah, look at that! Thanks Mechanic!"
+						},
+						{
+							"duration" : 4.0,
+							"text" : "I’ll be knee deep in honey in a jiffy."
+						}
+					],
+					"name" : "FinishQuest"
+				}
+			],
+			"hideInLogbook" : true,
+			"speaker" : "#{QUEST_BEESUIT_CHARACTER}",
+			"title" : "BuilderQuest Bee Suit",
+			"uuid" : "adf12efb-bfa1-460a-b004-9111cf972dcb"
+		},
+		{
+			"entries" : 
+			[
+				{
+					"lines" : 
+					[
+						{
+							"animation" : "talk",
+							"duration" : 4.0,
+							"text" : "My Bessy’s bound to get sick in all this wind and rain."
+						},
+						{
+							"duration" : 4.0,
+							"text" : "If I could make her a pen…she wouldn’t have ta catch a cold."
+						}
+					],
+					"name" : "StartQuest"
+				},
+				{
+					"lines" : 
+					[
+						{
+							"animation" : "talk",
+							"duration" : 4.0,
+							"text" : "Woo-ee! Here’s something for your trouble."
+						},
+						{
+							"duration" : 3.0,
+							"text" : "Git along, Bessy!"
+						}
+					],
+					"name" : "FinishQuest"
+				}
+			],
+			"hideInLogbook" : true,
+			"speaker" : "#{QUEST_WOCHOUSE_CHARACTER}",
+			"title" : "BuilderQuest Woc Pen",
+			"uuid" : "87f15da0-27b3-45e3-ba75-f15e9daea731"
+		},
+		{
+			"entries" : 
+			[
+				{
+					"lines" : 
+					[
+						{
+							"animation" : "talk",
+							"duration" : 4.0,
+							"text" : "How’m I supposed to look for oil in this dang heat?"
+						},
+						{
+							"duration" : 4.0,
+							"text" : "If’n I had a big fan, I could keep myself cool, yes sir..."
+						}
+					],
+					"name" : "StartQuest"
+				},
+				{
+					"lines" : 
+					[
+						{
+							"animation" : "talk",
+							"duration" : 4.0,
+							"text" : "Oh bless you, Mechanic. Here; it ain’t much..."
+						},
+						{
+							"duration" : 3.0,
+							"text" : "Gonna get started…soon as I’m cool..."
+						}
+					],
+					"name" : "FinishQuest"
+				}
+			],
+			"hideInLogbook" : true,
+			"speaker" : "#{DIALOG_NAME_BUILDERQUEST_SCRAPPER}",
+			"title" : "BuilderQuest Big Fan",
+			"uuid" : "736c01f1-37a8-4e5b-901e-1308a5aee42c"
+		},
+		{
+			"entries" : 
+			[
+				{
+					"lines" : 
+					[
+						{
+							"animation" : "talk",
+							"duration" : 4.0,
+							"text" : "Aw shucks, the quiet’s nice, but I’m bored."
+						},
+						{
+							"duration" : 4.0,
+							"text" : "Wish I had a carousel. I’d ride that all day, yes sir."
+						}
+					],
+					"name" : "StartQuest"
+				},
+				{
+					"lines" : 
+					[
+						{
+							"animation" : "talk",
+							"duration" : 4.0,
+							"text" : "Yipee! Look at that! Here; for your trouble."
+						},
+						{
+							"duration" : 4.0,
+							"text" : "I uh...I can’t ride it if you’re lookin’ so…would ya mind?"
+						}
+					],
+					"name" : "FinishQuest"
+				}
+			],
+			"hideInLogbook" : true,
+			"speaker" : "#{DIALOG_NAME_BUILDERQUEST_SCRAPPER}",
+			"title" : "BuilderQuest Carousel",
+			"uuid" : "08cc5da2-a6eb-4774-b23f-a60f4670fcc7"
+		},
+		{
+			"entries" : 
+			[
+				{
+					"lines" : 
+					[
+						{
+							"animation" : "talk",
+							"duration" : 4.0,
+							"text" : "Aw dag nab that soil! Can’t get nothin’ to grow!"
+						},
+						{
+							"duration" : 4.0,
+							"text" : "Where am I gonna put my tomaters now?"
+						}
+					],
+					"name" : "StartQuest"
+				},
+				{
+					"lines" : 
+					[
+						{
+							"animation" : "talk",
+							"duration" : 4.0,
+							"text" : "Well I’ll be danged. Here; for a job well done."
+						},
+						{
+							"duration" : 3.0,
+							"text" : "Now to make me a proper salad."
+						}
+					],
+					"name" : "FinishQuest"
+				}
+			],
+			"hideInLogbook" : true,
+			"speaker" : "#{QUEST_GARDEN_CHARACTER}",
+			"title" : "BuilderQuest Garden Platform",
+			"uuid" : "69530292-2f4f-4b06-9a7f-20c394aa900a"
+		},
+		{
+			"entries" : 
+			[
+				{
+					"lines" : 
+					[
+						{
+							"animation" : "talk",
+							"duration" : 4.0,
+							"text" : "I hate to bother you, but I could really use a snack."
+						},
+						{
+							"duration" : 4.0,
+							"text" : "Some popcorn oughta do it. Think you can swing it?"
+						}
+					],
+					"name" : "StartQuest"
+				},
+				{
+					"lines" : 
+					[
+						{
+							"animation" : "talk",
+							"duration" : 4.0,
+							"text" : "Sufferin’ stars, it’s beautiful. Please, take this."
+						},
+						{
+							"duration" : 4.0,
+							"text" : "Oh it’s beautiful. Almost too good to eat."
+						}
+					],
+					"name" : "FinishQuest"
+				}
+			],
+			"hideInLogbook" : true,
+			"speaker" : "#{QUEST_POPCORN_CHARACTER}",
+			"title" : "BuilderQuest Popcorn",
+			"uuid" : "538439eb-735c-4dcb-8fb5-f45b9b0ccf9a"
+		},
+		{
+			"entries" : 
+			[
+				{
+					"lines" : 
+					[
+						{
+							"animation" : "talk",
+							"duration" : 4.0,
+							"text" : "Ow my poor bones. Must be getting colder..."
+						},
+						{
+							"duration" : 4.0,
+							"text" : "Wish I had a nice place to rest. Call my own, you know?"
+						}
+					],
+					"name" : "StartQuest"
+				},
+				{
+					"lines" : 
+					[
+						{
+							"animation" : "talk",
+							"duration" : 4.0,
+							"text" : "Oh my stars, it’s perfect. Here; it’s all I got, take it."
+						},
+						{
+							"duration" : 4.0,
+							"text" : "I’m gonna go and take me a proper nap, yes sir."
+						}
+					],
+					"name" : "FinishQuest"
+				}
+			],
+			"hideInLogbook" : true,
+			"speaker" : "#{QUEST_NICEHOUSE_CHARACTER}",
+			"title" : "BuilderQuest Nice House",
+			"uuid" : "c5cdbede-bb7e-46b2-aab1-8aac1a0fc7f9"
+		}
+	]
+}

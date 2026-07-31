@@ -1,0 +1,241 @@
+{
+	"list" : 
+	[
+		{
+			"entries" : 
+			[
+				{
+					"audio" : "Dialog - NpcPhone",
+					"lines" : 
+					[
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_q14_01_01",
+							"text" : "Hey! Looks like another floor has been unlocked."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q14_01_02",
+							"text" : "I gotta say! You keep amazing me! You give me a lot of hope!"
+						},
+						{
+							"duration" : 5.0,
+							"sound" : "lorenzo_q14_01_03",
+							"text" : "Anyways! Make sure you grab some sunshakes or something before you head down there!"
+						}
+					],
+					"name" : "LorenzoFirstStationStart",
+					"speaker" : "#{DIALOG_NAME_LORENZO}"
+				},				
+				{
+					"audio" : "Dialog - NpcPhone",
+					"lines" : 
+					[
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_q14_02_01",
+							"text" : "Ey, hotshot, remember how I told you about those energy signatures?"
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q14_02_02",
+							"text" : "Looks like most of it's coming from ordnance. As in big 'bye-bye' kinda guns."
+						},
+						{
+							"duration" : 5.0,
+							"sound" : "lorenzo_q14_02_03",
+							"text" : "I don't know what they're protecting, but Wonk look like they ain't fooling around."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_q14_02_04",
+							"text" : "So tread carefully and carry a big hammer, alright?"
+						}
+					],
+					"name" : "LorenzoFirstStationReveal",
+					"speaker" : "#{DIALOG_NAME_LORENZO}"
+				},
+				{
+					"audio" : "Dialog - NpcPhone",
+					"lines" : 
+					[
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_r01_05",
+							"text" : "Better make sure we got everything sorted before we go, alright?"
+						}
+					],
+					"name" : "LorenzoDrill1Warning",
+					"speaker" : "#{DIALOG_NAME_LORENZO}"
+				},
+				{
+					"audio" : "Dialog - NpcPhone",
+					"lines" : 
+					[
+						{
+							"duration" : 2.0,
+							"sound" : "lorenzo_q15_01_01",
+							"text" : "Ey, hotshot, what's cooking?"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_q15_01_02",
+							"text" : "You found what? Locked up where?"
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q15_01_03",
+							"text" : "Crankin' candroys, hotshot, you're tellin' me there's more people down there?"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_q15_01_04",
+							"text" : "Well you know what they say: the more the merrier."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q15_01_05",
+							"text" : "But if Wonk's gonna lock some people up, they gotta be up to somethin' real rotten."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_q15_01_06",
+							"text" : "I'm telling you, hotshot, this is bigger than we think."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_q15_01_07",
+							"text" : "Why don't you come over here so we can chat in person!"
+						}
+					],
+					"name" : "LorenzoAfterStationNextQuotaStart",
+					"speaker" : "#{DIALOG_NAME_LORENZO}"
+				}
+			],
+			"speaker" : "#{DIALOG_NAME_LORENZO}",
+			"title" : "Lorenzo Station",
+			"uuid" : "70ed2fc4-630e-41e1-8a71-237f921073b2"
+		},
+		{
+			"entries" : 
+			[
+				{
+					"audio" : "Dialog - Npc",
+					"lines" : 
+					[
+						{
+							"duration" : 4.0,
+							"sound" : "phae_q14_03_01",
+							"text" : "Huh!?"
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "phae_q14_03_02",
+							"text" : "It's open. You got it open! Glittering Ganymede, we can leave!"
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "phae_q14_03_03",
+							"text" : "You with Wonk? So your masters think they can get you to change my mind?"
+						},
+						{
+							"duration" : 6.0,
+							"sound" : "phae_q14_03_04",
+							"text" : "After what they did when I got close to exposing their third-rate, two-bit, good-for-nothin’-"
+						},
+						{
+							"duration" : 5.0,
+							"sound" : "phae_q14_03_05",
+							"text" : "Wait. You’re stranded here too? How'd you even get past all the defense systems?"
+						},
+						{
+							"duration" : 6.0,
+							"sound" : "phae_q14_03_06",
+							"text" : "Wait a minute. Did you cause all those explosions? Saturn's Rings, you almost brought the ceiling down!"
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "phae_q14_03_07",
+							"text" : "But if the defense systems are online, it means the Wonk folks are gone."
+						},
+						{
+							"duration" : 5.0,
+							"sound" : "phae_q14_03_08",
+							"text" : "And if all the Wonk folks are gone, that means operation ‘Grabber’ is underway"
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "phae_q14_03_09",
+							"text" : "We were brought in to do some infrastructure work: set up the clanker factories,"
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "phae_q14_03_10",
+							"text" : "build some comms relays, things like that. Standard stuff. Until…"
+						},
+						{
+							"duration" : 5.0,
+							"sound" : "phae_q14_03_11",
+							"text" : "I found this old dossier attached to an email. HQ didn’t like us askin’ questions."
+						},
+						{
+							"duration" : 5.0,
+							"sound" : "phae_q14_03_12",
+							"text" : "But it was building up slowly: the shady firmware updates, gettin’ the farmers off planet."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "phae_q14_03_13",
+							"text" : "We barely scratched the surface."
+						},
+						{
+							"duration" : 6.0,
+							"sound" : "phae_q14_03_14",
+							"text" : "I’m telling you, they’re up to something really shady underground. Shadier than usual, anyway."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "phae_q14_03_15",
+							"text" : "Lots of infrastructure bein’ built, all clankers, no humans involved."
+						},
+						{
+							"duration" : 5.0,
+							"sound" : "phae_q14_03_16",
+							"text" : "So we got to diggin’, literally. Worked in secret, all the way down here. Found all this."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "phae_q14_03_17",
+							"text" : "By the time we made it in here, something happened. Everything shut down."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "phae_q14_03_18",
+							"text" : "We’ve been trying to call for help but there’s no comms, no nothing."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "phae_q14_03_19",
+							"text" : "Whatever is going on here, it can’t be good."
+						},
+						{
+							"duration" : 6.0,
+							"sound" : "phae_q14_03_20",
+							"text" : "Listen, we appreciate you setting us free, but we can't stick around. Me and my guys, we gotta get to the bottom of this."
+						},
+						{
+							"duration" : 2.0,
+							"sound" : "phae_q14_03_21",
+							"text" : "Catch you topside, dynamo!"
+						}
+					],
+					"name" : "PhaeSaved",
+					"speaker" : "#{DIALOG_NAME_PHAE}"
+				}
+			],
+			"speaker" : "#{DIALOG_NAME_PHAE}",
+			"title" : "Phae Station",
+			"uuid" : "e62f8784-ce0d-4f14-b8e7-f619f65b3685"
+		}
+	]
+}

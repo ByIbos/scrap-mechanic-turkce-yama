@@ -1,0 +1,141 @@
+{
+	"list" : 
+	[
+		{
+			"entries" : 
+			[
+				{
+					"audio" : "Dialog - Recording",
+					"lines" : 
+					[
+						{
+							"duration" : 5.0,
+							"sound" : "lorenzo_q07_03_01",
+							"text" : "Been...a while since I got here. No idea how I pulled through all this time."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_q07_03_02",
+							"text" : "But I gotta record this. Someone's gotta know."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q07_03_03",
+							"text" : "There’s some real kooky stuff going on. Real funny stuff."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q07_03_04",
+							"text" : "But not like, haha funny. Like kookoo bananas funny."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q07_03_05",
+							"text" : "The clankers out in the fields...they fought like hell."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q07_03_06",
+							"text" : "But I gave back worse than I got. It was bad for a while."
+						},
+						{
+							"duration" : 6.0,
+							"sound" : "lorenzo_q07_03_07",
+							"text" : "Thankfully, I found this hole. I guess they never finished this section of the building."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_q07_03_08",
+							"text" : "Hid away for a while."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q07_03_09",
+							"text" : "Been hiding in this room, stealing from the shelves."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q07_03_10",
+							"text" : "It's dark and it's lousy with clankers but it beats starvin’."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q07_03_11",
+							"text" : "Then things got real weird when those Tapebots rolled out…"
+						},
+						{
+							"duration" : 6.0,
+							"sound" : "lorenzo_q07_03_12",
+							"text" : "Filled the place with sticky tape from floor to ceiling. Made a real mess of things."
+						},
+						{
+							"duration" : 6.0,
+							"sound" : "lorenzo_q07_03_13",
+							"text" : "Real gasket-brain thing to do. Whatever happened musta scrambled their brains."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q07_03_14",
+							"text" : "And then there's the thing that flies by outside every now and then."
+						},
+						{
+							"duration" : 6.0,
+							"sound" : "lorenzo_q07_03_15",
+							"text" : "Real strange thing that one. Ain’t seen a thing like it up close before, but I know what it is."
+						},
+						{
+							"duration" : 5.0,
+							"sound" : "lorenzo_q07_03_16",
+							"text" : "It’s been patrolling near the surface looking for…who knows what."
+						},
+						{
+							"duration" : 6.0,
+							"sound" : "lorenzo_q07_03_17",
+							"text" : "If I can climb on it and hold on for a while, it will go back for maintenance in orbit eventually."
+						},
+						{
+							"duration" : 5.0,
+							"sound" : "lorenzo_q07_03_18",
+							"text" : "It's a crazy plan. If Ma were here, she'd tan my hide for thinkin’ it."
+						},
+						{
+							"duration" : 5.0,
+							"sound" : "lorenzo_q07_03_19",
+							"text" : "But a man's gotta do what a man's gotta do. And a man's gotta be free."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_q07_03_20",
+							"text" : "I've planned out the Tapebot routes, the works."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q07_03_21",
+							"text" : "Gonna ride the elevator all the way to the top and then…"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_q07_03_22",
+							"text" : "Hold on for dear life."
+						},
+						{
+							"duration" : 5.0,
+							"sound" : "lorenzo_q07_03_23",
+							"text" : "Alright. It’s been good. Next time you see me, I’ll be in the news."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_q07_03_24",
+							"text" : "Lorenzo out."
+						}
+					],
+					"name" : "FindRecordingThird",
+					"speaker" : "#{DIALOG_NAME_RECORDING}"
+				}
+			],
+			"speaker" : "#{DIALOG_NAME_RECORDING}",
+			"title" : "Recording 3",
+			"uuid" : "1788c9bc-3862-4cac-a0ed-59601eb1484e"
+		}
+	]
+}

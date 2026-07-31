@@ -1,0 +1,358 @@
+{
+	"list" : 
+	[
+		{
+			"entries" : 
+			[
+				{
+					"audio" : "Dialog - NpcPhone",
+					"lines" : 
+					[
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_bb05_01",
+							"text" : "Well grind my gourds, this place is really somethin’."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_bb05_02",
+							"text" : "More you dig, the deeper it goes. Probably somewhere shady."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_bb05_03",
+							"text" : "No wonder Wonk wanted us off this planet."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_bb05_04",
+							"text" : "We woulda noticed, otherwise."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_bb05_05",
+							"text" : "No sir, I never did think I’d go through so much excitement."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "hubert_bb05_06",
+							"text" : "You know what the worst thing ever happened to me was, before this?"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_bb05_07",
+							"text" : "I got stink bugs in my tomatoes. Maybe some aphids. That was it!"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_bb05_08",
+							"text" : "Now I ain’t sayin’ it was a bad life."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_bb05_09",
+							"text" : "It were nice and borin’, came an’ went with the seasons."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_bb05_10",
+							"text" : "But sometimes, I wanted more. And then this happened."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_bb05_11",
+							"text" : "And you came along. And thunderation, let me tell ya…"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_bb05_12",
+							"text" : "I got enough excitement to last me a lifetime."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_bb05_13",
+							"text" : "If’n I could go back, I’d whack myself over the head just for thinkin’ about it!"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_bb05_14",
+							"text" : "‘More excitement’ my fennel. Shoulda stuck to my beets."
+						}
+					],
+					"name" : "hubert_bondbuilder1",
+					"speaker" : "#{DIALOG_NAME_HUBERT}"
+				}
+			],
+			"hideInLogbook" : true,
+			"speaker" : "#{DIALOG_NAME_HUBERT}",
+			"title" : "Hubert Bond Builder 1",
+			"uuid" : "a34ed1a6-3904-4408-8945-8bad41e577e7"
+		},
+		{
+			"entries" : 
+			[
+				{
+					"audio" : "Dialog - NpcPhone",
+					"lines" : 
+					[
+						{
+							"duration" : 4.0,
+							"sound" : "hubert_bb06_01",
+							"text" : "Thunderation, Mechanic, I had no idea bein’ underground would be this hot."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "hubert_bb06_02",
+							"text" : "I thought the summer heat was hot enough but boil my beets this is swelterin’!"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_bb06_03",
+							"text" : "You’d think we’re close enough to hit some lava flow or somethin’."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_bb06_04",
+							"text" : "But that’s just nonsense, right?"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_bb06_05",
+							"text" : "I mean, they can’t have dug that far, right? That’s miles down."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_bb06_06",
+							"text" : "I mean, we’d know. Lava’s just molten rock. We’d be meltin’ by now."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_bb06_07",
+							"text" : "We’d…we’d see that rock float up and…all around us…"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_bb06_08",
+							"text" : "And the air would be hot enough to set m’whiskers on fire"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_bb06_09",
+							"text" : "Rake my radishes, is it gettin’ hotter in here?"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_bb06_10",
+							"text" : "I could…do with a dip in the ocean, cool my britches…"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_bb06_12",
+							"text" : "Maybe go a little further down the road. Bet you need me to fetch sumthin’."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_bb06_13",
+							"text" : "Right, Lorenzo? You need anythin’? Mechanic?"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_bb06_14",
+							"text" : "You don’t? Oh, rutabagas."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_bb06_15",
+							"text" : "I think I need a minute."
+						}
+					],
+					"name" : "hubert_bondbuilder2",
+					"speaker" : "#{DIALOG_NAME_HUBERT}"
+				}
+			],
+			"hideInLogbook" : true,
+			"speaker" : "#{DIALOG_NAME_HUBERT}",
+			"title" : "Hubert Bond Builder 2",
+			"uuid" : "6fce2c05-8628-4e54-83c4-5f69e0c576f5"
+		},
+		{
+			"entries" : 
+			[
+				{
+					"audio" : "Dialog - NpcPhone",
+					"lines" : 
+					[
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_bb07_01",
+							"text" : "Oh hey, Mechanic!"
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "hubert_bb07_02",
+							"text" : "Hope you’re handlin’ everything jus’ fine there. Lorenzo’s been keepin’ me busy."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_bb07_03",
+							"text" : "Thunderation, if I’d known how hard all this maintenance were…"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_bb07_04",
+							"text" : "I wouldn’t have bothered you with everythin’ before, no sir."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_bb07_05",
+							"text" : "There’s all this screwin’ and unscrewin’ and weldin’ and fixin’..."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_bb07_06",
+							"text" : "Hoo-wee, can keep a man busy all hours of the day, yes sir!"
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "hubert_bb07_07",
+							"text" : "And all those tools. Still can’t tell an open wrench from a monkey wrench."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "hubert_bb07_08",
+							"text" : "Told Lorenzo I could jes’ use one for the other and he near blew a gasket."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_bb07_09",
+							"text" : "I mean, it’s all nuts to me but that man’s real particular, yes sir."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_bb07_10",
+							"text" : "You sure I shouldn’t just go back to my farm?"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_bb07_11",
+							"text" : "I could get y’all some tomatoes…"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_bb07_12",
+							"text" : "No? Just…keep doin’ what I’m doin’ huh?"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_bb07_13",
+							"text" : "I’ll get back to it, then. See you around."
+						}
+					],
+					"name" : "hubert_bondbuilder3",
+					"speaker" : "#{DIALOG_NAME_HUBERT}"
+				}
+			],
+			"hideInLogbook" : true,
+			"speaker" : "#{DIALOG_NAME_HUBERT}",
+			"title" : "Hubert Bond Builder 3",
+			"uuid" : "36633e9b-4a3b-4333-bee5-112bb2d82296"
+		},
+		{
+			"entries" : 
+			[
+				{
+					"audio" : "Dialog - NpcPhone",
+					"lines" : 
+					[
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_bb08_01",
+							"text" : "So I been thinkin’, after everythin’…"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_bb08_02",
+							"text" : "All the clankers and the buildin’ and the wreckin’."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_bb08_03",
+							"text" : "It’s all very too much for me, yes sir."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_bb08_04",
+							"text" : "If I’d known bein’ a beet farmer would have all this excitement, well…"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_bb08_05",
+							"text" : "Leapin’ lettuces, I’d have switched to broccoli instead."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_bb08_06",
+							"text" : "Thunderation, that’s what I oughtta do!"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_bb08_07",
+							"text" : "Yes sir, soon as we’re outta here, I’m changin’ my ways."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_bb08_08",
+							"text" : "No more beets for ol’ Hubert, no sir."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "hubert_bb08_09",
+							"text" : "Jes’ broccoli, as far as the eye can see. Plain, borin’ and flavorless."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_bb08_10",
+							"text" : "Like things oughtta be."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_bb08_11",
+							"text" : "*sighs*"
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "hubert_bb08_12",
+							"text" : "Thunderation, who am I kiddin’? I couldn’t settle for broccoli."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_bb08_13",
+							"text" : "I’m a man of action, yes sir! Broccoli’s a ninny’s crop."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_bb08_14",
+							"text" : "I’ll do some carrots on the side. Maybe some herbs, too."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_bb08_15",
+							"text" : "Really mix it up."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_bb08_16",
+							"text" : "Watch out world, here comes Hubert!"
+						}
+					],
+					"name" : "hubert_bondbuilder4",
+					"speaker" : "#{DIALOG_NAME_HUBERT}"
+				}
+			],
+			"hideInLogbook" : true,
+			"speaker" : "#{DIALOG_NAME_HUBERT}",
+			"title" : "Hubert Bond Builder 4",
+			"uuid" : "311352dc-a17f-4390-8d73-8be46ac69448"
+		}
+	]
+}

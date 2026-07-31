@@ -1,0 +1,91 @@
+{
+	"list" : 
+	[
+		{
+			"entries" : 
+			[
+				{
+					"audio" : "Dialog - NpcPhone",
+					"lines" : 
+					[
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_q01_01_01",
+							"text" : "H-hello? Wonk? Thank my stars, someone picks up."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_q01_01_02",
+							"text" : "You know how long I’ve been trying to reach anybody? Weeks!"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_q01_01_03",
+							"text" : "Listen, something’s very wrong with the Farmbots. Dang things gone on a rampage."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_q01_01_04",
+							"text" : "Happened just a while ago."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_q01_01_05",
+							"text" : "I know this wasn't in the guarantee, but I got every farmer on the planet cowerin' for their lives."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_q01_01_06",
+							"text" : "Now I don’t wanna scare you, but it's been gettin' real hairy and frankly we can't keep goin' like this!"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_q01_01_07",
+							"text" : "Have been a Wonk man all my life and I’ve seen some things, but I am about to lose it."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_q01_01_08",
+							"text" : "We're plum near outta food and down to suckin' on sunshakes. And let me tell ya, those get real old after a while."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_q01_01_09",
+							"text" : "So please, please send somebody, anybody. Preferably people with lots of guns."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_q01_01_10",
+							"text" : "Besides, I bet the company’s gonna want all their property back, right?"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_q01_01_11",
+							"text" : "Way things are now, we just can't give it back to ya. But you can come get it, soon as you get us out."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "hubert_q01_01_12",
+							"text" : "We promise we won’t make a fuss."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "hubert_q01_01_13",
+							"text" : "Alright, Mister Wonk whoever you are, I'm sending you the coordinates, alright?"
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "hubert_q01_01_14",
+							"text" : "Please! Hurry!"
+						}
+					],
+					"name" : "FirstContact",
+					"speaker" : "#{DIALOG_NAME_MYSTERIOUS}"
+				}
+			],
+			"speaker" : "#{DIALOG_NAME_MYSTERIOUS}",
+			"title" : "Mysterious Caller",
+			"uuid" : "6c6d4d88-4571-44d5-b2cf-9c19e82c0825"
+		}
+	]
+}

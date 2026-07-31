@@ -1,0 +1,130 @@
+{
+	"list" : 
+	[
+		{
+			"entries" : 
+			[
+				{
+					"audio" : "Dialog - NpcPhone",
+					"lines" : 
+					[
+						{
+							"duration" : 4.0,
+							"sound" : "hubert_q02_01_01",
+							"text" : "Hello? Are the bots gone? Thunderation, I knew you could do it!"
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "hubert_q02_01_02",
+							"text" : "Heck, we could hear you goin' at it all the way from here. I'll let the others know the coast is clear."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "hubert_q02_01_03",
+							"text" : "By gum, it's good to be out in the open. If only we had somethin' to eat besides sunshakes…"
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "hubert_q02_01_04",
+							"text" : "Now I'm not one to complain. Them sunshakes done wonders for my figure. But the others…"
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "hubert_q02_01_05",
+							"text" : "They want something they can sink their teeth in, see. Something big and juicy that doesn't need any cooking."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "hubert_q02_01_06",
+							"text" : "Also, the peeler's busted so it's gotta be something they can eat straight away. Now what kinda veg's got all that?"
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "hubert_q02_01_07",
+							"text" : "I know! How about some tomatoes? The biggest, reddest ones you can find. Think you can handle it?"
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "hubert_q02_01_08",
+							"text" : "Aw shucks, what am I saying? Of course you can. And besides, we're gonna make it worth your while."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "hubert_q02_01_09",
+							"text" : "Signin' out now. See you soon!"
+						}
+					],
+					"name" : "ClearRuinsReturn",
+					"speaker" : "#{DIALOG_NAME_HUBERT}"
+				},
+				{
+					"audio" : "Dialog - NpcPhone",
+					"lines" : 
+					[
+						{
+							"duration" : 5.0,
+							"sound" : "hubert_q02_02_01",
+							"text" : "Hello? You at the packing station yet? You are! Thunderation, that was fast!"
+						},
+						{
+							"duration" : 5.0,
+							"sound" : "hubert_q02_02_02",
+							"text" : "You ever used one of these before? It's so easy, you could do it blindfolded."
+						},
+						{
+							"duration" : 5.0,
+							"sound" : "hubert_q02_02_03",
+							"text" : "What you need to do is stuff the produce on one end until it's full."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "hubert_q02_02_04",
+							"text" : "When it is it'll pack them up, lickety split!"
+						},
+						{
+							"duration" : 5.0,
+							"sound" : "hubert_q02_02_05",
+							"text" : "You just gotta grow it first. Thank the stars these are Wonk brand tomatoes. They grow in a jiffy."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "hubert_q02_02_06",
+							"text" : "Yes sir, I pay my fees for wonders like this."
+						},
+						{
+							"duration" : 5.0,
+							"sound" : "hubert_q02_02_07",
+							"text" : "Just uh, mind the Farmbot DRM. See, the License Agreement says you ain't supposed to grow things yourself."
+						},
+						{
+							"duration" : 5.0,
+							"sound" : "hubert_q02_02_08",
+							"text" : "And since the bots went all murdery, they uh, tend to use force to make sure of that. The deadly kind."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "hubert_q02_02_09",
+							"text" : "Guess we shoulda read the fine print before acceptin' huh?"
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "hubert_q02_02_10",
+							"text" : "Anyway, make sure to secure your perimeter before you go a-plantin', alright?"
+						},
+						{
+							"callback" : "cl_e_onDialogEnd",
+							"duration" : 4.0,
+							"sound" : "hubert_q02_02_11",
+							"text" : "Good luck, Wonk man! We're all countin' on ya!"
+						}
+					],
+					"name" : "ThatsAPackingStation",
+					"speaker" : "#{DIALOG_NAME_HUBERT}"
+				}
+			],
+			"speaker" : "#{DIALOG_NAME_HUBERT}",
+			"title" : "Palate Cleanser",
+			"uuid" : "f49f65b9-f705-4e27-86a5-84ccc25def7a"
+		}
+	]
+}

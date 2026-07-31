@@ -1,0 +1,464 @@
+{
+	"list" : 
+	[
+		{
+			"entries" : 
+			[
+				{
+					"audio" : "Dialog - NpcPhone",
+					"hideInLogbook" : true,
+					"lines" : 
+					[
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_c01_02_01",
+							"text" : "Thunderation, that woc calf’s still with you?"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_c01_02_02",
+							"text" : "You musta made a real impression on it."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_c01_02_03",
+							"text" : "Then again, that’s what you do, ain’t that right?"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_c01_02_04",
+							"text" : "You know, you can put that calf to good use."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "hubert_c01_02_05",
+							"text" : "I know he’s too small to ride, but he could carry his own weight."
+						},
+						{
+							"duration" : 5.0,
+							"sound" : "hubert_c01_02_06",
+							"text" : "Or at least a sandwich. Heck, he could feed it to you when the chips are down."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_c01_02_07",
+							"text" : "How bout that, little calf? Would ya like that?"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_c01_02_08",
+							"text" : "You take care of the Mechanic, y’hear? Now git along!"
+						}
+					],
+					"name" : "hubert_babywoc",
+					"speaker" : "#{DIALOG_NAME_HUBERT}"
+				}
+			],
+			"speaker" : "#{DIALOG_NAME_HUBERT}",
+			"title" : "Hubert Baby Woc",
+			"uuid" : "87acb526-8180-4ccb-a579-65923f9a1fe7"
+		},
+		{
+			"entries" : 
+			[
+				{
+					"audio" : "Dialog - NpcPhone",
+					"hideInLogbook" : true,
+					"lines" : 
+					[
+						{
+							"duration" : 4.0,
+							"sound" : "hubert_c02_02_01",
+							"text" : "Hey, uh, Mechanic. I see you’re loaded with some…real strange stuff."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_c02_02_02",
+							"text" : "You even know what’s that you’re carryin’?"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_c02_02_03",
+							"text" : "You don’t? Butternuts!"
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "hubert_c02_02_04",
+							"text" : "That there’s solid gem. Worth its weight in gold. No, double gold!"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_c02_02_05",
+							"text" : "What do you mean you ain’t never heard of double gold?"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_c02_02_06",
+							"text" : "Yes, it’s a thing, now hush."
+						},
+						{
+							"duration" : 5.0,
+							"sound" : "hubert_c02_02_07",
+							"text" : "You’re carryin’ some real fancy stuff around. Kinda stuff that could make you rich without much hassle."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_c02_02_08",
+							"text" : "If I were you,I wouldn’t lug them around too much, you hear?"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_c02_02_09",
+							"text" : "You best get ‘em out of your vehicle and in the bank, ‘fore anyone knows you got ‘em."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_c02_02_10",
+							"text" : "You take care out there."
+						}
+					],
+					"name" : "hubert_artifacts",
+					"speaker" : "#{DIALOG_NAME_HUBERT}"
+				}
+			],
+			"speaker" : "#{DIALOG_NAME_HUBERT}",
+			"title" : "Hubert Artifacts",
+			"uuid" : "79d2312f-0c46-47ef-a9c1-1edea8d45bdd"
+		},
+		{
+			"entries" : 
+			[
+				{
+					"audio" : "Dialog - NpcPhone",
+					"hideInLogbook" : true,
+					"lines" : 
+					[
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_c03_01_01",
+							"text" : "Don’t you take one step closer! You see that clanker over there?"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_c03_01_02",
+							"text" : "Yeah, that angry red one. Ain’t ever seen one of those before, have ya?"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_c03_01_03",
+							"text" : "I know it looks like a Totebot, but it ain’t so."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_c03_01_04",
+							"text" : "That chassis is filled to the brim with explosives."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_c03_01_05",
+							"text" : "Second you go near it…KABLOOEY!"
+						},
+						{
+							"duration" : 5.0,
+							"sound" : "hubert_c03_01_06",
+							"text" : "Before you know it, you’re halfway to the stratosphere wonderin’ where the ground went."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_c03_01_07",
+							"text" : "You best pick at it from a distance, you hear?"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_c03_01_08",
+							"text" : "Better yet, just drive around it. Or don’t go near it at all."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_c03_01_09",
+							"text" : "It’s what I’d do, anyway."
+						}
+					],
+					"name" : "hubert_totebot",
+					"speaker" : "#{DIALOG_NAME_HUBERT}"
+				}
+			],
+			"speaker" : "#{DIALOG_NAME_HUBERT}",
+			"title" : "Hubert Red Totebot",
+			"uuid" : "1b368d5a-f84c-4d7a-9ab8-607dbdb1d849"
+		},
+		{
+			"entries" : 
+			[
+				{
+					"audio" : "Dialog - NpcPhone",
+					"hideInLogbook" : true,
+					"lines" : 
+					[
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_bc05_01_01",
+							"text" : "Oh the...mayo gets onto the...baguette…"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_bc05_01_02",
+							"text" : "The wok steak gets layered on the...mayo..."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "hubert_bc05_01_03",
+							"text" : "The beets get slapped onto the...wok steak...with a slice of tomato on...top!"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_bc05_01_04",
+							"text" : "Huh huh huh."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "hubert_bc05_01_05",
+							"text" : "Oh I wish that I had a...cookbot...would be nice if I had a...cookbot!"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_bc05_01_06",
+							"text" : "Now I wait for the oven to go…"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_bc05_01_07",
+							"text" : "Ding!"
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "hubert_bc05_01_08",
+							"text" : "...and I can stuff...my fa-dag nabbit, I musta butt dialed with my phone!"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_bc05_01_09",
+							"text" : "Thunderation, that’s embarrassin’, real sorry about that…"
+						}
+					],
+					"name" : "hubert_bonus_1",
+					"speaker" : "#{DIALOG_NAME_HUBERT}"
+				}
+			],
+			"speaker" : "#{DIALOG_NAME_HUBERT}",
+			"title" : "Hubert Bonus Call 1",
+			"uuid" : "fb2f2d8d-e928-4297-bd2f-17396d09321e"
+		},
+		{
+			"entries" : 
+			[
+				{
+					"audio" : "Dialog - NpcPhone",
+					"hideInLogbook" : true,
+					"lines" : 
+					[
+						{
+							"duration" : 5.0,
+							"sound" : "hubert_bc06_01_01",
+							"text" : "Sorry to bother ya about this. Didn’t call you at a bad time, did I? ‘Course I didn’t."
+						},
+						{
+							"duration" : 6.0,
+							"sound" : "hubert_bc06_01_02",
+							"text" : "It’s just…I’ve been reminiscin’ lately, about the old Wonk bots. Those were some pieces of work, let me tell ya."
+						},
+						{
+							"duration" : 5.0,
+							"sound" : "hubert_bc06_01_03",
+							"text" : "You know they couldn’t see cardboard? By gum, they couldn’t see it, couldn’t even get through it."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "hubert_bc06_01_04",
+							"text" : "You know what we used to do, to get rid of them? Make rows of cardboard ‘round our crops."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_bc06_01_05",
+							"text" : "The bots couldn’t get near it!"
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "hubert_bc06_01_06",
+							"text" : "Hoo-ey, they’d bump against it till their batteries gave out and had to be dragged back to re-charge."
+						},
+						{
+							"duration" : 5.0,
+							"sound" : "hubert_bc06_01_07",
+							"text" : "‘Course, sometimes the retrieval bots would bump onto the cardboard and it would start all over again!"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_bc06_01_08",
+							"text" : "Thunderation, we’d have a real laugh about it. Looks like Wonk fixed it at some point but I’m stockpilin’ just in case."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_bc06_01_09",
+							"text" : "You never know what might come back with an update."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_bc06_01_10",
+							"text" : "By golly, look at the time. Looks like I’ll have ta cut this short."
+						},
+						{
+							"duration" : 2.0,
+							"sound" : "hubert_bc06_01_11",
+							"text" : "Be careful out there, you hear?"
+						}
+					],
+					"name" : "hubert_bonus_2",
+					"speaker" : "#{DIALOG_NAME_HUBERT}"
+				}
+			],
+			"speaker" : "#{DIALOG_NAME_HUBERT}",
+			"title" : "Hubert Bonus Call 2",
+			"uuid" : "f4794b36-fa5a-429e-9bf9-c270a32a62a2"
+		},
+		{
+			"entries" : 
+			[
+				{
+					"audio" : "Dialog - NpcPhone",
+					"hideInLogbook" : true,
+					"lines" : 
+					[
+						{
+							"duration" : 4.0,
+							"sound" : "hubert_bc07_01_01",
+							"text" : "Mechanic? You there? ‘Course you are. You know, I been thinkin’ lately."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "hubert_bc07_01_02",
+							"text" : "I didn’t mean to be a broccoli man. My pappy was a beet man, like his pappy before ‘im."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_bc07_01_03",
+							"text" : "Thunderation, we were beet men all the way back to caveman times."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_bc07_01_04",
+							"text" : "We’d make ‘em big and we’d make ‘em red as a baboon’s butt."
+						},
+						{
+							"duration" : 5.0,
+							"sound" : "hubert_bc07_01_05",
+							"text" : "Until Wonk got the patent on beets, not that I’m complaining. The freer the market, the freer the people."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "hubert_bc07_01_06",
+							"text" : "But by gum, can you think of anything more ridiculous than a beet patent?"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_bc07_01_07",
+							"text" : "Anyway, the law is the law and we had to take whatever they’d give us."
+						},
+						{
+							"duration" : 5.0,
+							"sound" : "hubert_bc07_01_08",
+							"text" : "So when I couldn’t make the payments for the beet subscription well...I went with the next best thing."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "hubert_bc07_01_09",
+							"text" : "Sure am glad my pappy ain’t around to see it. Would have plum broke his heart."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "hubert_bc07_01_10",
+							"text" : "Look at me, cryin’ over spilt sunshakes, by golly. I’m gonna have to go."
+						},
+						{
+							"duration" : 2.0,
+							"sound" : "hubert_bc07_01_11",
+							"text" : "Good luck out there."
+						}
+					],
+					"name" : "hubert_bonus_3",
+					"speaker" : "#{DIALOG_NAME_HUBERT}"
+				}
+			],
+			"speaker" : "#{DIALOG_NAME_HUBERT}",
+			"title" : "Hubert Bonus Call 3",
+			"uuid" : "c87283d7-b411-4897-a5df-c4ff7821615d"
+		},
+		{
+			"entries" : 
+			[
+				{
+					"audio" : "Dialog - NpcPhone",
+					"hideInLogbook" : true,
+					"lines" : 
+					[
+						{
+							"duration" : 4.0,
+							"sound" : "hubert_bc08_01_01",
+							"text" : "Mechanic? Hello? I had this idea I just gotta share with you. Now hear me out: scareclanks."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "hubert_bc08_01_02",
+							"text" : "Now before you say nothin’, hear me out: I know we ain’t getting off this rock for a while."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_bc08_01_03",
+							"text" : "And I know that the bots ain’t the smartest tools in the workshop."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_bc08_01_04",
+							"text" : "So maybe, instead of breaking them apart we could...scare ‘em off. "
+						},
+						{
+							"duration" : 5.0,
+							"sound" : "hubert_bc08_01_05",
+							"text" : "Just pile a bunch of bot parts on a frame, set it up in the middle of a field, with a big ol’ wrench in its hand."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "hubert_bc08_01_06",
+							"text" : "Thunderation, how are they gonna tell it ain’t real? They can’t! *chuckles*"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_bc08_01_07",
+							"text" : "You wanna know how I know? I went out and tested it."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "hubert_bc08_01_08",
+							"text" : "Yes sir, I set one up downhill and I can see them running away from it like a buncha scared little chi-"
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "hubert_bc08_01_09",
+							"text" : "Huh. They just blew it up. I guess I’ll leave the bot-handling to the professionals."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_bc08_01_10",
+							"text" : "Keep an eye out for me, okay?"
+						}
+					],
+					"name" : "hubert_bonus_4",
+					"speaker" : "#{DIALOG_NAME_HUBERT}"
+				}
+			],
+			"speaker" : "#{DIALOG_NAME_HUBERT}",
+			"title" : "Hubert Bonus Call 4",
+			"uuid" : "96e20c0e-8fb2-4a59-9b1f-05bbfd40231a"
+		}
+	]
+}

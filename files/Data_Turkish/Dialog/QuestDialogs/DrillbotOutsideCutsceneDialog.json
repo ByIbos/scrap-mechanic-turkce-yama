@@ -1,0 +1,143 @@
+{
+	"list" : 
+	[
+		{
+			"entries" : 
+			[
+				{
+					"audio" : "Dialog - Npc",
+					"hideInLogbook" : true,
+					"lines" : 
+					[
+						{
+							"duration" : 2.0,
+							"sound" : "hubert_q19_13_03",
+							"text" : "*Whimpers*"
+						}
+					],
+					"name" : "hubert_dbo_01",
+					"speaker" : "#{DIALOG_NAME_HUBERT}"
+				},
+				{
+					"audio" : "Dialog - Npc",
+					"hideInLogbook" : true,
+					"lines" : 
+					[
+						{
+							"duration" : 4.0,
+							"sound" : "hubert_q19_13_06",
+							"text" : "Oh! Oh, we’re alive! Thunderation, we’re alive!"
+						}
+					],
+					"name" : "hubert_dbo_02",
+					"speaker" : "#{DIALOG_NAME_HUBERT}"
+				},
+				{
+					"audio" : "Dialog - Npc",
+					"hideInLogbook" : true,
+					"lines" : 
+					[
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q19_13_01",
+							"text" : "Wakey-wakey, hotshot. It’s done."
+						}
+					],
+					"name" : "lorenzo_dbo_01",
+					"speaker" : "#{DIALOG_NAME_LORENZO}"
+				},
+				{
+					"audio" : "Dialog - Npc",
+					"hideInLogbook" : true,
+					"lines" : 
+					[
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_q19_13_02",
+							"text" : "Ding dong, the clanker’s dead."
+						}
+					],
+					"name" : "lorenzo_dbo_02",
+					"speaker" : "#{DIALOG_NAME_LORENZO}"
+				},
+				{
+					"audio" : "Dialog - Npc",
+					"hideInLogbook" : true,
+					"lines" : 
+					[
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q19_13_04",
+							"text" : "One second, will ya?"
+						}
+					],
+					"name" : "lorenzo_dbo_03",
+					"speaker" : "#{DIALOG_NAME_LORENZO}"
+				},
+				{
+					"audio" : "Dialog - Npc",
+					"hideInLogbook" : true,
+					"lines" : 
+					[
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_q19_13_05",
+							"text" : "Up and at ‘em, Hubert!"
+						}
+					],
+					"name" : "lorenzo_dbo_04",
+					"speaker" : "#{DIALOG_NAME_LORENZO}"
+				}
+			],
+			"speaker" : "#{DIALOG_NAME_LORENZO}",
+			"title" : "Outside the Mountain",
+			"uuid" : "7422f1c7-1ee8-4df4-8465-6e0ad1bf63b1"
+		},
+		{
+			"entries" : 
+			[
+				{
+					"audio" : "Dialog - Npc",
+					"hideInLogbook" : true,
+					"lines" : 
+					[
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_q19_14_01",
+							"text" : "Loose my lugnuts, I think the core’s up there."
+						},
+						{
+							"duration" : 2.0,
+							"sound" : "lorenzo_q19_14_02",
+							"text" : "See if you can grab it, hotshot."
+						}
+					],
+					"name" : "GyroCoreGet",
+					"speaker" : "#{DIALOG_NAME_LORENZO}"
+				},
+				{
+					"audio" : "Dialog - Npc",
+					"hideInLogbook" : true,
+					"lines" : 
+					[
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_q19_14_04",
+							"text" : "There’s our hotshot! Everybody! Back to the ship!"
+						},
+						{
+							"duration" : 2.0,
+							"sound" : "lorenzo_q19_14_05",
+							"text" : "I’ll catch ya there, alright?"
+						}
+					],
+					"name" : "GyroCoreRetrieved",
+					"speaker" : "#{DIALOG_NAME_LORENZO}"
+				}
+			],
+			"speaker" : "#{DIALOG_NAME_LORENZO}",
+			"title" : "Get the Core",
+			"uuid" : "ad4cc8db-9354-4d66-b462-8c0eb281c304"
+		}
+	]
+}

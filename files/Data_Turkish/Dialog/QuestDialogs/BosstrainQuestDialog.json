@@ -1,0 +1,439 @@
+{
+	"list" : 
+	[
+		{
+			"entries" : 
+			[
+				{
+					"audio" : "Dialog - NpcPhone",
+					"lines" : 
+					[
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_q19_01_01",
+							"text" : "Hey, hotshot. It’s Lorenzo."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_q19_01_02",
+							"text" : "Just talked to Phae, about what Wonk were doin'?"
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q19_01_03",
+							"text" : "Skew my sprockets, hotshot, I thought I was mad at 'em before, now I'm fumin'!"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_q19_01_04",
+							"text" : "We can't let 'em get away with it, no way no how."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_q19_01_05",
+							"text" : "Soon as we're off this rock, anyway."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q19_01_06",
+							"text" : "Listen, I am gettin’ some real strong readings from the gyro-core on the floor below."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_q19_01_07",
+							"text" : "It’s definitely down there, sure as screws is screws."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q19_01_08",
+							"text" : "But it’s the weirdest thing, hotshot: it moves in bursts, then goes back somewhere."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q19_01_09",
+							"text" : "I don’t know what’s goin’ on down there, but you gotta hustle, you get me?"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_q19_01_10",
+							"text" : "Phae found some floor plans from those files you dug up."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_q19_01_11",
+							"text" : "Says she saw this train, maybe we can use it?"
+						},
+						{
+							"duration" : 5.0,
+							"sound" : "lorenzo_q19_01_12",
+							"text" : "Thing is, we ran a scan and the station is on lockdown. Blast doors are down on both ends."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q19_01_13",
+							"text" : "We’ll come down, handle one end. Phae and her crew will blast the other."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_q19_01_14",
+							"text" : "Hopefully, we meet inna middle or somethin’"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_q19_01_15",
+							"text" : "Just one more floor and we’re out."
+						},
+						{
+							"duration" : 2.0,
+							"sound" : "lorenzo_q19_01_16",
+							"text" : "Lorenzo out!"
+						}
+					],
+					"name" : "LorenzoStartBosstrain",
+					"speaker" : "#{DIALOG_NAME_LORENZO}"
+				},
+				{
+					"audio" : "Dialog - NpcPhone",
+					"lines" : 
+					[
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_q19_04_01",
+							"text" : "Hotshot! Ey, hotshot, you there?"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_q19_04_02",
+							"text" : "You are? Finally!"
+						},
+						{
+							"duration" : 5.0,
+							"sound" : "lorenzo_q19_04_03",
+							"text" : "You’re not gonna believe this, hotshot, but there’s a crazy base and a huuuuge train down here."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q19_04_04",
+							"text" : "No wonder they were paywalling this stuff, this musta been for bigwigs only."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q19_04_05",
+							"text" : "Musta wanted to keep the workers out. No way anybody could ever meet that crazy quota."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_q19_04_06",
+							"text" : "Nobody except for you, eh?"
+						},
+						{
+							"duration" : 5.0,
+							"sound" : "lorenzo_q19_04_07",
+							"text" : "Like, an actual Wonk freight train! Could be what was causing all that rumbling down here."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q19_04_08",
+							"text" : "The gyro-core signature is here, we’re almost on top of it! Kinda."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_q19_04_09",
+							"text" : "It’s probably behind those blast doors."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q19_04_10",
+							"text" : "Or I don’t know, behind that huge Wonk symbol they have hanging from the ceiling."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_q19_04_11",
+							"text" : "You gotta see it hotshot, it looks unreal."
+						}
+					],
+					"name" : "LorenzoFloorArrival",
+					"speaker" : "#{DIALOG_NAME_LORENZO}"
+				},
+				{
+					"audio" : "Dialog - NpcPhone",
+					"lines" : 
+					[
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_q19_06_01",
+							"text" : "Hotshot! Where you at? I’m meltin’ over here!"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_q19_06_02",
+							"text" : "Suffering sprockets, I can’t take much more a’ this."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_q19_06_03",
+							"text" : "I need you to get here double time, alright, hotshot?"
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q19_06_04",
+							"text" : "But I know we’re close. I’m getting the signature. We gotta be on top of it!"
+						},
+						{
+							"animation" : "emote_rumble01",
+							"duration" : 2.0,
+							"sound" : "lorenzo_q19_06_05",
+							"text" : "*Rumbling*"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_q19_06_06",
+							"text" : "You best double time it over here, okay, hotshot?"
+						}
+					],
+					"name" : "LorenzoTrainIntro",
+					"speaker" : "#{DIALOG_NAME_LORENZO}"
+				},
+				{
+					"audio" : "Dialog - NpcPhone",
+					"lines" : 
+					[
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_q19_07_01",
+							"text" : "Alright, hotshot, train's ready to go."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q19_07_02",
+							"text" : "I know you’re tired, but there ain't no quittin' at the finish line."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_q19_07_03",
+							"text" : "Like Ma Lazers always said:"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_q19_07_04",
+							"text" : "‘It's always darkest before dawn,’ you get me?"
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q19_07_05",
+							"text" : "An’ I don't know about you, but this place looks pretty dang dark to me."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_q19_07_06",
+							"text" : "Now come on, hotshot. I know the way here’s been rough."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_q19_07_07",
+							"text" : "A lesser Mechanic woulda hid in a hole long ago."
+						},
+						{
+							"animation" : "emote_rumble01",
+							"duration" : 2.0,
+							"sound" : "lorenzo_q19_07_08",
+							"text" : "*screen shakes, quaking gets louder*"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_q19_07_09",
+							"text" : "But you ain’t like that, are ya? No, paisan."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q19_07_10",
+							"text" : "You’re a fighter. You’re a scrapper. You’re a fixer, you’re a maker."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_q19_07_11",
+							"text" : "You're a rough and tough clanker buster."
+						},
+						{
+							"animation" : "emote_rumble02",
+							"duration" : 2.0,
+							"sound" : "lorenzo_q19_07_12",
+							"text" : "*Rumbling and quaking*"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_q19_07_13",
+							"text" : "That quakin’ ain’t scaring you, you know why?"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_q19_07_14",
+							"text" : "Cause you’re the best Mechanic this side a’ the universe."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_q19_07_15",
+							"text" : "Now let’s get that core, hotshot. Punch it!"
+						}
+					],
+					"name" : "LorenzoTrainBoarded",
+					"speaker" : "#{DIALOG_NAME_LORENZO}"
+				}
+			],
+			"speaker" : "#{DIALOG_NAME_LORENZO}",
+			"title" : "Underground Train",
+			"uuid" : "ecd5f014-8f9a-4aa1-9885-d8dfd0b71e6c"
+		},
+		{
+			"entries" : 
+			[
+				{
+					"audio" : "Dialog - NpcPhone",
+					"lines" : 
+					[
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_q19_03_01",
+							"text" : "Mechanic? You there? Thank my tamarillos, you’re good."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_q19_03_02",
+							"text" : "You’re worth a whole crew by your lonesome, don’t ya?"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_q19_03_03",
+							"text" : "Just…can you make sure it’s not too dark where we are heading?"
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "hubert_q19_03_04",
+							"text" : "Not that I”m scared of nothin’ I just…worry about Lorenzo, you know?"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_q19_03_05",
+							"text" : "He can be a real scaredy cat sometimes, yes sir."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_q19_03_06",
+							"text" : "Welp, catch you down there, I guess."
+						}
+					],
+					"name" : "HubertElevatorRide",
+					"speaker" : "#{DIALOG_NAME_HUBERT}"
+				},
+				{
+					"audio" : "Dialog - NpcPhone",
+					"lines" : 
+					[
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_q19_05_01",
+							"text" : "Hello? Mechanic, are you there?"
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "hubert_q19_05_02",
+							"text" : "So we’re making good time on that door, we’ll have it open in a jiffy but…"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_q19_05_03",
+							"text" : "That rumblin’s been getting stronger."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_q19_05_04",
+							"text" : "An’ I know Lorenzo keeps sayin’ it’s probably a quake but…"
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "hubert_q19_05_05",
+							"text" : "It don’t feel like no quake to me. It’s too regular. And there’s all this noise…"
+						},
+						{
+							"animation" : "emote_rumble01",
+							"duration" : 2.0,
+							"sound" : "hubert_q19_05_06",
+							"text" : "*Rumbling*"
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "hubert_q19_05_07",
+							"text" : "Did that giant thing move or somethin’? Musta been seein’ things."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "hubert_q19_05_08",
+							"text" : "Now I don’t know what kinda thing could be making noise like that…"
+						},
+						{
+							"duration" : 5.0,
+							"sound" : "hubert_q19_05_09",
+							"text" : "But it’s a big universe and Wonk’s the kinda company to think about sticking a base over lava so…"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_q19_05_10",
+							"text" : "I say we tread careful, alright?"
+						},
+						{
+							"duration" : 2.0,
+							"sound" : "hubert_q19_05_11",
+							"text" : "See ya soon."
+						}
+					],
+					"name" : "HubertTrainIntro",
+					"speaker" : "#{DIALOG_NAME_HUBERT}"
+				}
+			],
+			"speaker" : "#{DIALOG_NAME_HUBERT}",
+			"title" : "Underground Train",
+			"uuid" : "0325c5fd-5b51-47ca-baec-90f99b8366e6"
+		},
+		{
+			"entries" : 
+			[
+				{
+					"audio" : "Dialog - NpcPhone",
+					"lines" : 
+					[
+						{
+							"duration" : 3.0,
+							"sound" : "phae_q19_02_01",
+							"text" : "Hey! You talked with Lorenzo? Great."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "phae_q19_02_02",
+							"text" : "You should get down there as fast as you can, but I need to patch you in."
+						},
+						{
+							"duration" : 6.0,
+							"sound" : "phae_q19_02_03",
+							"text" : "This last floor is locked behind an extra layer of security, fortunately the files you uncovered in the station gave me some clues on how to hack it."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "phae_q19_02_04",
+							"text" : "I already got it working once when we went down, shouldn't be hard to get it going again."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "phae_q19_02_05",
+							"text" : "Hold on a moment while I hack it! I'll be late, I need to round up my mechanics."
+						}
+					],
+					"name" : "PhaeEnterElevator",
+					"speaker" : "#{DIALOG_NAME_PHAE}"
+				}
+			],
+			"speaker" : "#{DIALOG_NAME_PHAE}",
+			"title" : "Underground Train",
+			"uuid" : "a989b0f8-45e0-420e-924e-25d2d5941a22"
+		}
+	]
+}

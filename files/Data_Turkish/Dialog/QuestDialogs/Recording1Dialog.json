@@ -1,0 +1,131 @@
+{
+	"list" : 
+	[
+		{
+			"entries" : 
+			[
+				{
+					"audio" : "Dialog - Recording",
+					"lines" : 
+					[
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q06_03_01",
+							"text" : "Right. Light’s on, look like it's recording. Alright..."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q06_03_02",
+							"text" : "It’s uh…day ten since my ship got shot down in orbit."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q06_03_03",
+							"text" : "I wasn’t gonna do this, but I gotta record somethin'."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_q06_03_04",
+							"text" : "Just in case things go south, you dig?"
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q06_03_05",
+							"text" : "No idea what hit me up there but it was hard and fast."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q06_03_06",
+							"text" : "It's a miracle my hunk-a-junk ship held together during entry."
+						},
+						{
+							"duration" : 5.0,
+							"sound" : "lorenzo_q06_03_07",
+							"text" : "That's Wonk for ya: they make 'em cheap, but they make 'em last…"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_q06_03_08",
+							"text" : "Don’t make ‘em fireproof though."
+						},
+						{
+							"duration" : 5.0,
+							"sound" : "lorenzo_q06_03_09",
+							"text" : "So I crawled out, followed the signage til I got to the nearest comms bunk."
+						},
+						{
+							"duration" : 5.0,
+							"sound" : "lorenzo_q06_03_10",
+							"text" : "I’ve been living off sunshakes, ready-meals...got a mother of a headache."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_q06_03_11",
+							"text" : "Pinged HR. No response, of course."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q06_03_12",
+							"text" : "Keep hearing things, out there. Big things, small things."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q06_03_13",
+							"text" : "Lotsa little clankers going around, tearin' stuff up."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q06_03_14",
+							"text" : "Tried pinging HQ on every company frequency. Zilch."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q06_03_15",
+							"text" : "Ran the math on the food. Got about a week's supplies left."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_q06_03_16",
+							"text" : "After that...it's anyone's guess."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_q06_03_17",
+							"text" : "There's a Wonk Warehouse a ways from here."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q06_03_18",
+							"text" : "This is a homestead planet so it's gotta store produce."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_q06_03_19",
+							"text" : "It's useless to me, but it beats starving."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_q06_03_20",
+							"text" : "Dang. I'd kill for a boiled potato right now."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q06_03_21",
+							"text" : "Okay. Enough bellyachin'. Ma Lazers didn't raise no moaner."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_q06_03_22",
+							"text" : "Lorenzo out."
+						}
+					],
+					"name" : "FindRecordingFirst",
+					"speaker" : "#{DIALOG_NAME_RECORDING}"
+				}
+			],
+			"speaker" : "#{DIALOG_NAME_RECORDING}",
+			"title" : "Recording 1",
+			"uuid" : "abde3f7a-d867-42d3-8d20-7832fa10ee9c"
+		}
+	]
+}

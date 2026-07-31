@@ -1,0 +1,38 @@
+{
+	"LoadingTexts":
+	[
+		{
+			"text": "İki tuvalet kağıdı rulosunu üst üste koyarsanız bir kağıt havlu rulosuna dönüşeceğini biliyor muydunuz?"
+		},
+		{
+			"text": "Arayüz olmadan ekran görüntüsü almak isterseniz Alt + Z tuşlarına basarak arayüzü kapatıp açabilirsiniz."
+		},
+		{
+			"text": "Yapı blokları sol fare tuşuna basılı tutulup sürüklenerek boyutlandırılabilir."
+		},
+		{
+			"text": "Sürücü koltuğuna bir düğme veya şalter bağlayıp koltukta otururken aktif edebilirsiniz."
+		},
+		{
+			"text": "Herhangi bir parçayı Q veya Shift + Q tuşlarına basarak döndürebilirsiniz."
+		},
+		{
+			"text": "Kontrolcü (Controller), harika dönüşen makineler yapmanızı sağlar, denemeyi unutmayın!"
+		},
+		{
+			"text": "Yapınız devrilirse, krikoyu (Lift) kullanarak her zaman tekrar düzeltebilirsiniz."
+		},
+		{
+			"text": "Başlamak için ihtiyacınız olan tüm bilgiler Tamirci El Kitabında (Handbook) mevcuttur!"
+		},
+		{
+			"text": "Kendi tasarımlarınızın ustası sizsiniz! Burada doğru ya da yanlış yok."
+		},
+		{
+			"text": "Tasarımınız istediğiniz gibi çalışmazsa, ona sadece 'sanat' diyelim."
+		},
+		{
+			"text": "Ctrl + F tuşlarına basarak envanterde ve şablon menüsünde arama yapabilirsiniz."
+		}
+	]
+}

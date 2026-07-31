@@ -1,0 +1,88 @@
+{
+	"list" : 
+	[
+		{
+			"entries" : 
+			[
+				{
+					"audio" : "Dialog - Npc",
+					"hideInLogbook" : true,
+					"lines" : 
+					[
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_q19_08_01",
+							"text" : "Shiver my shallots, look at that thing!"
+						}
+					],
+					"name" : "hubert_dbi_01",
+					"speaker" : "#{DIALOG_NAME_HUBERT}"
+				},
+				{
+					"audio" : "Dialog - Npc",
+					"hideInLogbook" : true,
+					"lines" : 
+					[
+						{
+							"duration" : 4.0,
+							"sound" : "hubert_q19_08_02",
+							"text" : "Oh no no no no, get us outta here!"
+						}
+					],
+					"name" : "hubert_dbi_02",
+					"speaker" : "#{DIALOG_NAME_HUBERT}"
+				},
+				{
+					"audio" : "Dialog - Npc",
+					"hideInLogbook" : true,
+					"lines" : 
+					[
+						{
+							"duration" : 4.0,
+							"sound" : "hubert_q19_08_03",
+							"text" : "Get us out, get us out, get us out!"
+						}
+					],
+					"name" : "hubert_dbi_03",
+					"speaker" : "#{DIALOG_NAME_HUBERT}"
+				},
+				{
+					"audio" : "Dialog - Npc",
+					"hideInLogbook" : true,
+					"lines" : 
+					[
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_q19_08_04",
+							"text" : "Rack my wrenches, it’s huge."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_q19_08_05",
+							"text" : "Kinda thing could move a planet."
+						}
+					],
+					"name" : "lorenzo_dbi_01",
+					"speaker" : "#{DIALOG_NAME_LORENZO}"
+				},
+				{
+					"audio" : "Dialog - Npc",
+					"hideInLogbook" : true,
+					"lines" : 
+					[
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q19_08_06",
+							"text" : "We’re gettin’ outta here, hotshot! Pronto!"
+						}
+					],
+					"name" : "lorenzo_dbi_02",
+					"speaker" : "#{DIALOG_NAME_LORENZO}"
+				}
+			],
+			"speaker" : "#{DIALOG_NAME_HUBERT}",
+			"title" : "In the Trainstation",
+			"uuid" : "0923dcf5-8fb0-43d8-99a0-61bf427c0ecf"
+		}
+	]
+}

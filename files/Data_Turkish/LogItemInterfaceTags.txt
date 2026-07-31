@@ -1,0 +1,79 @@
+﻿LOG_CRASHED_SHIP_TITLE Düşen Gemi
+LOG_CRASHED_SHIP_DESC Gemi koordinatlarını yakınlarda tutmakta fayda var. Bu gemi gezegenden tek kaçış yolunuz olabilir. Onu tekrar çalışır hale getirmenin bir yolu olabilir. Pusulada takip etmek için hedef noktası düğmesine basın.
+
+LOG_MECHANIC_STATION_TITLE Tamirci İstasyonu
+LOG_MECHANIC_STATION_DESC Her Tamirci için evden uzaktaki ev. İnşa etmek ve hayatta kalmak için gerekli araçlara sahip olmalı. Pusulada takip etmek için hedef noktası düğmesine basın.
+
+LOG_PACKINGSTATION_VEG_TITLE Sebze Paketleme İstasyonu
+LOG_PACKINGSTATION_VEG_DESC Sebzeleri Paketleme İstasyonuna getirin, kasalara paketleyip Sığınağa teslim edin. Pusulada takip etmek için hedef noktası düğmesine basın.
+
+LOG_PACKINGSTATION_FRUIT_TITLE Meyve Paketleme İstasyonu
+LOG_PACKINGSTATION_FRUIT_DESC Meyveleri Paketleme İstasyonuna getirin, kasalara paketleyip Sığınağa teslim edin. Pusulada takip etmek için hedef noktası düğmesine basın.
+
+LOG_HIDEOUT_TITLE Sığınak
+LOG_HIDEOUT_DESC Çiftçiler kontrolden çıkan robotlar yüzünden zor zamanlar geçiriyor. Arada bir onları ziyaret edin ve takas yapın. Pusulada takip etmek için hedef noktası düğmesine basın.
+
+LOG_GARAGE_TITLE Hurda Garajı
+LOG_GARAGE_DESC Hurda Garajı, şablonlardan yapıların inşa edilebildiği bir yerdir. İkinci katta bir kontrol paneli var gibi görünüyor. Pusulada takip etmek için hedef noktası düğmesine basın.
+
+LOG_MININGHUB_TITLE Madencilik Merkezi
+LOG_MININGHUB_DESC Madencilik Merkezi, çöküşten önce madende merkezi bir rol oynamış gibi görünüyor. İnşa etmek ve hayatta kalmak için gerekli araçlara sahip olmalı. Pusulada takip etmek için hedef noktası düğmesine basın.
+
+LOG_WAREHOUSE_KEY_TITLE Depo Anahtarı
+LOG_WAREHOUSE_KEY_DESC Deponun incelenmesi gerekiyor. Ancak içeri girmeden önce bolca patates mermisi ve yiyecek stoklamak iyi bir fikir olacaktır. Depo son derece tehlikeli bir yerdir. İçeri girdikten sonra yavaş ve taktiksel ilerleyin.
+
+LOG_WAREHOUSE_MASTERKEY_TITLE Depo Ana Anahtarı
+LOG_WAREHOUSE_MASTERKEY_DESC Depodaki yasaklı bir alana erişim sağlayan çok nadir bir ana anahtar.
+
+LOG_UNDERGROUND_ELEVATOR_01_TITLE Çöken Maden Anahtarı
+LOG_UNDERGROUND_ELEVATOR_01_DESC Kazı adasındaki eski madenin kilidini açan bir anahtar. İçinde ne olduğu hakkında çok az şey biliniyor.
+
+LOG_ACCESSCARD_01_TITLE Erişim Kartı 1
+LOG_ACCESSCARD_01_DESC Wonk yöneticilerinden biri bu erişim kartını düşürmüş olmalı. Yeraltı asansör seviyeleri şirketin ödeme sistemiyle korunuyor. Bu kart, banka kotası karşılandıkça ek katların kilidini açar.
+
+LOG_ACCESSCARD_02_TITLE Erişim Kartı 2
+LOG_ACCESSCARD_02_DESC Wonk yöneticilerinden biri bu erişim kartını düşürmüş olmalı. Yeraltı asansör seviyeleri şirketin ödeme sistemiyle korunuyor. Bu kart, banka kotası karşılandıkça ek katların kilidini açar.
+
+LOG_ACCESSCARD_03_TITLE Erişim Kartı 3
+LOG_ACCESSCARD_03_DESC Wonk yöneticilerinden biri bu erişim kartını düşürmüş olmalı. Yeraltı asansör seviyeleri şirketin ödeme sistemiyle korunuyor. Bu kart, banka kotası karşılandıkça ek katların kilidini açar.
+
+LOG_ACCESSCARD_04_TITLE Erişim Kartı 4
+LOG_ACCESSCARD_04_DESC Wonk yöneticilerinden biri bu erişim kartını düşürmüş olmalı. Yeraltı asansör seviyeleri şirketin ödeme sistemiyle korunuyor. Bu kart, banka kotası karşılandıkça ek katların kilidini açar.
+
+LOG_GROWLAB_01_TITLE Büyütme Laboratuvarı 1
+LOG_GROWLAB_01_DESC Çiftçiler bu tesisleri Wonk tarafından düzenlenmeyen tohumları yetiştirmek ve deney yapmak için kullandılar, ancak şimdi robotlar tarafından istila edildi. Büyütme Laboratuvarı tehlikeli bir yerdir. İyi teçhizatla gitmeniz önerilir. Bu laboratuvar havuç tohumları içerebilir...
+
+LOG_GROWLAB_02_TITLE Büyütme Laboratuvarı 2
+LOG_GROWLAB_02_DESC Çiftçiler bu tesisleri Wonk tarafından düzenlenmeyen tohumları yetiştirmek ve deney yapmak için kullandılar, ancak şimdi robotlar tarafından istila edildi. Büyütme Laboratuvarı tehlikeli bir yerdir. İyi teçhizatla gitmeniz önerilir. Bu laboratuvar kırmızı pancar tohumları içerebilir...
+
+LOG_GROWLAB_03_TITLE Büyütme Laboratuvarı 3
+LOG_GROWLAB_03_DESC Çiftçiler bu tesisleri Wonk tarafından düzenlenmeyen tohumları yetiştirmek ve deney yapmak için kullandılar, ancak şimdi robotlar tarafından istila edildi. Büyütme Laboratuvarı tehlikeli bir yerdir. İyi teçhizatla gitmeniz önerilir. Bu laboratuvar muz tohumları içerebilir...
+
+LOG_GROWLAB_04_TITLE Büyütme Laboratuvarı 4
+LOG_GROWLAB_04_DESC Çiftçiler bu tesisleri Wonk tarafından düzenlenmeyen tohumları yetiştirmek ve deney yapmak için kullandılar, ancak şimdi robotlar tarafından istila edildi. Büyütme Laboratuvarı tehlikeli bir yerdir. İyi teçhizatla gitmeniz önerilir. Bu laboratuvar yaban mersini tohumları içerebilir...
+
+LOG_GROWLAB_05_TITLE Büyütme Laboratuvarı 5
+LOG_GROWLAB_05_DESC Çiftçiler bu tesisleri Wonk tarafından düzenlenmeyen tohumları yetiştirmek ve deney yapmak için kullandılar, ancak şimdi robotlar tarafından istila edildi. Büyütme Laboratuvarı tehlikeli bir yerdir. İyi teçhizatla gitmeniz önerilir. Bu laboratuvar portakal tohumları içerebilir...
+
+LOG_GROWLAB_06_TITLE Büyütme Laboratuvarı 6
+LOG_GROWLAB_06_DESC Çiftçiler bu tesisleri Wonk tarafından düzenlenmeyen tohumları yetiştirmek ve deney yapmak için kullandılar, ancak şimdi robotlar tarafından istila edildi. Büyütme Laboratuvarı tehlikeli bir yerdir. İyi teçhizatla gitmeniz önerilir. Bu laboratuvar brokoli tohumları içerebilir...
+
+LOG_GROWLAB_07_TITLE Büyütme Laboratuvarı 7
+LOG_GROWLAB_07_DESC Çiftçiler bu tesisleri Wonk tarafından düzenlenmeyen tohumları yetiştirmek ve deney yapmak için kullandılar, ancak şimdi robotlar tarafından istila edildi. Büyütme Laboratuvarı tehlikeli bir yerdir. İyi teçhizatla gitmeniz önerilir. Bu laboratuvar ananas tohumları içerebilir...
+
+LOG_AUDIOLOG_SUMMARY ÖZET
+
+LOG_AUDIOLOG_01_TITLE Ses Kaydı 1
+LOG_AUDIOLOG_01_DESC Mahsur kalan Lorenzo Lazers adlı Wonk tamircisinden kurtarılan bir kayıt. Gemisi gezegene düştükten ve erzakları tükendikten sonra erzak bulma umuduyla en yakın Wonk Deposuna doğru yola çıkar.
+
+LOG_AUDIOLOG_02_TITLE Ses Kaydı 2
+LOG_AUDIOLOG_02_DESC Depoya giderken aç kalan ve çıldıran robotlar tarafından avlanan Lorenzo, saldırganlardan korunmak için bazı silahlar yapmayı başardı. Kaderi şimdilik bilinmiyor.
+
+LOG_AUDIOLOG_03_TITLE Ses Kaydı 3
+LOG_AUDIOLOG_03_DESC Uzun süre Depoda sıkışıp kalan Lorenzo, gezegenden çıkmanın bir yolunu bulması gerektiğini anlar. Deponun üst kısmından gelen yüksek uğultu seslerinden etkilenerek araştırmaya karar verir.
+
+LOG_BABYWOC_WHISTLE_TITLE Yeni En İyi Arkadaş
+LOG_BABYWOC_WHISTLE_DESC Dostunuzu çağırmak veya geri çağırmak için düdüğü kullanın. Hayatta kalmanıza yardımcı olmak için bir canlandırma bageti ve bir ışık çubuğu taşıyabilir.
+
+LOG_LORENZO_PHOTO_TITLE Mama Lazers Fotoğraf Çerçevesi
+LOG_LORENZO_PHOTO_DESC Güzel anıları olan değerli bir fotoğraf. Lorenzo'ya geri götürün.

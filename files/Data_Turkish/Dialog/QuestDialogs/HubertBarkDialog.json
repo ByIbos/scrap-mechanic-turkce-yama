@@ -1,0 +1,114 @@
+{
+	"list" : 
+	[
+		{
+			"entries" : 
+			[
+				{
+					"audio" : "Dialog - Npc",
+					"lines" : 
+					[
+						{
+							"animation" : "emote_surprised",
+							"duration" : 4.0,
+							"sound" : "hubert_bi01_01",
+							"text" : "Thunderation! Don’t sneak up on me like that."
+						}
+					],
+					"name" : "hubert_bark_01",
+					"speaker" : "#{DIALOG_NAME_HUBERT}"
+				},
+				{
+					"audio" : "Dialog - Npc",
+					"lines" : 
+					[
+						{
+							"duration" : 4.0,
+							"sound" : "hubert_bi01_02",
+							"text" : "You stay safe out there, y’hear?"
+						}
+					],
+					"name" : "hubert_bark_02",
+					"speaker" : "#{DIALOG_NAME_HUBERT}"
+				},
+				{
+					"audio" : "Dialog - Npc",
+					"lines" : 
+					[
+						{
+							"animation" : "emote_lookaround",
+							"duration" : 4.0,
+							"sound" : "hubert_bi01_03",
+							"text" : "Keep your Spud Gun close and your friends closer."
+						}
+					],
+					"name" : "hubert_bark_03",
+					"speaker" : "#{DIALOG_NAME_HUBERT}"
+				},
+				{
+					"audio" : "Dialog - Npc",
+					"lines" : 
+					[
+						{
+							"duration" : 4.0,
+							"sound" : "hubert_bi01_04",
+							"text" : "We’re countin’ on ya, Mechanic!"
+						}
+					],
+					"name" : "hubert_bark_04",
+					"speaker" : "#{DIALOG_NAME_HUBERT}"
+				}
+			],
+			"hideInLogbook" : true,
+			"speaker" : "#{DIALOG_NAME_HUBERT}",
+			"title" : "Barks Hubert",
+			"uuid" : "323f9af4-4eea-4cb1-b301-d5573eccc6de"
+		},
+		{
+			"entries" : 
+			[
+				{
+					"audio" : "Dialog - NpcPhone",
+					"lines" : 
+					[
+						{
+							"duration" : 4.0,
+							"sound" : "hubert_q20_03_01",
+							"text" : "Bless my beets, I can’t believe it’s done. You’re finally leavin’ huh?"
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "hubert_q20_03_02",
+							"text" : "You know the strangest part about all this? I’m almost scared to see y’all go."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_q20_03_03",
+							"text" : "But, not ‘poopin' my breeches’ scared, you know? More the good kind."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "hubert_q20_03_04",
+							"text" : "I ain’t been the bad kinda scared for a while. Not since we ran into each other."
+						},
+						{
+							"duration" : 5.0,
+							"sound" : "hubert_q20_03_05",
+							"text" : "Thunderation, if it weren’t for you, I’d probably be huddling on them hills, sucking on sunshake."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_q20_03_06",
+							"text" : "But you made me free. You made us all free. Thank you."
+						}
+					],
+					"name" : "HubertBlastoff",
+					"speaker" : "#{DIALOG_NAME_HUBERT}"
+				}
+			],
+			"speaker" : "#{DIALOG_NAME_HUBERT}",
+			"title" : "Blast off",
+			"uuid" : "393fcbbd-0851-4910-9a10-d2f9754dac92"
+		}
+	]
+}

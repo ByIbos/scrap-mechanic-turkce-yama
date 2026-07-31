@@ -1,0 +1,232 @@
+{
+	"list" : 
+	[
+		{
+			"entries" : 
+			[
+				{
+					"audio" : "Dialog - NpcPhone",
+					"lines" : 
+					[
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_q12_01_01",
+							"text" : "Ey, hotshot! It’s Lorenzo."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_q12_01_02",
+							"text" : "Listen, I was thinkin’ about that gyro-core."
+						},
+						{
+							"duration" : 5.0,
+							"sound" : "lorenzo_q12_01_03",
+							"text" : "That hub’s sitting on a strata of bedrock. Real tough stuff, you get me?"
+						},
+						{
+							"duration" : 6.0,
+							"sound" : "lorenzo_q12_01_04",
+							"text" : "Either you use the infrastructure Wonk put together already, or you ain’t getting through it at all."
+						},
+						{
+							"duration" : 5.0,
+							"sound" : "lorenzo_q12_01_05",
+							"text" : "Way I see it, that mine’s been left on its own for a while. Musta gone into safe mode."
+						},
+						{
+							"duration" : 5.0,
+							"sound" : "lorenzo_q12_01_06",
+							"text" : "And I don’t think clankers do maintenance, seein’ how they’ve all gone homicidal."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q12_01_07",
+							"text" : "Now the hub should be a standard Wonk Planetary Mining Hub."
+						},
+						{
+							"duration" : 6.0,
+							"sound" : "lorenzo_q12_01_08",
+							"text" : "Meanin’ it’s mostly automated. Could be operated by one person when it’s fully powered."
+						},
+						{
+							"duration" : 5.0,
+							"sound" : "lorenzo_q12_01_09",
+							"text" : "So here’s what I’m gonna do: I’ll head back to my ship, see if I can salvage my gear."
+						},
+						{
+							"duration" : 5.0,
+							"sound" : "lorenzo_q12_01_10",
+							"text" : "I’ll stop by some ruins, try to salvage anything I need to keep that place goin’."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q12_01_11",
+							"text" : "All you gotta do is find some batteries to power the Mining Hub stations."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q12_01_12",
+							"text" : "Should be enough to bring that place back to life, get it running."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q12_01_13",
+							"text" : "I’ll be there soon as I can, okay? Just don’t do nothin’ I wouldn’t do."
+						},
+						{
+							"duration" : 2.0,
+							"sound" : "lorenzo_q12_01_14",
+							"text" : "Lorenzo out."
+						}
+					],
+					"name" : "LorenzoActivateHub",
+					"speaker" : "#{DIALOG_NAME_LORENZO}"
+				},
+				{
+					"audio" : "Dialog - NpcPhone",
+					"lines" : 
+					[
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q12_02_01",
+							"text" : "How’s it hangin’ hotshot? You workin’ hard or hardly working, eh?"
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q12_02_02",
+							"text" : "Ah, I kid. I know you been knocking it outta the park."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q12_02_03",
+							"text" : "Listen, I musta forgot to tell you, but the batteries alone won’t do it."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q12_02_04",
+							"text" : "Soon as you got ‘em all in place, you need to throw the breaker."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q12_02_05",
+							"text" : "It’s a HUGE lever, you can’t miss it. Alright, hotshot? Lorenzo out!"
+						}
+					],
+					"name" : "PullTheSwitch",
+					"speaker" : "#{DIALOG_NAME_LORENZO}"
+				},
+				{
+					"audio" : "Dialog - NpcPhone",
+					"lines" : 
+					[
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_q12_03_01",
+							"text" : "Yo, hotshot! Ey! Can you hear me? Hello?"
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q12_03_02",
+							"text" : "There you are. Musta butt-dialed me. Didn’t mean to pry but…"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_q12_03_03",
+							"text" : "Were you talking to a Wonky? "
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q12_03_04",
+							"text" : "You ain’t never heard of it? It’s the company mascot!"
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q12_03_05",
+							"text" : "They made a whole hullabaloo about it and everything."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q12_03_06",
+							"text" : "Apparently some bigwig’s kid drew it as a huge lizard and it stuck."
+						},
+						{
+							"duration" : 5.0,
+							"sound" : "lorenzo_q12_03_07",
+							"text" : "Of course, everybody hated it but they’d already spent all the money on ads…"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_q12_03_08",
+							"text" : "So they made him the face of the company store."
+						},
+						{
+							"duration" : 5.0,
+							"sound" : "lorenzo_q12_03_09",
+							"text" : "Then stuck one company store in every Mining Hub in every. Single. Planet."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q12_03_10",
+							"text" : "But Wonk being Wonk, they couldn’t let well enough alone, eh?"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_q12_03_11",
+							"text" : "Hadda squeeze all the money they could outta it."
+						},
+						{
+							"duration" : 6.0,
+							"sound" : "lorenzo_q12_03_12",
+							"text" : "So what they did was, they gave us all the drillbits and the tools we needed for free, eh?"
+						},
+						{
+							"duration" : 5.0,
+							"sound" : "lorenzo_q12_03_13",
+							"text" : "But the real primo stuff? The explosives and the high-tech Sticky Wheels?"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_q12_03_14",
+							"text" : "They stuck ‘em behind a paywall."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q12_03_15",
+							"text" : "You wanted ‘em? You had to fork over part of your quota."
+						},
+						{
+							"duration" : 5.0,
+							"sound" : "lorenzo_q12_03_16",
+							"text" : "Look for some valuables nearby. Anything big and shiny and expensive-lookin’."
+						},
+						{
+							"duration" : 5.0,
+							"sound" : "lorenzo_q12_03_17",
+							"text" : "I know they look useless, but I’m sure we can find more all over the place."
+						},
+						{
+							"duration" : 5.0,
+							"sound" : "lorenzo_q12_03_18",
+							"text" : "The good news is that I know the prices look crazy, but regular deposits add up."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q12_03_19",
+							"text" : "You’ll be getting your mitts on the good stuff in no time, you get me?"
+						},
+						{
+							"duration" : 5.0,
+							"sound" : "lorenzo_q12_03_20",
+							"text" : "Yes sir, we’re gonna be down and off this rock before you can say gabbagool!"
+						}
+					],
+					"name" : "LorenzoPlaceValuable",
+					"speaker" : "#{DIALOG_NAME_LORENZO}"
+				}
+			],
+			"speaker" : "#{DIALOG_NAME_LORENZO}",
+			"title" : "Lorenzo Mining hub",
+			"uuid" : "3dd519c1-44df-4a35-a966-82cb0a445217"
+		}
+	]
+}

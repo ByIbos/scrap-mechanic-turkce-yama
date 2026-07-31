@@ -1,0 +1,376 @@
+{
+	"list" : 
+	[
+		{
+			"entries" : 
+			[
+				{
+					"audio" : "Dialog - NpcPhone",
+					"lines" : 
+					[
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q11_01_01",
+							"text" : "Ey, hotshot, what’s cookin’? It’s your pal, Lorenzo!"
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q11_01_02",
+							"text" : "You know how hard it is to get proper reception on this rock?"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_q11_01_03",
+							"text" : "Aw buddy you won’t believe what I went through!"
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q11_01_04",
+							"text" : "What? You thought a lil’ explosion could stop me? Fat chance!"
+						},
+						{
+							"duration" : 4.5,
+							"sound" : "lorenzo_q11_01_05",
+							"text" : "When I knew the place was gonna blow, I went for that package drop."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q11_01_06",
+							"text" : "Barely held onto it when the whole place went kablooey!"
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q11_01_07",
+							"text" : "I’m telling you hotshot, I rode that thing like a wave."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q11_01_08",
+							"text" : "I musta looked cool as all getout...until I hadda land."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_q11_01_09",
+							"text" : "Not gonna mince words: it was pretty rough."
+						},
+						{
+							"duration" : 6.5,
+							"sound" : "lorenzo_q11_01_10",
+							"text" : "Luckily I landed in some meadow. It’s a good thing I’m great with my hands, cause I made me a splint."
+						},
+						{
+							"duration" : 5.0,
+							"sound" : "lorenzo_q11_01_11",
+							"text" : "Who needs insurance when you got some good scrap lyin’ around, am I right?"
+						},
+						{
+							"duration" : 5.5,
+							"sound" : "lorenzo_q11_01_12",
+							"text" : "Anyway, I was looking for materials when I caught me a bot, popped its headbox."
+						},
+						{
+							"duration" : 4.5,
+							"sound" : "lorenzo_q11_01_13",
+							"text" : "I wanted to see what was up with them, why they’d gone all feral."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q11_01_14",
+							"text" : "Know what I found? Zilch, Nothing. It was all factory standard."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q11_01_15",
+							"text" : "Meanin’ this is software. And all I know about software…"
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q11_01_16",
+							"text" : "Is that some pencil neck back at Galactic HQ is writing it."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_q11_01_17",
+							"text" : "That’s all the proof we’re gonna need."
+						},
+						{
+							"duration" : 6.5,
+							"sound" : "lorenzo_q11_01_18",
+							"text" : "People gotta know, hotshot. And our best chance for that to happen is to get that gyro-core."
+						},
+						{
+							"duration" : 6.0,
+							"sound" : "lorenzo_q11_01_19",
+							"text" : "Thankfully, I kept the coordinates for that place we found back at the Warehouse."
+						},
+						{
+							"duration" : 3.5,
+							"sound" : "lorenzo_q11_01_20",
+							"text" : "I’ll ping them to ya, so meet me there, alright?"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_q11_01_21",
+							"text" : "Lorenzo, out."
+						}
+					],
+					"name" : "Start",
+					"speaker" : "#{DIALOG_NAME_LORENZO}"
+				},
+				{
+					"audio" : "Dialog - NpcPhone",
+					"lines" : 
+					[
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_q11_02_01",
+							"text" : "Ey, hotshot, how’s it hangin’?"
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q11_02_02",
+							"text" : "Did you see that big scary thing that is flying by?"
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q11_02_03",
+							"text" : "That’s a Seekerbot. Planet-class. Ain’t no pushover, that one."
+						},
+						{
+							"duration" : 4.5,
+							"sound" : "lorenzo_q11_02_04",
+							"text" : "Wonk uses those for planetary security, orbital defense, the works."
+						},
+						{
+							"duration" : 4.5,
+							"sound" : "lorenzo_q11_02_05",
+							"text" : "These bad boys got enough firepower to take down a pirate fleet!"
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q11_02_06",
+							"text" : "Yes sir, they’re bad news...unless you’re working for Wonk."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_q11_02_07",
+							"text" : "See, them Seekers got this IFF system."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q11_02_08",
+							"text" : "That’s fancy-schmancy for “Identify Friend or Foe.”"
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q11_02_09",
+							"text" : "Means if you’re a Wonk guy or gal or other, you’re safe."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_q11_02_10",
+							"text" : "But this one...this one ain’t that way at all."
+						},
+						{
+							"duration" : 4.5,
+							"sound" : "lorenzo_q11_02_11",
+							"text" : "See, back when I was at the Warehouse, I was gonna grab onto it."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q11_02_12",
+							"text" : "Plan was, I’d get snatched, then brought to a retrieval center."
+						},
+						{
+							"duration" : 5.0,
+							"sound" : "lorenzo_q11_02_13",
+							"text" : "Someone would come by eventually, and Lorenzo would be home free!"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_q11_02_14",
+							"text" : "But it didn’t go that way, not one bit."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q11_02_15",
+							"text" : "You know what that bunch bolts did, soon as it saw me?"
+						},
+						{
+							"duration" : 5.0,
+							"sound" : "lorenzo_q11_02_16",
+							"text" : "Peppered me with missiles it did. Rained down on me like hellfire!"
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q11_02_17",
+							"text" : "So I did the only thing I could do that made sense: I let go."
+						},
+						{
+							"duration" : 5.0,
+							"sound" : "lorenzo_q11_02_18",
+							"text" : "I fell and fell… SMACK DAB into that Trashbot’s caboose and like they say…"
+						},
+						{
+							"duration" : 2.5,
+							"sound" : "lorenzo_q11_02_19",
+							"text" : "The rest is history."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q11_02_20",
+							"text" : "Listen, hotshot, thanks for the distraction."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q11_02_21",
+							"text" : "Truth is, I’m in a situation I don’t wanna deal with."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q11_02_22",
+							"text" : "But Ma Lazers didn’t raise no quitter, no sir!"
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q11_02_23",
+							"text" : "See ya soon, alright?"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_q11_02_24",
+							"text" : "Lorenzo, out!"
+						}
+					],
+					"name" : "LorenzoCall",
+					"speaker" : "#{DIALOG_NAME_LORENZO}"
+				},
+				{
+					"audio" : "Dialog - Npc",
+					"lines" : 
+					[
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q11_03_01",
+							"text" : "There’s the mechanic of the hour! How’s it hanging eh?"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_q11_03_02",
+							"text" : "Ah come on, don’t be so modest."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q11_03_03",
+							"text" : "If it weren’t for you, I’d still be soaking in trash water!"
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q11_03_04",
+							"text" : "Listen, hotshot, I think I figured how to get us off this rock."
+						},
+						{
+							"duration" : 4.5,
+							"sound" : "lorenzo_q11_03_05",
+							"text" : "Remember how I told you I saw this place back in that Wonk office?"
+						},
+						{
+							"duration" : 5.0,
+							"sound" : "lorenzo_q11_03_06",
+							"text" : "It's a mine. Planetary-class. Means it's loaded with some real heavy-duty stuff."
+						},
+						{
+							"duration" : 6.0,
+							"sound" : "lorenzo_q11_03_07",
+							"text" : "And heavy-duty stuff means heavy-duty power. Those kinds tools need gyro-cores."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q11_03_08",
+							"text" : "You see where I'm going with this?"
+						},
+						{
+							"duration" : 3.5,
+							"sound" : "lorenzo_q11_03_09",
+							"text" : "We jes’ need a big one, some power tools, some alloys."
+						},
+						{
+							"duration" : 3.5,
+							"sound" : "lorenzo_q11_03_10",
+							"text" : "We do that and bada-bing, bada-boom, we fix your ship!"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_q11_03_11",
+							"text" : "We can get off this planet whenever we want!"
+						},
+						{
+							"duration" : 6.0,
+							"sound" : "lorenzo_q11_03_12",
+							"text" : "All you gotta do, is go out there, past the water. And get into this mine with this here key."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q11_03_13",
+							"text" : "Don’t worry your pretty head about the first part. I got it all figured out."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_q11_03_14",
+							"text" : "Courtesy of Wonk heavy ordnance, ‘course."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_q11_03_15",
+							"text" : "Come on, you can do the honors."
+						}
+					],
+					"name" : "MeetLorenzo",
+					"speaker" : "#{DIALOG_NAME_LORENZO}"
+				},
+				{
+					"audio" : "Dialog - Npc",
+					"lines" : 
+					[
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_q11_04_01",
+							"text" : "Hotshot! Before you go…"
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q11_04_02",
+							"text" : "I got this thing I was able to salvage. Real primo stuff."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_q11_04_03",
+							"text" : "I call it the Boombox. It’s real loud."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q11_04_04",
+							"text" : "Hope you don’t mind, but I loaded it with my mixtape."
+						},
+						{
+							"callback" : "cl_e_giveBoombox",
+							"duration" : 3.0,
+							"sound" : "lorenzo_q11_04_05",
+							"text" : "Real fire stuff from back home. You’ll see."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_q11_04_06",
+							"text" : "There ya go! See you at the mines!"
+						}
+					],
+					"name" : "RaiseBridge",
+					"speaker" : "#{DIALOG_NAME_LORENZO}"
+				}
+			],
+			"speaker" : "#{DIALOG_NAME_LORENZO}",
+			"title" : "Down Below",
+			"uuid" : "77c5b04f-6d14-42d7-a947-b4623a84f82a"
+		}
+	]
+}

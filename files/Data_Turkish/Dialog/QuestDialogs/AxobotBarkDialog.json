@@ -1,0 +1,151 @@
+{
+	"list" : 
+	[
+		{
+			"entries" : 
+			[
+				{
+					"audio" : "Dialog - Npc",
+					"lines" : 
+					[
+						{
+							"duration" : 4.0,
+							"sound" : "axobot_bo01",
+							"text" : "Oh! Hey, hey, hey, hello, come here! I got something that might interest ya!"
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "axobot_bo02",
+							"text" : "Wow welcome! Check it out, I got a lot of things in store for you, have a look!"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "axobot_bo03",
+							"text" : "Wow hey! Welcome! I have a lot of things in store, yeah!"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "axobot_bo04",
+							"text" : "Premium Goods at Exclusive Prices."
+						},
+						{
+							"duration" : 2.0,
+							"sound" : "axobot_bo05",
+							"text" : "Ready to buy?"
+						}
+					],
+					"name" : "AxobotOpen",
+					"speaker" : "#{DIALOG_NAME_AXOBOT}"
+				},
+				{
+					"audio" : "Dialog - Npc",
+					"lines" : 
+					[
+						{
+							"duration" : 2.0,
+							"sound" : "axobot_bc101",
+							"text" : "Cha-ching!"
+						},
+						{
+							"duration" : 2.0,
+							"sound" : "axobot_bc102",
+							"text" : "Thanks!"
+						},
+						{
+							"duration" : 2.0,
+							"sound" : "axobot_bc103",
+							"text" : "Nice!"
+						},
+						{
+							"duration" : 2.0,
+							"sound" : "axobot_bc104",
+							"text" : "Great!"
+						},
+						{
+							"duration" : 2.0,
+							"sound" : "axobot_bc105",
+							"text" : "You are welcome!"
+						},
+						{
+							"duration" : 2.0,
+							"sound" : "axobot_bc106",
+							"text" : "All right!"
+						},
+						{
+							"duration" : 2.0,
+							"sound" : "axobot_bc107",
+							"text" : "Thanks!"
+						}
+					],
+					"name" : "AxobotConfirm",
+					"speaker" : "#{DIALOG_NAME_AXOBOT}"
+				},
+				{
+					"audio" : "Dialog - Npc",
+					"lines" : 
+					[
+						{
+							"duration" : 2.0,
+							"sound" : "axobot_bc201",
+							"text" : "Wow that's amazing, wow!"
+						},
+						{
+							"duration" : 2.0,
+							"sound" : "axobot_bc202",
+							"text" : "Wow, just what I was looking for, thanks!"
+						},
+						{
+							"duration" : 2.0,
+							"sound" : "axobot_bc203",
+							"text" : "That was a great deal, all right!"
+						},
+						{
+							"duration" : 2.0,
+							"sound" : "axobot_bc204",
+							"text" : "Every credit saved is a credit wasted."
+						}
+					],
+					"name" : "AxobotConfirm2",
+					"speaker" : "#{DIALOG_NAME_AXOBOT}"
+				},
+				{
+					"audio" : "Dialog - Npc",
+					"lines" : 
+					[
+						{
+							"duration" : 4.0,
+							"sound" : "axobot_bcl01",
+							"text" : "What? Okay, all right, all right, bye bye, see you next time, thank you for shopping!"
+						},
+						{
+							"duration" : 2.0,
+							"sound" : "axobot_bcl02",
+							"text" : "Oh, that's it? All right, see you next time. Bye!"
+						},
+						{
+							"duration" : 2.0,
+							"sound" : "axobot_bcl03",
+							"text" : "What? Is that all? All right, bye, see you next time, bye bye!"
+						},
+						{
+							"duration" : 2.0,
+							"sound" : "axobot_bcl04",
+							"text" : "All right, we done? Come back when you got some more, bye!"
+						},
+						{
+							"duration" : 2.0,
+							"sound" : "axobot_bcl05",
+							"text" : "Thank you for shopping, please come again. Bye!"
+						}
+					],
+					"name" : "AxobotClose",
+					"speaker" : "#{DIALOG_NAME_AXOBOT}"
+				}
+			],
+			"hideInLogbook" : true,
+			"speaker" : "#{DIALOG_NAME_AXOBOT}",
+			"title" : "Axobot Barks",
+			"uuid" : "3c34771e-60ef-4f8c-ab55-aa020ffecd50"
+		}
+	]
+}

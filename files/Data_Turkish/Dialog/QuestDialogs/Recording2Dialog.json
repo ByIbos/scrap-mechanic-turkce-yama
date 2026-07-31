@@ -1,0 +1,171 @@
+{
+	"list" : 
+	[
+		{
+			"entries" : 
+			[
+				{
+					"audio" : "Dialog - Recording",
+					"lines" : 
+					[
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q06_04_01",
+							"text" : "Ran outta pages in the company calendar. Don't know the date."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q06_04_02",
+							"text" : "Don't know what's going on on this kooky butt planet neither."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q06_04_03",
+							"text" : "But if I don't make this log, ain't no one gonna believe me."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q06_04_04",
+							"text" : "I set out, like I was gonna. Made good time to the Warehouse."
+						},
+						{
+							"duration" : 5.0,
+							"sound" : "lorenzo_q06_04_05",
+							"text" : "Wasn't a soul in sight. Homesteads are sparse, but this was deserted."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q06_04_06",
+							"text" : "Got so distracted I didn't even notice the Farmbot."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_q06_04_07",
+							"text" : "Damn clanker tried to grab me, barely dodged it."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q06_04_08",
+							"text" : "Before I knew it, they were comin' outta the woodwork!"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_q06_04_09",
+							"text" : "I'm telling you paisan, as I live and breathe."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q06_04_10",
+							"text" : "Those mothers acted like they were trynna to corral me."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q06_04_11",
+							"text" : "I ain't never seen no utility bot work like that."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q06_04_12",
+							"text" : "Bu Ma Lazers didn't raise no slouch. I slipped those clankers!"
+						},
+						{
+							"duration" : 5.0,
+							"sound" : "lorenzo_q06_04_13",
+							"text" : "Eventually, anyway. I ain't gonna mince words: they're relentless."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q06_04_14",
+							"text" : "Ran for two days until they lost me in the boonies."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_q06_04_15",
+							"text" : "Dropped my sack and my meals, my shakes."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q06_04_16",
+							"text" : "I got nuthin' save a hole in my stomach and dry mouth."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q06_04_17",
+							"text" : "Somethin's up with these bots. Someone set 'em up to this."
+						},
+						{
+							"duration" : 5.0,
+							"sound" : "lorenzo_q06_04_18",
+							"text" : "Maybe some solar flare messed with their positrons or somethin'."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_q06_04_19",
+							"text" : "Ah lugnuts, what am I talkin' about?"
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q06_04_20",
+							"text" : "Those clankers worked just fine. Knew what they were doin'."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q06_04_21",
+							"text" : "Well you know what? So do I. So do I damn well do!"
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q06_04_22",
+							"text" : "They think ol' Lorenzo's gonna go gently into that good night?"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_q06_04_23",
+							"text" : "No siree I won't! Wanna know why? Cause Lorenzo…"
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q06_04_24",
+							"text" : "He got thumbs. And he got brains. And he got scrap metal."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_q06_04_25",
+							"text" : "And he made himself a hammer. Got himself a gun."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q06_04_26",
+							"text" : "And he ain't gonna let some rust-eaten, lint-choked…"
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q06_04_27",
+							"text" : "Joint-creakin', oil-leakin', broke-brained CLANKERS"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_q06_04_28",
+							"text" : "Tell him where he can’t go!"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_q06_04_29",
+							"text" : "You want a piece a this? Come an' get it!"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_q06_04_30",
+							"text" : "Lorenzo out!"
+						}
+					],
+					"name" : "FindRecordingSecond",
+					"speaker" : "#{DIALOG_NAME_RECORDING}"
+				}
+			],
+			"speaker" : "#{DIALOG_NAME_RECORDING}",
+			"title" : "Recording 2",
+			"uuid" : "38edd768-c53d-49b4-b53f-6f629d6a4a88"
+		}
+	]
+}

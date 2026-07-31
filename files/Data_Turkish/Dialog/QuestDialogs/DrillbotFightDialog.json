@@ -1,0 +1,424 @@
+{
+	"list" : 
+	[
+		{
+			"entries" : 
+			[
+				{
+					"audio" : "Dialog - Npc",
+					"hideInLogbook" : true,
+					"lines" : 
+					[
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_q19_09_01",
+							"text" : "Don’t let him get us!"
+						}
+					],
+					"name" : "hubert_dbf_fight_01",
+					"speaker" : "#{DIALOG_NAME_HUBERT}"
+				},
+				{
+					"audio" : "Dialog - Npc",
+					"hideInLogbook" : true,
+					"lines" : 
+					[
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_q19_09_02",
+							"text" : "Thunderation, it’s gettin’ closer!"
+						}
+					],
+					"name" : "hubert_dbf_fight_02",
+					"speaker" : "#{DIALOG_NAME_HUBERT}"
+				},
+				{
+					"audio" : "Dialog - Npc",
+					"hideInLogbook" : true,
+					"lines" : 
+					[
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_q19_09_03",
+							"text" : "Oooooh, I felt that one!"
+						}
+					],
+					"name" : "hubert_dbf_fight_03",
+					"speaker" : "#{DIALOG_NAME_HUBERT}"
+				},
+				{
+					"audio" : "Dialog - Npc",
+					"hideInLogbook" : true,
+					"lines" : 
+					[
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_q19_09_04",
+							"text" : "Don’t let it get us!"
+						}
+					],
+					"name" : "hubert_dbf_fight_04",
+					"speaker" : "#{DIALOG_NAME_HUBERT}"
+				},
+				{
+					"audio" : "Dialog - Npc",
+					"hideInLogbook" : true,
+					"lines" : 
+					[
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_q19_09_05",
+							"text" : "Watch out, Mechanic!"
+						}
+					],
+					"name" : "hubert_dbf_fight_05",
+					"speaker" : "#{DIALOG_NAME_HUBERT}"
+				},
+				{
+					"audio" : "Dialog - Npc",
+					"hideInLogbook" : true,
+					"lines" : 
+					[
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_q19_10_01",
+							"text" : "Hit it before it gets up!"
+						}
+					],
+					"name" : "hubert_dbf_down_01",
+					"speaker" : "#{DIALOG_NAME_HUBERT}"
+				},
+				{
+					"audio" : "Dialog - Npc",
+					"hideInLogbook" : true,
+					"lines" : 
+					[
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_q19_10_02",
+							"text" : "Quick! Hit it with your wrench!"
+						}
+					],
+					"name" : "hubert_dbf_down_02",
+					"speaker" : "#{DIALOG_NAME_HUBERT}"
+				},
+				{
+					"audio" : "Dialog - Npc",
+					"hideInLogbook" : true,
+					"lines" : 
+					[
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_q19_10_03",
+							"text" : "That part’s blinking. Smash it!"
+						}
+					],
+					"name" : "hubert_dbf_down_03",
+					"speaker" : "#{DIALOG_NAME_HUBERT}"
+				},
+				{
+					"audio" : "Dialog - Npc",
+					"hideInLogbook" : true,
+					"lines" : 
+					[
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_q19_10_04",
+							"text" : "Thunderation, it’s still movin’. Hit it again!"
+						}
+					],
+					"name" : "hubert_dbf_down_04",
+					"speaker" : "#{DIALOG_NAME_HUBERT}"
+				},
+				{
+					"audio" : "Dialog - Npc",
+					"hideInLogbook" : true,
+					"lines" : 
+					[
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_q19_11_01",
+							"text" : "You got it. Now RUUUUN!"
+						}
+					],
+					"name" : "hubert_dbf_transition_01",
+					"speaker" : "#{DIALOG_NAME_HUBERT}"
+				},
+				{
+					"audio" : "Dialog - Npc",
+					"hideInLogbook" : true,
+					"lines" : 
+					[
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_q19_11_02",
+							"text" : "Oh no, it’s getting up again."
+						}
+					],
+					"name" : "hubert_dbf_transition_02",
+					"speaker" : "#{DIALOG_NAME_HUBERT}"
+				},
+				{
+					"audio" : "Dialog - Npc",
+					"hideInLogbook" : true,
+					"lines" : 
+					[
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_q19_11_03",
+							"text" : "Don’t let it catch me, don’t let it catch me!"
+						}
+					],
+					"name" : "hubert_dbf_transition_03",
+					"speaker" : "#{DIALOG_NAME_HUBERT}"
+				},
+				{
+					"audio" : "Dialog - Npc",
+					"hideInLogbook" : true,
+					"lines" : 
+					[
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_q19_11_04",
+							"text" : "No no no, get away, get away!"
+						}
+					],
+					"name" : "hubert_dbf_transition_04",
+					"speaker" : "#{DIALOG_NAME_HUBERT}"
+				},
+				{
+					"audio" : "Dialog - Npc",
+					"hideInLogbook" : true,
+					"lines" : 
+					[
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_q19_09_06",
+							"text" : "Smash that clanker’s head!"
+						}
+					],
+					"name" : "lorenzo_dbf_fight_01",
+					"speaker" : "#{DIALOG_NAME_LORENZO}"
+				},
+				{
+					"audio" : "Dialog - Npc",
+					"hideInLogbook" : true,
+					"lines" : 
+					[
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_q19_09_07",
+							"text" : "The bigger they are, the harder they fall!"
+						}
+					],
+					"name" : "lorenzo_dbf_fight_02",
+					"speaker" : "#{DIALOG_NAME_LORENZO}"
+				},
+				{
+					"audio" : "Dialog - Npc",
+					"hideInLogbook" : true,
+					"lines" : 
+					[
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_q19_09_08",
+							"text" : "Oh yeah, hotshot. You show it who’s boss!"
+						}
+					],
+					"name" : "lorenzo_dbf_fight_03",
+					"speaker" : "#{DIALOG_NAME_LORENZO}"
+				},
+				{
+					"audio" : "Dialog - Npc",
+					"hideInLogbook" : true,
+					"lines" : 
+					[
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_q19_09_09",
+							"text" : "Yeeeeah! Get some!"
+						}
+					],
+					"name" : "lorenzo_dbf_fight_04",
+					"speaker" : "#{DIALOG_NAME_LORENZO}"
+				},
+				{
+					"audio" : "Dialog - Npc",
+					"hideInLogbook" : true,
+					"lines" : 
+					[
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_q19_09_10",
+							"text" : "Suffering sprockets, I felt that one!"
+						}
+					],
+					"name" : "lorenzo_dbf_fight_05",
+					"speaker" : "#{DIALOG_NAME_LORENZO}"
+				},
+				{
+					"audio" : "Dialog - Npc",
+					"hideInLogbook" : true,
+					"lines" : 
+					[
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_q19_10_05",
+							"text" : "Bash its visor in!"
+						}
+					],
+					"name" : "lorenzo_dbf_down_01",
+					"speaker" : "#{DIALOG_NAME_LORENZO}"
+				},
+				{
+					"audio" : "Dialog - Npc",
+					"hideInLogbook" : true,
+					"lines" : 
+					[
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_q19_10_06",
+							"text" : "It’s down, hotshot! Now finish it off!"
+						}
+					],
+					"name" : "lorenzo_dbf_down_02",
+					"speaker" : "#{DIALOG_NAME_LORENZO}"
+				},
+				{
+					"audio" : "Dialog - Npc",
+					"hideInLogbook" : true,
+					"lines" : 
+					[
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_q19_10_07",
+							"text" : "Scrap that clanker, hotshot!"
+						}
+					],
+					"name" : "lorenzo_dbf_down_03",
+					"speaker" : "#{DIALOG_NAME_LORENZO}"
+				},
+				{
+					"audio" : "Dialog - Npc",
+					"hideInLogbook" : true,
+					"lines" : 
+					[
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_q19_10_08",
+							"text" : "Bash it up. Bash it up!"
+						}
+					],
+					"name" : "lorenzo_dbf_down_04",
+					"speaker" : "#{DIALOG_NAME_LORENZO}"
+				},
+				{
+					"audio" : "Dialog - Npc",
+					"hideInLogbook" : true,
+					"lines" : 
+					[
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_q19_11_05",
+							"text" : "Lets dump this clanker!"
+						}
+					],
+					"name" : "lorenzo_dbf_transition_01",
+					"speaker" : "#{DIALOG_NAME_LORENZO}"
+				},
+				{
+					"audio" : "Dialog - Npc",
+					"hideInLogbook" : true,
+					"lines" : 
+					[
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_q19_11_06",
+							"text" : "That’s it, I’m cutting it off!"
+						}
+					],
+					"name" : "lorenzo_dbf_transition_02",
+					"speaker" : "#{DIALOG_NAME_LORENZO}"
+				},
+				{
+					"audio" : "Dialog - Npc",
+					"hideInLogbook" : true,
+					"lines" : 
+					[
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_q19_11_07",
+							"text" : "So long, you evil little robot."
+						}
+					],
+					"name" : "lorenzo_dbf_transition_03",
+					"speaker" : "#{DIALOG_NAME_LORENZO}"
+				},
+				{
+					"audio" : "Dialog - Npc",
+					"hideInLogbook" : true,
+					"lines" : 
+					[
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_q19_11_08",
+							"text" : "Catch you on the scrap heap!"
+						}
+					],
+					"name" : "lorenzo_dbf_transition_04",
+					"speaker" : "#{DIALOG_NAME_LORENZO}"
+				},
+				{
+					"audio" : "Dialog - Npc",
+					"hideInLogbook" : true,
+					"lines" : 
+					[
+						{
+							"duration" : 3.0,
+							"sound" : "phae_q19_09_01",
+							"text" : "Get your greasy drill away from our dynamo!"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "phae_q19_09_02",
+							"text" : "We ain’t done yet."
+						}
+					],
+					"name" : "phae_dbf_cutscene_01",
+					"speaker" : "#{DIALOG_NAME_PHAE}"
+				},
+				{
+					"audio" : "Dialog - Npc",
+					"hideInLogbook" : true,
+					"lines" : 
+					[
+						{
+							"duration" : 3.0,
+							"sound" : "phae_q19_09_03",
+							"text" : "What are you waiting for? Smoke that clanker!"
+						}
+					],
+					"name" : "phae_dbf_cutscene_02",
+					"speaker" : "#{DIALOG_NAME_PHAE}"
+				},
+				{
+					"audio" : "Dialog - Npc",
+					"hideInLogbook" : true,
+					"lines" : 
+					[
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_q19_12_01",
+							"text" : "Loooook Ouuut!"
+						}
+					],
+					"name" : "lorenzo_dbf_cutscene_01",
+					"speaker" : "#{DIALOG_NAME_LORENZO}"
+				}
+			],
+			"speaker" : "#{DIALOG_NAME_LORENZO}",
+			"title" : "Drillbot Fight",
+			"uuid" : "20d62271-e951-4af7-9ea8-e5426a76255e"
+		}
+	]
+}

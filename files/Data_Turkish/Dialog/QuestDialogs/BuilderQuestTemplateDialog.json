@@ -1,0 +1,19 @@
+{
+    "list": [
+        {
+            "uuid": "c081f469-e424-4b25-b351-028cd90ffbbb",
+            "title": "BuilderQuest",
+            "speaker": "#{DIALOG_NAME_HUBERT}",
+            "entries": [
+                {
+                    "name": "StartQuest",
+                    "lines": []
+                },
+                {
+                    "name": "FinishQuest",
+                    "lines": []
+                }
+            ]
+        }
+    ]
+}

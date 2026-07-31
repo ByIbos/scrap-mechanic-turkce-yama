@@ -1,0 +1,826 @@
+{
+	"list" : 
+	[
+		{
+			"entries" : 
+			[
+				{
+					"lines" : 
+					[
+						{
+							"duration" : 1.0,
+							"text" : "Hey!"
+						}
+					],
+					"hideInLogbook" : true,
+					"name" : "ShipMechanicExclamationDialog",
+					"speaker" : "#{DIALOG_NAME_LORENZO}"
+				},
+				{
+					"lines" : 
+					[
+						{
+							"duration" : 2.0,
+							"text" : "Let go"
+						}
+					],
+					"hideInLogbook" : true,
+					"name" : "ShipMechanicGoDialog",
+					"speaker" : "#{DIALOG_NAME_LORENZO}"
+				},
+				{
+					"lines" : 
+					[
+						{
+							"duration" : 3.0,
+							"text" : "Use this key to unlock the door"
+						}
+					],
+					"hideInLogbook" : true,
+					"name" : "ShipMechanicOpeningDoor01Dialog",
+					"speaker" : "#{DIALOG_NAME_LORENZO}"
+				},
+				{
+					"lines" : 
+					[
+						{
+							"duration" : 3.0,
+							"text" : "Open the door"
+						}
+					],
+					"hideInLogbook" : true,
+					"name" : "ShipMechanicOpeningDoor02Dialog",
+					"speaker" : "#{DIALOG_NAME_LORENZO}"
+				},
+				{
+					"lines" : 
+					[
+						{
+							"duration" : 3.0,
+							"text" : "Take the items!"
+						}
+					],
+					"hideInLogbook" : true,
+					"name" : "ShipMechanicInvestigatingDialog",
+					"speaker" : "#{DIALOG_NAME_LORENZO}"
+				},
+				{
+					"lines" : 
+					[
+						{
+							"duration" : 2.0,
+							"text" : "Interesting."
+						}
+					],
+					"hideInLogbook" : true,
+					"name" : "ShipMechanicInvestigationReactionDialog",
+					"speaker" : "#{DIALOG_NAME_LORENZO}"
+				},
+				{
+					"lines" : 
+					[
+						{
+							"duration" : 3.0,
+							"text" : "Destroy the console!"
+						}
+					],
+					"hideInLogbook" : true,
+					"name" : "ShipMechanicSelfdestructDialog",
+					"speaker" : "#{DIALOG_NAME_LORENZO}"
+				},
+				{
+					"lines" : 
+					[
+						{
+							"duration" : 3.0,
+							"text" : "Get out of here! I still have some things to do."
+						}
+					],
+					"hideInLogbook" : true,
+					"name" : "ShipMechanicEvacuateDialog",
+					"speaker" : "#{DIALOG_NAME_LORENZO}"
+				},
+				{
+					"audio" : "Dialog - Npc",
+					"lines" : 
+					[
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q08_01_01",
+							"text" : "Whuzzat? Oh! I’m out! Sweet load-bearing sunshakes, I’m out!"
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q08_01_02",
+							"text" : "Hey! Hey you! Did you do that? Aw man, I could kiss you."
+						}
+					],
+					"name" : "LorenzoTrashbotFree01Dialog",
+					"speaker" : "#{DIALOG_NAME_LORENZO}"
+				},
+				{
+					"audio" : "Dialog - Npc",
+					"lines" : 
+					[
+						{
+							"duration" : 5.0,
+							"sound" : "lorenzo_q08_02_01",
+							"text" : "Thanks for taking out that clanker. You're a real hotshot. I owe ya big time."
+						},
+						{
+							"duration" : 5.0,
+							"sound" : "lorenzo_q08_02_02",
+							"text" : "Name's Lazers. Lorenzo Lazers. You with Wonk? Where's the rest of ya?"
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q08_02_03",
+							"text" : "Hold on, it's just you? Aw no, that's bad. That's real bad."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q08_02_04",
+							"text" : "Listen, we gotta get off this dang planet. You got a ship, right?"
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q08_02_05",
+							"text" : "Aw drillbits. You’re stranded here too, ain’t ya?"
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q08_02_06",
+							"text" : "Bet you had no luck raising HQ, either. If only we had a ship..."
+						},
+						{
+							"duration" : 6.0,
+							"sound" : "lorenzo_q08_02_07",
+							"text" : "Mine got blasted to bits on impact. Can't even sell it for scrap. How about yours?"
+						},
+						{
+							"duration" : 7.0,
+							"sound" : "lorenzo_q08_02_08",
+							"text" : "Ah, what's a little fire. Is the engine still running? It is? That's what I'm talkin' about!"
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q08_02_09",
+							"text" : "If we can find the stuff to fix it, we got a shot."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q08_02_10",
+							"text" : "Way I see it, there’s only one thing left to try."
+						},
+						{
+							"duration" : 5.0,
+							"sound" : "lorenzo_q08_02_11",
+							"text" : "There’s a door one floor down that's all locked up. Looks important."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_q08_02_12",
+							"text" : "I say we try it. How's about it, hotshot?"
+						}
+					],
+					"name" : "LorenzoTrashbotFree02Dialog",
+					"speaker" : "#{DIALOG_NAME_LORENZO}"
+				},
+				{
+					"audio" : "Dialog - Npc",
+					"lines" : 
+					[
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_q08_03_01",
+							"text" : "Here's the plan: we break through that door, see what's hiding there."
+						},
+						{
+							"duration" : 2.0,
+							"sound" : "lorenzo_q08_03_02",
+							"text" : "Worst case scenario, there's a long range comms station in there."
+						},
+						{
+							"duration" : 2.5,
+							"sound" : "lorenzo_q08_03_03",
+							"text" : "I can get us in. Or break us in."
+						},
+						{
+							"duration" : 2.5,
+							"sound" : "lorenzo_q08_03_04",
+							"text" : "See, the Trashbot picked all sorts of stuff up."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_q08_03_05",
+							"text" : "Scraps of paper, old cans, bits of lint…this weird key I found."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_q08_03_06",
+							"text" : "Looks fancy, so it’s gotta work."
+						}
+					],
+					"name" : "LorenzoElevatorDialog",
+					"speaker" : "#{DIALOG_NAME_LORENZO}"
+				},
+				{
+					"audio" : "Dialog - Npc",
+					"lines" : 
+					[
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_q08_04_01",
+							"text" : "This way, hotshot! Hustle!"
+						}
+					],
+					"hideInLogbook" : true,
+					"name" : "LorenzoHustleDialog",
+					"speaker" : "#{DIALOG_NAME_LORENZO}"
+				},
+				{
+					"audio" : "Dialog - Npc",
+					"lines" : 
+					[
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_q08_05_01",
+							"text" : "There we are. Wanna do the honors?"
+						}
+					],
+					"hideInLogbook" : true,
+					"name" : "LorenzoKeyGiveDialog",
+					"speaker" : "#{DIALOG_NAME_LORENZO}"
+				},
+				{
+					"audio" : "Dialog - Npc",
+					"lines" : 
+					[
+						{
+							"duration" : 5.0,
+							"sound" : "lorenzo_q08_06_01",
+							"text" : "What are ya waiting for? A written invitation?"
+						}
+					],
+					"hideInLogbook" : true,
+					"name" : "LorenzoKeyWaitDialog",
+					"speaker" : "#{DIALOG_NAME_LORENZO}"
+				},
+				{
+					"audio" : "Dialog - Npc",
+					"lines" : 
+					[
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_q08_07_01",
+							"text" : "What's that? Oh, it’s opening! Haha, it’s opening! Woo!"
+						}
+					],
+					"hideInLogbook" : true,
+					"name" : "LorenzoKeyOpenDialog",
+					"speaker" : "#{DIALOG_NAME_LORENZO}"
+				},
+				{
+					"audio" : "Dialog - Npc",
+					"lines" : 
+					[
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q08_08_01",
+							"text" : "This don't look like no Warehouse I've ever seen."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q08_08_02",
+							"text" : "Whatever Wonk's doin' here, it's gotta be shady."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_q08_08_03",
+							"text" : "... Well, shadier than usual, anyway."
+						}
+					],
+					"name" : "LorenzoCorridorDialog",
+					"speaker" : "#{DIALOG_NAME_LORENZO}"
+				},
+				{
+					"audio" : "Dialog - Npc",
+					"lines" : 
+					[
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_q08_09_01",
+							"text" : "Suffering sprockets, look at this place."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_q08_09_02",
+							"text" : "It's some kinda secret Wonk... something."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_q08_09_03",
+							"text" : "What do they need all that stuff for?"
+						}
+					],
+					"name" : "LorenzoLookAroundDialog",
+					"speaker" : "#{DIALOG_NAME_LORENZO}"
+				},
+				{
+					"audio" : "Dialog - Npc",
+					"lines" : 
+					[
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q08_10_01",
+							"text" : "That's a planetary survey map. What's that island?"
+						},
+						{
+							"duration" : 6.0,
+							"sound" : "lorenzo_q08_10_02",
+							"text" : "Says it's “Mining Site 01.” Mining what? This is a farm world, not a mining planet."
+						},
+						{
+							"duration" : 5.0,
+							"sound" : "lorenzo_q08_11_01",
+							"text" : "What's that? “Remaining population?” So there's people still stuck here."
+						},
+						{
+							"duration" : 5.0,
+							"sound" : "lorenzo_q08_11_02",
+							"text" : "Some straggling farmers, maybe. We gotta get them outta here, hotshot!"
+						},
+						{
+							"duration" : 1.5,
+							"sound" : "lorenzo_q08_12_01",
+							"text" : "Hotshot, look!"
+						},
+						{
+							"duration" : 5.0,
+							"sound" : "lorenzo_q08_12_02",
+							"text" : "That's a gyro-core signature! It's somewhere underground. Deep underground."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_q08_12_03",
+							"text" : "You know what that means, don't you?"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_q08_12_04",
+							"text" : "If we get that big one, I can fix your ship and we can leave this rock!"
+						},
+						{
+							"duration" : 4.5,
+							"sound" : "lorenzo_q08_12_05",
+							"text" : "Problem is, how do we get that far down? We ain't got the drill power."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q08_12_06",
+							"text" : "We're gonna need some real heavy machinery for that..."
+						}
+					],
+					"name" : "LorenzoScreenDialog",
+					"speaker" : "#{DIALOG_NAME_LORENZO}"
+				},
+				{
+					"audio" : "Dialog - Npc",
+					"lines" : 
+					[
+						{
+							"duration" : 2.0,
+							"sound" : "lorenzo_q08_13_01",
+							"text" : "Would you look at that!"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_q08_13_02",
+							"text" : "Some gasket-brain musta left this behind."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_q08_13_03",
+							"text" : "You know what they say - finders keepers according to space law or somethin'."
+						},
+						{
+							"duration" : 2.5,
+							"sound" : "lorenzo_q08_13_04",
+							"text" : "You gonna crack that open or what?"
+						}
+					],
+					"name" : "LorenzoChestDialog",
+					"speaker" : "#{DIALOG_NAME_LORENZO}"
+				},
+				{
+					"audio" : "Dialog - Npc",
+					"lines" : 
+					[
+						{
+							"duration" : 5.0,
+							"sound" : "lorenzo_q08_14_01",
+							"text" : "Suffering sprockets, would you look at that beauty. You know what that is?"
+						},
+						{
+							"duration" : 5.0,
+							"sound" : "lorenzo_q08_14_02",
+							"text" : "That's a plasma drill! This baby can cut through rock like it's butter."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_q08_14_03",
+							"text" : "Bet that's gonna come in useful, if we're going where we're going."
+						}
+					],
+					"name" : "LorenzoChestOpenedDialog",
+					"speaker" : "#{DIALOG_NAME_LORENZO}"
+				},
+				{
+					"audio" : "Dialog - Npc",
+					"lines" : 
+					[
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_q08_15_01",
+							"text" : "Hello, hello, what’s this?"
+						},
+						{
+							"duration" : 5.0,
+							"sound" : "lorenzo_q08_15_02",
+							"text" : "Welp. They ain't made a lock that's kept me out yet."
+						}
+					],
+					"name" : "LorenzoDoorDialog",
+					"speaker" : "#{DIALOG_NAME_LORENZO}"
+				},
+				{
+					"audio" : "Dialog - Npc",
+					"lines" : 
+					[
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q08_16_01",
+							"text" : "Let me just try a little mechanic magic… [BBZZZTT]"
+						}
+					],
+					"hideInLogbook" : true,
+					"name" : "LorenzoDoorTrouble01Dialog",
+					"speaker" : "#{DIALOG_NAME_LORENZO}"
+				},
+				{
+					"audio" : "Dialog - Npc",
+					"lines" : 
+					[
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q08_16_02",
+							"text" : "Awright, awright, how about some of the old... [BBZZZTT]"
+						}
+					],
+					"hideInLogbook" : true,
+					"name" : "LorenzoDoorTrouble02Dialog",
+					"speaker" : "#{DIALOG_NAME_LORENZO}"
+				},
+				{
+					"audio" : "Dialog - Npc",
+					"lines" : 
+					[
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_q08_16_03",
+							"text" : "What if I just... [BBZZZTT] "
+						}
+					],
+					"hideInLogbook" : true,
+					"name" : "LorenzoDoorTrouble03Dialog",
+					"speaker" : "#{DIALOG_NAME_LORENZO}"
+				},
+				{
+					"audio" : "Dialog - Npc",
+					"lines" : 
+					[
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_q08_16_04",
+							"text" : "Okay. I’m jus’ gonna... [BBZZZTT]"
+						}
+					],
+					"hideInLogbook" : true,
+					"name" : "LorenzoDoorTrouble04Dialog",
+					"speaker" : "#{DIALOG_NAME_LORENZO}"
+				},
+				{
+					"audio" : "Dialog - Npc",
+					"lines" : 
+					[
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q08_16_05",
+							"text" : "*unintelligible garbled cartoon cussing noises* [BBZZZTT]"
+						}
+					],
+					"hideInLogbook" : true,
+					"name" : "LorenzoDoorTrouble05Dialog",
+					"speaker" : "#{DIALOG_NAME_LORENZO}"
+				},
+				{
+					"audio" : "Dialog - Npc",
+					"lines" : 
+					[
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q08_16_06",
+							"text" : "Spud-stuffing [BBZZZTT] lugnutting [BBZZZTT] son of a CRANK!"
+						}
+					],
+					"hideInLogbook" : true,
+					"name" : "LorenzoDoorTrouble06Dialog",
+					"speaker" : "#{DIALOG_NAME_LORENZO}"
+				},
+				{
+					"audio" : "Dialog - Npc",
+					"lines" : 
+					[
+						{
+							"duration" : 3.5,
+							"sound" : "lorenzo_q08_16_07",
+							"text" : "[BBZZZTT] Aw I didn't even touch it that time!"
+						}
+					],
+					"hideInLogbook" : true,
+					"name" : "LorenzoDoorTrouble07Dialog",
+					"speaker" : "#{DIALOG_NAME_LORENZO}"
+				},
+				{
+					"audio" : "Dialog - Npc",
+					"lines" : 
+					[
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q08_17_01",
+							"text" : "Hey, hotshot! You wanna give this bucket of bolts a try?"
+						}
+					],
+					"hideInLogbook" : true,
+					"name" : "LorenzoDoorHelpDialog",
+					"speaker" : "#{DIALOG_NAME_LORENZO}"
+				},
+				{
+					"audio" : "Dialog - Npc",
+					"lines" : 
+					[
+						{
+							"duration" : 2.5,
+							"sound" : "lorenzo_q08_18_01",
+							"text" : "What the..."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q08_18_02",
+							"text" : "Ah, I’d loosened that up for ya already. Come on, hotshot!"
+						}
+					],
+					"name" : "LorenzoDoorOpenedDialog",
+					"speaker" : "#{DIALOG_NAME_LORENZO}"
+				},
+				{
+					"audio" : "Dialog - Npc",
+					"lines" : 
+					[
+						{
+							"duration" : 4.5,
+							"sound" : "lorenzo_q08_19_01",
+							"text" : "…Well I'll be a grease monkey's uncle. Look at this place!"
+						}
+					],
+					"hideInLogbook" : true,
+					"name" : "LorenzoFindConverterDialog01",
+					"speaker" : "#{DIALOG_NAME_LORENZO}"
+				},
+				{
+					"audio" : "Dialog - Npc",
+					"lines" : 
+					[
+						{
+							"duration" : 5.0,
+							"sound" : "lorenzo_q08_20_01",
+							"text" : "Suffering sprockets. It's making bots. A million billion of them."
+						},
+						{
+							"duration" : 5.0,
+							"sound" : "lorenzo_q08_20_02",
+							"text" : "How'd they smuggle a whole bot making factory without anyone knowing?"
+						}
+					],
+					"name" : "LorenzoFindConverterDialog02",
+					"speaker" : "#{DIALOG_NAME_LORENZO}"
+				},
+				{
+					"audio" : "Dialog - Npc",
+					"lines" : 
+					[
+						{
+							"duration" : 5.0,
+							"sound" : "lorenzo_q08_21_01",
+							"text" : "It's slapping all those explosive tape rolls on the clankers."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q08_21_02",
+							"text" : "So they’re arming them on top of everythin’ else."
+						}
+					],
+					"name" : "LorenzoFindConverterDialog03",
+					"speaker" : "#{DIALOG_NAME_LORENZO}"
+				},
+				{
+					"audio" : "Dialog - Npc",
+					"lines" : 
+					[
+						{
+							"duration" : 6.0,
+							"sound" : "lorenzo_q08_22_01",
+							"text" : "If those bots get outta here, every place on this rock is gonna be swarming with them."
+						},
+						{
+							"duration" : 6.5,
+							"sound" : "lorenzo_q08_22_02",
+							"text" : "We gotta stop this factory somehow, hotshot. Let's see, one of those buttons should do something..."
+						}
+					],
+					"name" : "LorenzoFindConverterDialog04",
+					"speaker" : "#{DIALOG_NAME_LORENZO}"
+				},
+				{
+					"audio" : "Dialog - Npc",
+					"lines" : 
+					[
+						{
+							"duration" : 7.0,
+							"sound" : "lorenzo_q08_23_01",
+							"text" : "The control panel's making the factory tick. If we wreck it, the factory's gonna be useless."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_q08_23_02",
+							"text" : "Or it oughtta, anyway."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q08_23_03",
+							"text" : "Aw, they took out the kill switch! What kind of lugnut does that?"
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q08_23_04",
+							"text" : "Welp, I'm all outta ideas, hotshot. Can't figure out how to stop it."
+						},
+						{
+							"duration" : 2.5,
+							"sound" : "lorenzo_q08_23_05",
+							"text" : "You know what? Just use your hammer. Smash it to bits. What’s the harm?"
+						}
+					],
+					"name" : "LorenzoInspectConsoleDialog",
+					"speaker" : "#{DIALOG_NAME_LORENZO}"
+				},
+				{
+					"lines" : 
+					[
+						{
+							"duration" : 1.0,
+							"text" : "Jumping jackhammers, you scared me!"
+						},
+						{
+							"duration" : 1.0,
+							"text" : "Show ‘em who's boss, hotshot!"
+						},
+						{
+							"duration" : 1.0,
+							"text" : "Yeah, break it down!"
+						},
+						{
+							"duration" : 1.0,
+							"text" : "Just one more shot, hotshot!"
+						},
+						{
+							"duration" : 1.0,
+							"text" : "Woo! Ain't no fixing that!"
+						}
+					],
+					"name" : "LorenzoDestroyConsoleDialog",
+					"speaker" : "#{DIALOG_NAME_LORENZO}"
+				},
+				{
+					"audio" : "Dialog - Npc",
+					"lines" : 
+					[
+						{
+							"duration" : 1.0,
+							"sound" : "lorenzo_q08_24_01",
+							"text" : "Show ‘em who's boss, hotshot!"
+						}
+					],
+					"hideInLogbook" : true,
+					"name" : "LorenzoHitConsoleOneDialog",
+					"speaker" : "#{DIALOG_NAME_LORENZO}"
+				},
+				{
+					"audio" : "Dialog - Npc",
+					"lines" : 
+					[
+						{
+							"duration" : 1.0,
+							"sound" : "lorenzo_q08_24_02",
+							"text" : "Yeah, break it down!"
+						}
+					],
+					"hideInLogbook" : true,
+					"name" : "LorenzoHitConsoleTwoDialog",
+					"speaker" : "#{DIALOG_NAME_LORENZO}"
+				},
+				{
+					"audio" : "Dialog - Npc",
+					"lines" : 
+					[
+						{
+							"duration" : 1.0,
+							"sound" : "lorenzo_q08_24_03",
+							"text" : "Woo! Ain't no fixing that!"
+						}
+					],
+					"hideInLogbook" : true,
+					"name" : "LorenzoHitConsoleThreeDialog",
+					"speaker" : "#{DIALOG_NAME_LORENZO}"
+				},
+				{
+					"audio" : "Dialog - Npc",
+					"lines" : 
+					[
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_q08_25_03",
+							"text" : "Aw no no no, I don't like the sounda that."
+						}
+					],
+					"hideInLogbook" : true,
+					"name" : "LorenzoFixConsoleDialog01",
+					"speaker" : "#{DIALOG_NAME_LORENZO}"
+				},
+				{
+					"audio" : "Dialog - Npc",
+					"lines" : 
+					[
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_q08_25_06",
+							"text" : "Welp. That didn't do nothing."
+						}
+					],
+					"hideInLogbook" : true,
+					"name" : "LorenzoFixConsoleDialog02",
+					"speaker" : "#{DIALOG_NAME_LORENZO}"
+				},
+				{
+					"audio" : "Dialog - Npc",
+					"lines" : 
+					[
+						{
+							"duration" : 7.0,
+							"sound" : "lorenzo_q08_25_09",
+							"text" : "If this Warehouse blows up, there goes our evidence. No evidence means that Wonk gets away with it."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_q08_25_10",
+							"text" : "And I ain't lettin' that happen!"
+						}
+					],
+					"name" : "LorenzoFixConsoleDialog03",
+					"speaker" : "#{DIALOG_NAME_LORENZO}"
+				},
+				{
+					"audio" : "Dialog - Npc",
+					"lines" : 
+					[
+						{
+							"duration" : 7.0,
+							"sound" : "lorenzo_q08_25_11",
+							"text" : "Listen, hotshot! I'll see if I can stop this thing before it goes kablooey. I'll meet you outside, okay?"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_q08_25_12",
+							"text" : "Move it! Last one out's a rusty wrench!"
+						}
+					],
+					"name" : "LorenzoFixConsoleGoDialog",
+					"speaker" : "#{DIALOG_NAME_LORENZO}"
+				}
+			],
+			"speaker" : "#{DIALOG_NAME_LORENZO}",
+			"title" : "Wonky Business",
+			"uuid" : "3450b908-4c89-42f8-a33e-d4dd1d803114"
+		}
+	]
+}

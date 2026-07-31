@@ -1,0 +1,412 @@
+{
+	"list" : 
+	[
+		{
+			"entries" : 
+			[
+				{
+					"audio" : "Dialog - NpcPhone",
+					"lines" : 
+					[
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_bb01_01",
+							"text" : "How it hangin’ hotshot? You good?"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_bb01_02",
+							"text" : "I know you been runin’ yourself ragged with everything an uh…"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_bb01_03",
+							"text" : "I worry ‘bout you."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_bb01_04",
+							"text" : "Not like, I worry worry, I just…worry you know?"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_bb01_05",
+							"text" : "Like, you can do this but like, it’s okay if it’s too much, you know?"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_bb01_06",
+							"text" : "There’s been too much crazy caca happenin’ and you been handlin’ it, sure."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_bb01_07",
+							"text" : "But I didn’t even think to ask you how you doin’."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_bb01_08",
+							"text" : "And you know…that don’t sit right with me."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_bb01_09",
+							"text" : "Ain’t the kinda thing friends do, you know?"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_bb01_10",
+							"text" : "So like, you ever feel it’s all a little bit too much…"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_bb01_11",
+							"text" : "You can rest, you get me? You earned it."
+						}
+					],
+					"name" : "lorenzo_bondbuilder1",
+					"speaker" : "#{DIALOG_NAME_LORENZO}"
+				}
+			],
+			"hideInLogbook" : true,
+			"speaker" : "#{DIALOG_NAME_LORENZO}",
+			"title" : "Lorenzo Bond Builder 1",
+			"uuid" : "47a68999-0a49-43c4-bf2a-9293ceda8e58"
+		},
+		{
+			"entries" : 
+			[
+				{
+					"audio" : "Dialog - NpcPhone",
+					"lines" : 
+					[
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_bb02_01",
+							"text" : "Okay, hotshot, I know you’re busy, okay? You got a lot on your plate"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_bb02_02",
+							"text" : "But you gotta do somethin’ about Hubert."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_bb02_03",
+							"text" : "Man’s too scared to go near a running engine."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_bb02_04",
+							"text" : "He don’t know a wrench from a bench and don’t get me started on his nagging."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_bb02_05",
+							"text" : "I swear, if he drops another screw in the engine…"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_bb02_06",
+							"text" : "Oh, lugnuts. Guess what Hubert just did."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_bb02_07",
+							"text" : "I’ll call ya later. Okay, hotshot?"
+						}
+					],
+					"name" : "lorenzo_bondbuilder2",
+					"speaker" : "#{DIALOG_NAME_LORENZO}"
+				}
+			],
+			"hideInLogbook" : true,
+			"speaker" : "#{DIALOG_NAME_LORENZO}",
+			"title" : "Lorenzo Bond Builder 2",
+			"uuid" : "14a05039-44cd-4dd7-8f3d-c24fe791dd34"
+		},
+		{
+			"entries" : 
+			[
+				{
+					"audio" : "Dialog - NpcPhone",
+					"lines" : 
+					[
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_bb03_01",
+							"text" : "You know, hotshot, I been thinkin’. Like…what do you wanna do?"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_bb03_02",
+							"text" : "I don’t mean like, now. More like…after, you get me?"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_bb03_03",
+							"text" : "Like, you got anyone to go back to when you’re off this rock or…"
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_bb03_04",
+							"text" : "I mean, I got Ma and my brothers and my sister and let me tell ya."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_bb03_05",
+							"text" : "*whistles*"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_bb03_06",
+							"text" : "I got twelve siblings and every one o’ them is a handful."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_bb03_07",
+							"text" : "You got anybody like that back there?"
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_bb03_08",
+							"text" : "I don’t mean to pry or nothin’ but…it ain’t easy, havin’ nobody."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_bb03_09",
+							"text" : "Hey, I know what we gotta do!"
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_bb03_10",
+							"text" : "Soon as we get back to civilization, I’m takin’ you to meet the family."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_bb03_11",
+							"text" : "Ma’s gonna make you her signature zozzona, oh hotshot it’s ta die for!"
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_bb03_12",
+							"text" : "Anyway, I gotta get back to work. Catch you later hotshot!"
+						}
+					],
+					"name" : "lorenzo_bondbuilder3",
+					"speaker" : "#{DIALOG_NAME_LORENZO}"
+				}
+			],
+			"hideInLogbook" : true,
+			"speaker" : "#{DIALOG_NAME_LORENZO}",
+			"title" : "Lorenzo Bond Builder 3",
+			"uuid" : "e3fac10c-6ae1-4cac-ad56-e26868dee75d"
+		},
+		{
+			"entries" : 
+			[
+				{
+					"audio" : "Dialog - NpcPhone",
+					"lines" : 
+					[
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_bb04_01",
+							"text" : "*Humming*"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_bb04_02",
+							"text" : "Won’t you get me my spanner."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_bb04_03",
+							"text" : "Come on, hand me a wrench."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_bb04_04",
+							"text" : "Squirt some grease and bring me the jack."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_bb04_05",
+							"text" : "Whoops, I ain’t gettin’ that crowbar back!"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_bb04_06",
+							"text" : "Oh then rev, rev, rev up the engine"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_bb04_07",
+							"text" : "Give that starter what for."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_bb04_08",
+							"text" : "Cause it’s one, two, three tries then whack!"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_bb04_09",
+							"text" : "And away it goes!"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_bb04_10",
+							"text" : "*Engine starting*"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_bb04_11",
+							"text" : "Wa-hay!"
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_bb04_12",
+							"text" : "Oh, uh, I didn’t notice you there. I was just uh…clearin’ my throat."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_bb04_13",
+							"text" : "Anyways, gotta go!"
+						}
+					],
+					"name" : "lorenzo_bondbuilder4",
+					"speaker" : "#{DIALOG_NAME_LORENZO}"
+				}
+			],
+			"hideInLogbook" : true,
+			"speaker" : "#{DIALOG_NAME_LORENZO}",
+			"title" : "Lorenzo Bond Builder 4",
+			"uuid" : "df3df1f8-d7ff-4b2f-9dc4-bf4ee064da7c"
+		},
+		{
+			"entries" : 
+			[
+				{
+					"audio" : "Dialog - NpcPhone",
+					"lines" : 
+					[
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_bb012_01",
+							"text" : "Hey, hotshot. Ya gotta talk to Hubert."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_bb012_02",
+							"text" : "I don’t mind the guy, he’s pullin’ his weight but…"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_bb012_03",
+							"text" : "He chews like an old woc heifer."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_bb012_04",
+							"text" : "Like, he’ll dig into a sandwich and I can hear it from across the room."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_bb012_05",
+							"text" : "It’s like a woodchipper but for sandwiches, you know?"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_bb012_06",
+							"text" : "Sufferin’ sprockets, the way he smacks his lips."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_bb012_07",
+							"text" : "I keep trying to tell him but he chews so loud he can’t even hear me."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_bb012_08",
+							"text" : "And I don’t know how to break it to ‘im."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_bb012_09",
+							"text" : "So like, could you talk to him? For me?"
+						},
+						{
+							"duration" : 2.0,
+							"sound" : "lorenzo_bb012_10",
+							"text" : "Thanks, hotshot. Lorenzo out."
+						}
+					],
+					"name" : "lorenzo_bondbuilder5",
+					"speaker" : "#{DIALOG_NAME_LORENZO}"
+				}
+			],
+			"hideInLogbook" : true,
+			"speaker" : "#{DIALOG_NAME_LORENZO}",
+			"title" : "Lorenzo Bond Builder 5",
+			"uuid" : "1f3eadea-20dc-43e7-b2fd-2d7a27356c32"
+		},
+		{
+			"entries" : 
+			[
+				{
+					"audio" : "Dialog - NpcPhone",
+					"lines" : 
+					[
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_bb013_01",
+							"text" : "Hey, hotshot. I know you been doin’ your best. "
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_bb013_02",
+							"text" : "And I bet you’re feelin’ pretty tired by now."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_bb013_03",
+							"text" : "All this diggin’ goes on forever an’ you don’t know when it’ll end."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_bb013_04",
+							"text" : "We’ll I’m tellin’ you, you’re gettin’ closer by the minute, alright?"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_bb013_05",
+							"text" : "You’re the one carvin’ and fixin’ and fightin’ us out this mess."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_bb013_06",
+							"text" : "They say a mountain moves for no one. Well the mountain ain’t met you yet, you get me?"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_bb013_07",
+							"text" : "You’re one mean, lean, diggin’ clanker-fightin’ machine."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_bb013_08",
+							"text" : "You are… the drilling thunder!"
+						}
+					],
+					"name" : "lorenzo_bondbuilder6",
+					"speaker" : "#{DIALOG_NAME_LORENZO}"
+				}
+			],
+			"hideInLogbook" : true,
+			"speaker" : "#{DIALOG_NAME_LORENZO}",
+			"title" : "Lorenzo Bond Builder 6",
+			"uuid" : "b71fec82-0a58-4977-89cf-ba5acb9ad86f"
+		}
+	]
+}

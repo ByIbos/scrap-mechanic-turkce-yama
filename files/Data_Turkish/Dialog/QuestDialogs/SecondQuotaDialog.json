@@ -1,0 +1,357 @@
+{
+	"list" : 
+	[
+		{
+			"entries" : 
+			[
+				{
+					"audio" : "Dialog - Npc",
+					"lines" : 
+					[
+						{
+							"duration" : 5.0,
+							"sound" : "lorenzo_q15_02_01",
+							"text" : "Alright, hotshot, if those floor plans we found are right, you should be past the bedrock."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_q15_02_02",
+							"text" : "So I got good news and bad news. Which’d you want first?"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_q15_02_03",
+							"text" : "You know what? I’ll give you both at the same time."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q15_02_04",
+							"text" : "So the gyro-core signature’s gotten deeper, somehow. Not sure how that’s happening."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q15_02_05",
+							"text" : "Could be detector’s on the fritz. They don’t make that stuff like they used to."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q15_02_06",
+							"text" : "That means you gotta keep going down. But the entire strata is waaaay softer."
+						},
+						{
+							"duration" : 5.0,
+							"sound" : "lorenzo_q15_02_07",
+							"text" : "It’s still pretty rough in places, but you ought to get through it with some elbow grease."
+						},
+						{
+							"duration" : 2.0,
+							"sound" : "lorenzo_q15_02_08",
+							"text" : "Or waaaay more drills!"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_q15_02_09",
+							"text" : "Just make sure to hit that quota. It's our only ticket down."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_q15_02_10",
+							"text" : "You can do it, hotshot. We’re all countin’ on ya."
+						},
+						{
+							"duration" : 2.0,
+							"sound" : "lorenzo_q15_02_11",
+							"text" : "Lorenzo out."
+						}
+					],
+					"name" : "LorenzoSecondQuotaStart",
+					"speaker" : "#{DIALOG_NAME_LORENZO}"
+				},
+				{
+					"audio" : "Dialog - NpcPhone",
+					"lines" : 
+					[
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_q15_04_01",
+							"text" : "Hey, hotshot, listen, I-"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_q15_04_02",
+							"text" : "*Retches*"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_q15_04_03",
+							"text" : "I think you hit a sulfur pocket or sumthin’."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_q15_04_04",
+							"text" : "Vents are bringing up this awful smell and-"
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q15_04_05",
+							"text" : "I tried to breathe through my mouth alone but then I’m tastin’ it!"
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q15_04_06",
+							"text" : "Loose my lugnuts, I don’t know what’s down there hotshot, but it reeks."
+						},
+						{
+							"duration" : 5.0,
+							"sound" : "lorenzo_q15_04_07",
+							"text" : "Like a tanker of rotten woc’s milk dropped on a pile of rotten pizza burgers."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q15_04_08",
+							"text" : "Then left inna sun by some rotten broccoli and pineapple peels."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q15_04_09",
+							"text" : "Before dropping a mountain of outta date pizza burgers on top!"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_q15_04_10",
+							"text" : "But the worst part is…I think I know this smell."
+						},
+						{
+							"duration" : 2.0,
+							"sound" : "lorenzo_q15_04_11",
+							"text" : "*Retches*"
+						},
+						{
+							"duration" : 2.0,
+							"sound" : "lorenzo_q15_04_12",
+							"text" : "Sorry, hotshot. I gotta go."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_q15_04_13",
+							"text" : "*Retches and gags*"
+						}
+					],
+					"name" : "LorenzoSecondQuotaHalfway",
+					"speaker" : "#{DIALOG_NAME_LORENZO}"
+				},
+				{
+					"audio" : "Dialog - NpcPhone",
+					"lines" : 
+					[
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q18_01_01",
+							"text" : "Grease my gear, hotshot, you got the quota already? Color me impressed!"
+						},
+						{
+							"duration" : 6.0,
+							"sound" : "lorenzo_q18_01_02",
+							"text" : "I'm getting a pretty big reading from the floor below. There's somethin' big running down there..."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q18_01_03",
+							"text" : "It's gotta be that whatchacallit Wonk station Phae was talkin' about."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q18_01_04",
+							"text" : "I say we check it out. But keep your eyes peeled. If it's anythin' like the last one..."
+						},
+						{
+							"duration" : 2.0,
+							"sound" : "lorenzo_q18_01_05",
+							"text" : "Just be careful hotshot."
+						}
+					],
+					"name" : "LorenzoStartStation2",
+					"speaker" : "#{DIALOG_NAME_LORENZO}"
+				}
+			],
+			"speaker" : "#{DIALOG_NAME_LORENZO}",
+			"title" : "The Quota 2",
+			"uuid" : "6eae4965-fc9d-4fcd-beba-5dd0af7eec68"
+		},
+		{
+			"entries" : 
+			[
+				{
+					"audio" : "Dialog - NpcPhone",
+					"lines" : 
+					[
+						{
+							"duration" : 2.0,
+							"sound" : "hubert_q14_03_01",
+							"text" : "Hello? Mechanic? You there?"
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "hubert_q14_03_02",
+							"text" : "Lorenzo’s been bellyachin’ about a stink coming up from down there."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_q14_03_03",
+							"text" : "Bet he ain’t never had to stir a compost heap, yes sir."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "hubert_q14_03_04",
+							"text" : "I was thinkin’ about how Lorenzo said there’s a long way to go, but…"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_q14_03_05",
+							"text" : "We’re getting out soon, right? This is just the end of the beginnin’?"
+						},
+						{
+							"duration" : 2.0,
+							"sound" : "hubert_q14_03_06",
+							"text" : "But you gotta dig for it so…"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_q14_03_07",
+							"text" : "Mechanic! This.. is.. the.. diginning!"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_q14_03_08",
+							"text" : "You get it? Beginning and digging in one… *laughs*"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_q14_03_09",
+							"text" : "Maybe it’ll sound better with some music behind it."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_q14_03_10",
+							"text" : "Alright, Lorenzo’s retchin’. I’ll call you back."
+						}
+					],
+					"name" : "HubertSecondQuotaDigging",
+					"speaker" : "#{DIALOG_NAME_HUBERT}"
+				}
+			],
+			"speaker" : "#{DIALOG_NAME_HUBERT}",
+			"title" : "The Quota 2",
+			"uuid" : "babada4b-6652-41c9-9aaa-8bf25e319273"
+		},
+		{
+			"entries" : 
+			[
+				{
+					"audio" : "Dialog - NpcPhone",
+					"lines" : 
+					[
+						{
+							"duration" : 2.0,
+							"sound" : "phae_q15_05_01",
+							"text" : "Woah!"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "phae_q15_05_02",
+							"text" : "You got that elevator runnin’ already?"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "phae_q15_05_03",
+							"text" : "Good golly, dynamo, is there nothin’ you can’t do?"
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "phae_q15_05_04",
+							"text" : "I’ve been manning the detector while Lorenzo’s been…indisposed."
+						},
+						{
+							"duration" : 5.0,
+							"sound" : "phae_q15_05_05",
+							"text" : "That core signature’s been actin’ weird. Gotta be connected to ‘Grabber’, for sure."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "phae_q15_05_06",
+							"text" : "I guess there’s only one way to find out, isn’t there?"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "phae_q15_05_07",
+							"text" : "Go get ‘em, dynamo, we’re right behind you!"
+						}
+					],
+					"name" : "PhaeQuotaComplete",
+					"speaker" : "#{DIALOG_NAME_PHAE}"
+				},
+				{
+					"audio" : "Dialog - NpcPhone",
+					"lines" : 
+					[
+						{
+							"duration" : 2.0,
+							"sound" : "phae_q17_02_01",
+							"text" : "Dynamo, there you are!"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "phae_q17_02_02",
+							"text" : "Listen, me and my crew were going through Lorenzo’s plans."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "phae_q17_02_03",
+							"text" : "We checked them against the maps we salvaged from ‘Grabber’."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "phae_q17_02_04",
+							"text" : "Turns out, the mining station we found was the first…of two."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "phae_q17_02_05",
+							"text" : "Guess it was just a secondary hub, labelled as 'Staging'."
+						},
+						{
+							"duration" : 5.0,
+							"sound" : "phae_q17_02_06",
+							"text" : "Whatever that means. But the important thing is: it’s bigger and it’s better equipped."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "phae_q17_02_07",
+							"text" : "Gyro-core could be in there. Or some Wonk mainframe."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "phae_q17_02_08",
+							"text" : "In any case, we think you oughta take a look."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "phae_q17_02_09",
+							"text" : "Worst case scenario, we just take whatever ain’t nailed down then keep digging."
+						},
+						{
+							"duration" : 2.0,
+							"sound" : "phae_q17_02_10",
+							"text" : "Good luck, dynamo!"
+						}
+					],
+					"name" : "PhaeUndergroundStation2Hint",
+					"speaker" : "#{DIALOG_NAME_PHAE}"
+				}
+			],
+			"speaker" : "#{DIALOG_NAME_PHAE}",
+			"title" : "The Quota 2",
+			"uuid" : "81a9bc77-37d3-419e-9dc7-dd66e6b3c242"
+		}
+	]
+}

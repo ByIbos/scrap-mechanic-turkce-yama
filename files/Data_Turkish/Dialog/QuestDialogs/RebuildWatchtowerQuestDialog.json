@@ -1,0 +1,95 @@
+{
+	"list" : 
+	[
+		{
+			"entries" : 
+			[
+				{
+					"audio" : "Dialog - Npc",
+					"lines" : 
+					[
+						{
+							"duration" : 5.0,
+							"sound" : "hubert_q10_01_01",
+							"text" : "So, fire's out. Eventually. 'Cept the bots had gotten to it already."
+						},
+						{
+							"duration" : 5.0,
+							"sound" : "hubert_q10_01_02",
+							"text" : "Augh, I can't stand to look at it. You'd done such a good job of it too."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_q10_01_03",
+							"text" : "Kinda place I called home."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_q10_01_04",
+							"text" : "Now it's just ashes."
+						},
+						{
+							"duration" : 5.0,
+							"sound" : "hubert_q10_01_05",
+							"text" : "Why if I knew how, I'd build it back up and make it clanker-proof, yes sir."
+						},
+						{
+							"duration" : 5.0,
+							"sound" : "hubert_q10_01_06",
+							"text" : "Put some 'crete round that frame to hold it up, maybe add a tennis court."
+						},
+						{
+							"duration" : 5.0,
+							"sound" : "hubert_q10_01_07",
+							"text" : "But what do I know? I'm just some ole tiller. Ain't no builder. Not like you."
+						},
+						{
+							"duration" : 5.0,
+							"sound" : "hubert_q10_01_08",
+							"text" : "Say, I hate to ask you this but…could you put the tower back together? It'd mean a lot."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "hubert_q10_01_09",
+							"text" : "I managed to save a little something special that I kept from the others. I bet you’re gonna like it…"
+						}
+					],
+					"name" : "Start",
+					"speaker" : "#{DIALOG_NAME_HUBERT}"
+				},
+				{
+					"audio" : "Dialog - Npc",
+					"lines" : 
+					[
+						{
+							"duration" : 4.0,
+							"sound" : "hubert_q10_02_01",
+							"text" : "Would you look. At. That! What a beauty! Sturdy too!"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_q10_02_02",
+							"text" : "Aw I knew I could count on you."
+						},
+						{
+							"duration" : 6.0,
+							"sound" : "hubert_q10_02_03",
+							"text" : "Look at that! Them clankers gonna huff and puff but they ain’t never blowing this place down!"
+						},
+						{
+							"callback" : "cl_e_onFinishQuest",
+							"duration" : 3.0,
+							"sound" : "hubert_q10_02_04",
+							"text" : "Here you go, you earned this."
+						}
+					],
+					"name" : "RecieveReward",
+					"speaker" : "#{DIALOG_NAME_HUBERT}"
+				}
+			],
+			"speaker" : "#{DIALOG_NAME_HUBERT}",
+			"title" : "Rebuild The Tower",
+			"uuid" : "099a9311-91f9-476e-adbc-41f185f985cb"
+		}
+	]
+}

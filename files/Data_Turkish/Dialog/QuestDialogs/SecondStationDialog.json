@@ -1,0 +1,205 @@
+{
+	"list" : 
+	[
+		{
+			"entries" : 
+			[
+				{
+					"audio" : "Dialog - NpcPhone",
+					"lines" : 
+					[
+						{
+							"duration" : 3.0,
+							"sound" : "phae_q18_02_01",
+							"text" : "Grousin’ Glitterin’ Grus, dynamo, it's another station."
+						},
+						{
+							"duration" : 5.0,
+							"sound" : "phae_q18_02_02",
+							"text" : "Looks bigger than the last one too. But if they put another one here, that means..."
+						},
+						{
+							"duration" : 5.0,
+							"sound" : "phae_q18_02_03",
+							"text" : "It's gotta be the Grabber’s staging station. Whatever Wonk's hiding, it's in there."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "phae_q18_02_04",
+							"text" : "They've probably armed this place top to bottom, so you better watch out."
+						},
+						{
+							"duration" : 2.0,
+							"sound" : "phae_q18_02_05",
+							"text" : "Good luck, dynamo!"
+						}
+					],
+					"name" : "PhaeExploreStation",
+					"speaker" : "#{DIALOG_NAME_PHAE}"
+				},
+				{
+					"audio" : "Dialog - NpcPhone",
+					"lines" : 
+					[
+						{
+							"duration" : 3.0,
+							"sound" : "phae_q18_03_01",
+							"text" : "What’s up, dynamo?"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "phae_q18_03_02",
+							"text" : "Sure, I can take a look at that station for you. Link me up."
+						},
+						{
+							"duration" : 5.0,
+							"sound" : "phae_q18_03_03",
+							"text" : "*Gasps*"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "phae_q18_03_04",
+							"text" : "Shivering Sirius, dynamo, you found the motherload!"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "phae_q18_03_05",
+							"text" : "The full files to operation Grabber. No ifs or butts about it!"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "phae_q18_03_06",
+							"text" : "Some Wonk fool musta forgot to scrub ‘em before skipping the planet."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "phae_q18_03_07",
+							"text" : "Says here Wonk bought the planet from under the farmers and shipped 'em off."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "phae_q18_03_08",
+							"text" : "I knew it didn't make sense. Wonk makes produce."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "phae_q18_03_09",
+							"text" : "Why would they waste the acreage?"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "phae_q18_03_10",
+							"text" : "It don’t make sense…unless you’re getting into real estate."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "phae_q18_03_11",
+							"text" : "Specifically, making real estate."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "phae_q18_03_12",
+							"text" : "You can’t make it from scratch…but you can move it around."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "phae_q18_03_13",
+							"text" : "See, that’s what ‘Grabber’ is: Wonk’s big deal real-estate repurposing plan."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "phae_q18_03_14",
+							"text" : "First, Wonk picks an underperforming homestead planet."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "phae_q18_03_16",
+							"text" : "Then, you get rid of the population by causing a clanker uprising."
+						},
+						{
+							"duration" : 5.0,
+							"sound" : "phae_q18_03_17",
+							"text" : "Finally, you sell it off. Piece by piece. A piece of land here, a stretch of ocean there."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "phae_q18_03_18",
+							"text" : "A continent somewhere else. The soil and water’s used for terraforming."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "phae_q18_03_19",
+							"text" : "The ore is sold for stellar strip mining. and what’s left…"
+						},
+						{
+							"duration" : 5.0,
+							"sound" : "phae_q18_03_20",
+							"text" : "I bet you could make a moon out of that. Or use the bedrock to reinforce a mining station."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "phae_q18_03_21",
+							"text" : "Sure you'd need some real powerful ordnance. Lasers so strong you can dice up a planet."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "phae_q18_03_22",
+							"text" : "Drills so powerful you can carve it into cubes for easy shipping."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "phae_q18_03_23",
+							"text" : "And we ain't seen anything like that."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "phae_q18_03_24",
+							"text" : "But you don't need to make it on the surface."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "phae_q18_03_25",
+							"text" : "Work like this, you start from the bottom…"
+						},
+						{
+							"duration" : 2.0,
+							"sound" : "phae_q18_03_26",
+							"text" : "*Shaking and rumbling*"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "phae_q18_03_27",
+							"text" : "And you work your way up. Bit by bit by bit."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "phae_q18_03_28",
+							"text" : "All you need is time…and a big enough energy source."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "phae_q18_03_29",
+							"text" : "Like a gyro-core. For one really big device."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "phae_q18_03_30",
+							"text" : "We can take this to the universe, bring Wonk to justice."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "phae_q18_03_31",
+							"text" : "Way to go, dynamo. You done good."
+						}
+
+					],
+					"name" : "PhaeControlRoomLore",
+					"speaker" : "#{DIALOG_NAME_PHAE}"
+				}
+			],
+			"speaker" : "#{DIALOG_NAME_PHAE}",
+			"title" : "Station 2",
+			"uuid" : "5c096b5b-988c-4602-add0-9acf03d04151"
+		}
+	]
+}

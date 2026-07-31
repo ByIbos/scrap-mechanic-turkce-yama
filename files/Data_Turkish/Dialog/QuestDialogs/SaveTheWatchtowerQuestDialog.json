@@ -1,0 +1,79 @@
+{
+	"list" : 
+	[
+		{
+			"entries" : 
+			[
+				{
+					"audio" : "Dialog - NpcPhone",
+					"lines" : 
+					[
+						{
+							"duration" : 4.0,
+							"sound" : "hubert_q09_01_01",
+							"text" : "Hello? Mechanic? Thunderation, am I glad you picked up!"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_q09_01_02",
+							"text" : "You gotta get here right away!"
+						},
+						{
+							"duration" : 7.0,
+							"sound" : "hubert_q09_01_03",
+							"text" : "There's a whole posse of clankers that's got me pinned down. Rolled out after the Warehouse blew up!"
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "hubert_q09_01_04",
+							"text" : "That wasn't you, was it? I never seen them this mean before!"
+						},
+						{
+							"duration" : 5.0,
+							"sound" : "hubert_q09_01_05",
+							"text" : "Barely had time to haul my butt outta there before they put the whole thing to the torch."
+						},
+						{
+							"duration" : 7.0,
+							"sound" : "hubert_q09_01_06",
+							"text" : "I hadda hide in some bushes till they was gone. You gotta give me a hand before the fire spreads or things are gonna turn nasty."
+						},
+						{
+							"duration" : 7.0,
+							"sound" : "hubert_q09_01_07",
+							"text" : "Found somethin’ I can use to put the fire out, I just…I can’t figure out how to use the dang thing!"
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "hubert_q09_01_08",
+							"text" : "Please, Mechanic. You coming? I think we could still-"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_q09_01_09",
+							"text" : "Nevermind. Just get over here, quick as you can."
+						}
+					],
+					"name" : "Start",
+					"speaker" : "#{DIALOG_NAME_HUBERT}"
+				},
+				{
+					"audio" : "Dialog - Npc",
+					"lines" : 
+					[
+						{
+							"duration" : 4.0,
+							"sound" : "hubert_q09_02_01",
+							"text" : "Well don't just gawk at it! Put the fire out!"
+						}
+					],
+					"name" : "HelpFire",
+					"speaker" : "#{DIALOG_NAME_HUBERT}"
+				}
+			],
+			"speaker" : "#{DIALOG_NAME_HUBERT}",
+			"title" : "Save The Tower",
+			"uuid" : "c255ca12-56dd-4625-8836-6d2801673aab"
+		}
+	]
+}

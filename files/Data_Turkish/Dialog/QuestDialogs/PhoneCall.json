@@ -1,0 +1,27 @@
+{
+	"list" : 
+	[
+		{
+			"entries" : 
+			[
+				{
+					"audio" : "Dialog - NpcPhone",
+					"hideInLogbook" : true,
+					"lines" : 
+					[
+						{
+							"duration" : 4.0,
+							"sound" : "hubert_q00_01_01",
+							"text" : "..."
+						}
+					],
+					"name" : "FirstCall",
+					"speaker" : "#{DIALOG_NAME_MYSTERIOUS}"
+				}
+			],
+			"speaker" : "#{DIALOG_NAME_MYSTERIOUS}",
+			"title" : "Missed Call",
+			"uuid" : "08b770ad-1e49-4477-80f6-53329500eaef"
+		}
+	]
+}

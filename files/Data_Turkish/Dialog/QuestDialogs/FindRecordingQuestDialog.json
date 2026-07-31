@@ -1,0 +1,74 @@
+{
+	"list" : 
+	[
+		{
+			"entries" : 
+			[
+				{
+					"audio" : "Dialog - NpcPhone",
+					"lines" : 
+					[
+						{
+							"duration" : 4.0,
+							"sound" : "hubert_q06_01_01",
+							"text" : "Hello? Mechanic? Bless my soul, it's been ages since I saw ya."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_q06_01_02",
+							"text" : "Still givin' them bots what for, I bet."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_q06_01_03",
+							"text" : "I think I got somethin' you might wanna see."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "hubert_q06_01_04",
+							"text" : "Why don't you hop on over and I'll show you?"
+						}
+					],
+					"name" : "Start",
+					"speaker" : "#{DIALOG_NAME_HUBERT}"
+				},
+				{
+					"audio" : "Dialog - Npc",
+					"lines" : 
+					[
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_q06_02_01",
+							"text" : "There you are! The mechanic of the hour!"
+						},
+						{
+							"duration" : 6.0,
+							"sound" : "hubert_q06_02_02",
+							"text" : "One of the boys found this out by some ruins. Looks like one of them company log devices."
+						},
+						{
+							"duration" : 5.0,
+							"sound" : "hubert_q06_02_03",
+							"text" : "Some kinda recorder. We don't got the foggiest how to work it."
+						},
+						{
+							"duration" : 5.0,
+							"sound" : "hubert_q06_02_04",
+							"text" : "But I told the others: anyone can work this thing, it's the Mechanic, yes sir!"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_q06_02_05",
+							"text" : "Best of luck with it."
+						}
+					],
+					"name" : "TalkToFarmer",
+					"speaker" : "#{DIALOG_NAME_HUBERT}"
+				}
+			],
+			"speaker" : "#{DIALOG_NAME_HUBERT}",
+			"title" : "Found Recording",
+			"uuid" : "5727ab73-6331-4e24-9a54-c364675d2576"
+		}
+	]
+}

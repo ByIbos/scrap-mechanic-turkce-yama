@@ -1,0 +1,118 @@
+{
+	"list" : 
+	[
+		{
+			"entries" : 
+			[
+				{
+					"audio" : "Dialog - NpcPhone",
+					"lines" : 
+					[
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_r01_01",
+							"text" : "Ey, hotshot, what’s the rush?"
+						}
+					],
+					"name" : "lorenzo_reminder_01",
+					"speaker" : "#{DIALOG_NAME_LORENZO}"
+				},
+				{
+					"audio" : "Dialog - NpcPhone",
+					"lines" : 
+					[
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_r01_02",
+							"text" : "Still got a couple things left to do, eh?"
+						}
+					],
+					"name" : "lorenzo_reminder_02",
+					"speaker" : "#{DIALOG_NAME_LORENZO}"
+				},
+				{
+					"audio" : "Dialog - NpcPhone",
+					"lines" : 
+					[
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_r01_03",
+							"text" : "Wrap ‘em up before you head down, okay?"
+						}
+					],
+					"name" : "lorenzo_reminder_03",
+					"speaker" : "#{DIALOG_NAME_LORENZO}"
+				},
+				{
+					"audio" : "Dialog - NpcPhone",
+					"lines" : 
+					[
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_r01_04",
+							"text" : "Ey, hotshot, where you headin’ off to?"
+						}
+					],
+					"name" : "lorenzo_reminder_04",
+					"speaker" : "#{DIALOG_NAME_LORENZO}"
+				},
+				{
+					"audio" : "Dialog - NpcPhone",
+					"lines" : 
+					[
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_r01_05",
+							"text" : "Better make sure we got everything sorted before we go, alright?"
+						}
+					],
+					"name" : "lorenzo_reminder_05",
+					"speaker" : "#{DIALOG_NAME_LORENZO}"
+				},
+				{
+					"audio" : "Dialog - NpcPhone",
+					"lines" : 
+					[
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_r01_06",
+							"text" : "Ey, hotshot, where you going in such a hurry"
+						}
+					],
+					"name" : "lorenzo_reminder_06",
+					"speaker" : "#{DIALOG_NAME_LORENZO}"
+				},
+				{
+					"audio" : "Dialog - NpcPhone",
+					"lines" : 
+					[
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_r01_07",
+							"text" : "We still got work to do, eh?"
+						}
+					],
+					"name" : "lorenzo_reminder_07",
+					"speaker" : "#{DIALOG_NAME_LORENZO}"
+				},
+				{
+					"audio" : "Dialog - NpcPhone",
+					"lines" : 
+					[
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_r01_08",
+							"text" : "So come on, cross the Is, dot the Ts and all that first."
+						}
+					],
+					"name" : "lorenzo_reminder_08",
+					"speaker" : "#{DIALOG_NAME_LORENZO}"
+				}
+			],
+			"hideInLogbook" : true,
+			"speaker" : "#{DIALOG_NAME_LORENZO}",
+			"title" : "Lorenzo Reminders",
+			"uuid" : "72471c16-51fe-448d-961f-76507e46abab"
+		}
+	]
+}

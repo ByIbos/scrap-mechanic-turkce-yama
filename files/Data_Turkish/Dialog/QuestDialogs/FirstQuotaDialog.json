@@ -1,0 +1,422 @@
+{
+	"list" : 
+	[
+		{
+			"entries" : 
+			[
+				{
+					"audio" : "Dialog - NpcPhone",
+					"lines" : 
+					[
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_q13_01_01",
+							"text" : "Hey, hotshot, what’s cookin’?"
+						},
+						{
+							"duration" : 2.0,
+							"sound" : "lorenzo_q13_01_02",
+							"text" : "There’s a what now?"
+						},
+						{
+							"duration" : 5.0,
+							"sound" : "lorenzo_q13_01_03",
+							"text" : "Big old quota number countin’ up? That can’t be right. We ain’t connected to WonkNet."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q13_01_04",
+							"text" : "Hub shouldn’t be trackin’ monthly quota. This gotta be something else."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_q13_01_05",
+							"text" : "Let me run a check..."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q13_01_06",
+							"text" : "*Mumbling*"
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q13_01_07",
+							"text" : "Clamp my clutch, hotshot..."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q13_01_08",
+							"text" : " You ain’t gonna believe this! It ain’t just the tools they’ve paywalled. It’s the whole mine!"
+						},
+						{
+							"duration" : 5.0,
+							"sound" : "lorenzo_q13_01_09",
+							"text" : "Every single floor’s locked behind a quota. And they get bigger all the way down."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q13_01_10",
+							"text" : "Of all the screw-loose, cork-headed, goo-brained things I've ever seen!"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_q13_01_11",
+							"text" : "I mean, who does that? Why do that?"
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q13_01_12",
+							"text" : "A whole crew couldn’t make the money it takes to get down there in a year."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q13_01_13",
+							"text" : "But that’s where the gyro-core is. Only way we can get to it..."
+						},
+						{
+							"duration" : 2.0,
+							"sound" : "lorenzo_q13_01_14",
+							"text" : "We pay up."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q13_01_15",
+							"text" : "Just...don’t take the money out if you can’t help it."
+						},
+						{
+							"duration" : 5.0,
+							"sound" : "lorenzo_q13_01_16",
+							"text" : "See, Wonky’ll take your money just fine. Lets you withdraw it, too. Just don’t go over."
+						},
+						{
+							"duration" : 6.0,
+							"sound" : "lorenzo_q13_01_17",
+							"text" : "You do that and you’ll be deep in the red. Gonna have to make some real moolah to pay it off."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q13_01_18",
+							"text" : "So whatever you put in, you might wanna keep it in there, alright?"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_q13_01_19",
+							"text" : "I’ll see you soon, hotshot. Lorenzo out."
+						}
+					],
+					"name" : "LorenzoFirstQuotaStart",
+					"speaker" : "#{DIALOG_NAME_LORENZO}"
+				},
+				{
+					"audio" : "Dialog - NpcPhone",
+					"lines" : 
+					[
+						{
+							"duration" : 2.0,
+							"sound" : "lorenzo_q13_03_01",
+							"text" : "Hey hotshot!"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_q13_03_02",
+							"text" : "Guess what! I have arrived in the Mining Hub!"
+						},
+						{
+							"duration" : 2.0,
+							"sound" : "lorenzo_q13_03_03",
+							"text" : "Wow! What a place!"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_q13_03_04",
+							"text" : "Come talk to me when you get back here!"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_q13_03_05",
+							"text" : "Catch you at the bunks!"
+						}
+					],
+					"name" : "EnterSecondOnboardingCave",
+					"speaker" : "#{DIALOG_NAME_LORENZO}"
+				},
+				{
+					"audio" : "Dialog - NpcPhone",
+					"lines" : 
+					[
+						{
+							"duration" : 2.0,
+							"sound" : "lorenzo_q13_07_01",
+							"text" : "Hello? Hotshot?"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_q13_07_02",
+							"text" : "I just got this signal on my communicator and..."
+						},
+						{
+							"duration" : 5.0,
+							"sound" : "lorenzo_q13_07_03",
+							"text" : "It’s the weirdest thing, but it looks like a distress signal. Has all the universal hails and everythin’."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q13_07_04",
+							"text" : "Probably couldn’t make it past the bedrock, looks like we’re almost on top of it."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q13_07_05",
+							"text" : "You should check it out just in case, hotshot. Who knows what it could be."
+						},
+						{
+							"duration" : 2.0,
+							"sound" : "lorenzo_q13_07_06",
+							"text" : "Lorenzo out."
+						}
+					],
+					"name" : "EnterFinalOnboardingCave",
+					"speaker" : "#{DIALOG_NAME_LORENZO}"
+				},
+				{
+					"audio" : "Dialog - Npc",
+					"lines" : 
+					[
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q13_05_01",
+							"text" : "Suffering sprockets, hotshot, you really livened up the place!"
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q13_05_02",
+							"text" : "I mean it. Did a whole crew’s worth work all by your lonesome."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_q13_05_03",
+							"text" : "I knew I could count on you!"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_q13_05_04",
+							"text" : "Looks like the mining elevator’s operational."
+						},
+						{
+							"duration" : 5.0,
+							"sound" : "lorenzo_q13_05_05",
+							"text" : "That puppy goes through the bedrock, where the gyro-core readings are coming from."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q13_05_06",
+							"text" : "I don’t know why they stuck it down there, but that’s where we gotta go."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q13_05_07",
+							"text" : "To the softer strata. Where you can dig until you’re blue in the face."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q13_05_08",
+							"text" : "In the meantime, I ran into Hubert while scavengin’ for tools."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q13_05_09",
+							"text" : "Kept telling him to scram, but he’d follow me like a puppy."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q13_05_10",
+							"text" : "But I ain’t gonna let him mooch, you get me?"
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q13_05_11",
+							"text" : "We’re gonna run some maintenance, keep the place in top shape."
+						},
+						{
+							"duration" : 5.0,
+							"sound" : "lorenzo_q13_05_12",
+							"text" : "In the meantime, I suggest you enjoy the power rail. Looks like that puppy's operational."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q13_05_13",
+							"text" : "Just grab onto the bar and you'll zip there and back in a flash."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q13_05_14",
+							"text" : "Now come on, get down there. I ain’t getting any younger."
+						}
+					],
+					"name" : "OptionalLorenzoMininghub",
+					"speaker" : "#{DIALOG_NAME_LORENZO}"
+				}
+			],
+			"speaker" : "#{DIALOG_NAME_LORENZO}",
+			"title" : "Lorenzo Quota 1",
+			"uuid" : "d10d396f-1bf1-4606-8d60-39b8628b95a3"
+		},
+		{
+			"entries" : 
+			[
+				{
+					"audio" : "Dialog - NpcPhone",
+					"lines" : 
+					[
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_q13_02_01",
+							"text" : "Bless my stars, you picked up."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "hubert_q13_02_02",
+							"text" : "You know, I ain’t seen you in a while. Started gettin’ worried about you."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "hubert_q13_02_03",
+							"text" : "Well, more about me, to be honest. You know what they say:"
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "hubert_q13_02_04",
+							"text" : "Out of sight, out of mind. An’ I don’t want you forgettin’ your pal Hubert, do I?"
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "hubert_q13_02_05",
+							"text" : "Well, whatever you’re doin’, I’m sure it’s for the best and-"
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "hubert_q13_02_06",
+							"text" : "Hold on now, I think I see somebody. Looks like another Mechanic."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "hubert_q13_02_07",
+							"text" : "Hey! Hey Mister! You a Wonk man? Hey!"
+						}
+					],
+					"name" : "EnterFirstOnboardingCave",
+					"speaker" : "#{DIALOG_NAME_HUBERT}"
+				},
+				{
+					"audio" : "Dialog - Npc",
+					"lines" : 
+					[
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_q13_04_01",
+							"text" : "Well I’ll be a clanker’s uncle. Would you look at that!"
+						},
+						{
+							"duration" : 2.0,
+							"sound" : "hubert_q13_04_02",
+							"text" : "Did you get all this workin’?"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_q13_04_03",
+							"text" : "You come a long way since we ran into each other, huh?"
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "hubert_q13_04_04",
+							"text" : "Thunderation, if it weren’t for me, you’d be stuck sucking on sunshakes."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_q13_04_05",
+							"text" : "Not that there’s anythin’ wrong with that."
+						},
+						{
+							"duration" : 5.0,
+							"sound" : "hubert_q13_04_06",
+							"text" : "I just saw Lorenzo going by and I thought I’d hop on a ride, come check on you."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_q13_04_07",
+							"text" : "Been pretty lonely…and scary since you've been gone."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_q13_04_08",
+							"text" : "And all these machines need workin’ I bet."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "hubert_q13_04_09",
+							"text" : "So just point me in the right direction and I’m good to go!"
+						}
+					],
+					"name" : "OptionalHubertMininghub",
+					"speaker" : "#{DIALOG_NAME_HUBERT}"
+				},
+				{
+					"audio" : "Dialog - Npc",
+					"lines" : 
+					[
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_q13_06_01",
+							"text" : "Thunderation, Mechanic work’s tough."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_q13_06_02",
+							"text" : "Oil this, fix that, weld this, bang that."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_q13_06_03",
+							"text" : "Golly, give me some clankers to stomp any day!"
+						},
+						{
+							"duration" : 2.0,
+							"sound" : "hubert_q13_06_04",
+							"text" : "Just uh…maybe not now."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "hubert_q13_06_05",
+							"text" : "But you did all this yourself? That’s amazing."
+						},
+						{
+							"duration" : 5.0,
+							"sound" : "hubert_q13_06_06",
+							"text" : "You be careful. Looks awful dark down there. And who knows what’s there."
+						},
+						{
+							"duration" : 5.0,
+							"sound" : "hubert_q13_06_07",
+							"text" : "No siree bob, I wouldn’t go down there for all the beets in the universe."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_q13_06_08",
+							"text" : "Guess I’m lucky I don’t gotta."
+						},
+						{
+							"duration" : 6.0,
+							"sound" : "hubert_q13_06_09",
+							"text" : "*Chuckles* Well giddy on, Mechanic. We’re all countin’ on ya!"
+						}
+					],
+					"name" : "HubertActivateHub",
+					"speaker" : "#{DIALOG_NAME_HUBERT}"
+				}
+			],
+			"speaker" : "#{DIALOG_NAME_HUBERT}",
+			"title" : "Hubert Quota 1",
+			"uuid" : "d1500814-05c1-497a-8c4a-24d19cb256d0"
+		}
+	]
+}

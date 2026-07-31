@@ -1,0 +1,184 @@
+{
+	"list" : 
+	[
+		{
+			"entries" : 
+			[
+				{
+					"audio" : "Dialog - NpcPhone",
+					"lines" : 
+					[
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_q16_01_01",
+							"text" : "Well I’ll be a dolly’s uncle. The elevator’s stuck."
+						},
+						{
+							"duration" : 5.0,
+							"sound" : "lorenzo_q16_01_02",
+							"text" : "There’s somethin’ in the shaft. It’s HUGE and sufferin’ sprocket, it stinks!"
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q16_01_03",
+							"text" : "You gotta get outta there, hotshot. I’ll force the doors."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q16_01_04",
+							"text" : "Looks like you’re on an interim floor. Looks like maintenance or somethin’."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q16_01_05",
+							"text" : "Get out there, unclog the shaft, okay? We can’t go down otherwise."
+						}
+					],
+					"name" : "ElevatorStuck",
+					"speaker" : "#{DIALOG_NAME_LORENZO}"
+				},
+				{
+					"audio" : "Dialog - NpcPhone",
+					"lines" : 
+					[
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_q16_02_01",
+							"text" : "Lob my lugnuts, it’s that Trashbot again!"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "lorenzo_q16_02_02",
+							"text" : "I’d recognize that stench anywhere!"
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q16_02_03",
+							"text" : "Scrap’im up, hotshot! You show that clanker what for, Lorenzo style!"
+						}
+					],
+					"name" : "LorenzoTrashbotReaction",
+					"speaker" : "#{DIALOG_NAME_LORENZO}"
+				},
+				{
+					"audio" : "Dialog - NpcPhone",
+					"lines" : 
+					[
+						{
+							"duration" : 5.0,
+							"sound" : "lorenzo_q16_03_01",
+							"text" : "Suffering sprockets, hotshot, is it done? I could hear the fight all the way up here."
+						},
+						{
+							"duration" : 2.0,
+							"sound" : "lorenzo_q16_03_02",
+							"text" : "It’s gone? Mother o’ mallets, it’s gone!"
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q16_03_03",
+							"text" : "Wonder how it ended up here. Last we saw it, it was on top of the Warehouse."
+						},
+						{
+							"duration" : 2.0,
+							"sound" : "lorenzo_q16_03_04",
+							"text" : "Now that’s a headscratcher, hotshot."
+						},
+						{
+							"duration" : 6.0,
+							"sound" : "lorenzo_q16_03_05",
+							"text" : "But hey, look at the bright side: all that fightin’ musta knocked the piled trash loose. We can take the elevator again."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "lorenzo_q16_03_06",
+							"text" : "Don’t stop, hotshot. We’re close. I can feel it in my guts. Keep goin’!"
+						}
+
+					],
+					"name" : "LorenzoTrashbotDefeated",
+					"speaker" : "#{DIALOG_NAME_LORENZO}"
+				}
+			],
+			"speaker" : "#{DIALOG_NAME_LORENZO}",
+			"title" : "The Stench",
+			"uuid" : "92dc1cc9-4f97-4e51-b57c-6cdb87f3495e"
+		},
+		{
+		"entries" : 
+			[
+				{
+					"audio" : "Dialog - NpcPhone",
+					"lines" : 
+					[
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_q17_01_01",
+							"text" : "I been thinkin’. About how that trashbot ended up there."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "hubert_q17_01_02",
+							"text" : "Could be it dragged itself to a repair station, where rogue clankers put it back together."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "hubert_q17_01_03",
+							"text" : "Was probably fixin’ to get its revenge, until you blew up the Warehouse."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_q17_01_04",
+							"text" : "Which caused a minor earthquake that trapped it down here."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "hubert_q17_01_05",
+							"text" : "Stuck with no power, left to stew in its hate, plottin’ its revenge."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_q17_01_06",
+							"text" : "Then, of course, you came in and that was that."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_q17_01_07",
+							"text" : "Then again, I’m jes’ guessin’. Coulda been anythin’ really."
+						},
+						{
+							"duration" : 2.0,
+							"sound" : "hubert_q17_01_08",
+							"text" : "Unless it wasn’t…"
+						},
+						{
+							"duration" : 2.0,
+							"sound" : "hubert_q17_01_09",
+							"text" : "Shucks, I’m just kiddin"
+						},
+						{
+							"duration" : 2.0,
+							"sound" : "hubert_q17_01_10",
+							"text" : "Or am I?"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_q17_01_11",
+							"text" : "Anyway, no reason mullin’ over rotten beets."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_q17_01_12",
+							"text" : "Let's keep filling that vault so we can go deeper in to the mine!"
+						}
+					],
+					"name" : "HubertScrapyardComplete",
+					"speaker" : "#{DIALOG_NAME_LORENZO}"
+				}
+			],
+			"speaker" : "#{DIALOG_NAME_HUBERT}",
+			"title" : "The Stench",
+			"uuid" : "1b39d99b-e9ab-4311-9c6a-279e30bb1b87"
+		}
+	]
+}

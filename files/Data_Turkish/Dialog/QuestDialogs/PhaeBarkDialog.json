@@ -1,0 +1,117 @@
+{
+	"list" : 
+	[
+		{
+			"entries" : 
+			[
+				{
+					"audio" : "Dialog - Npc",
+					"lines" : 
+					[
+						{
+							"duration" : 3.0,
+							"sound" : "phae_bi01_01",
+							"text" : "Don’t go showing off now; that’s my job."
+						}
+					],
+					"name" : "phae_bark_01",
+					"speaker" : "#{DIALOG_NAME_PHAE}"
+				},
+				{
+					"audio" : "Dialog - Npc",
+					"lines" : 
+					[
+						{
+							"duration" : 2.0,
+							"sound" : "phae_bi01_02",
+							"text" : "Lock and load!"
+						}
+					],
+					"name" : "phae_bark_02",
+					"speaker" : "#{DIALOG_NAME_PHAE}"
+				},
+				{
+					"audio" : "Dialog - Npc",
+					"lines" : 
+					[
+						{
+							"duration" : 4.0,
+							"sound" : "phae_bi01_03",
+							"text" : "Could have done this without you. Just…slower. So thanks."
+						}
+					],
+					"name" : "phae_bark_03",
+					"speaker" : "#{DIALOG_NAME_PHAE}"
+				},
+				{
+					"audio" : "Dialog - Npc",
+					"lines" : 
+					[
+						{
+							"duration" : 4.0,
+							"sound" : "phae_bi01_04",
+							"text" : "Ready to roll, dynamo?"
+						}
+					],
+					"name" : "phae_bark_04",
+					"speaker" : "#{DIALOG_NAME_PHAE}"
+				}
+			],
+			"hideInLogbook" : true,
+			"speaker" : "#{DIALOG_NAME_PHAE}",
+			"title" : "Barks Phae",
+			"uuid" : "cf0b52a9-ad7a-4511-8fa8-db8e6ee26343"
+		},
+		{
+			"entries" : 
+			[
+				{
+					"audio" : "Dialog - NpcPhone",
+					"lines" : 
+					[
+						{
+							"duration" : 3.0,
+							"sound" : "phae_q20_03_01",
+							"text" : "I know Hubert said you freed us, dynamo."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "phae_q20_03_02",
+							"text" : "But you did more than that. You made us strong."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "phae_q20_03_03",
+							"text" : "We got the truth on our side now. And we can take it out into the galaxy."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "phae_q20_03_04",
+							"text" : "The whole universe is gonna know about what Wonk’s been pulling here."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "phae_q20_03_05",
+							"text" : "And when they do…oh man! They’re gonna get what’s coming to ‘em."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "phae_q20_03_06",
+							"text" : "I know it probably sounds scary. But if anyone can take them on…"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "phae_q20_03_07",
+							"text" : "It’s gotta be you, dynamo."
+						}
+					],
+					"name" : "PhaeBlastoff",
+					"speaker" : "#{DIALOG_NAME_PHAE}"
+				}
+			],
+			"speaker" : "#{DIALOG_NAME_PHAE}",
+			"title" : "Blast off",
+			"uuid" : "c1c8351b-fda8-4526-a086-169ac151085a"
+		}
+	]
+}

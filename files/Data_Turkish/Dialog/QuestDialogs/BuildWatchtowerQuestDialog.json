@@ -1,0 +1,167 @@
+{
+	"list" : 
+	[
+		{
+			"entries" : 
+			[
+				{
+					"audio" : "Dialog - NpcPhone",
+					"lines" : 
+					[
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_q05_01_01",
+							"text" : "By golly, I realized I never got to thank you!"
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "hubert_q05_01_02",
+							"text" : "Yes siree bob if it weren't for you, we’d have probably gone worse’n hungry."
+						},
+						{
+							"duration" : 5.0,
+							"sound" : "hubert_q05_01_03",
+							"text" : "Now I hate to be buggin' you like this all the time, but there's somethin' I gotta ask you."
+						},
+						{
+							"duration" : 5.0,
+							"sound" : "hubert_q05_01_04",
+							"text" : "It's uh, not the kinda thing I can go over on the phone so, uh, just hop on over when you can."
+						}
+					],
+					"name" : "Start",
+					"speaker" : "#{DIALOG_NAME_HUBERT}"
+				},
+				{
+					"audio" : "Dialog - Npc",
+					"lines" : 
+					[
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_q05_02_01",
+							"text" : "There's our fav'rite Mechanic!"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_q05_02_02",
+							"text" : "So here's the thing..."
+						},
+						{
+							"duration" : 6.0,
+							"sound" : "hubert_q05_02_03",
+							"text" : "Times like these, I miss my little watchtower. Bots tore it apart when they went a-stompin'."
+						},
+						{
+							"duration" : 5.0,
+							"sound" : "hubert_q05_02_04",
+							"text" : "Sure it was a hunk of junk, but it was my hunk of junk, you know?"
+						},
+						{
+							"duration" : 6.0,
+							"sound" : "hubert_q05_02_05",
+							"text" : "Made it outta the Wonk-regulated kit, followed the company instructions an' everythin'."
+						},
+						{
+							"duration" : 5.0,
+							"sound" : "hubert_q05_02_06",
+							"text" : "It would mean the world to me if I could put it back together…"
+						},
+						{
+							"duration" : 6.0,
+							"sound" : "hubert_q05_02_07",
+							"text" : "But I’m just a tiller and a gardener. Don’t got me no fancy wrenches or no training, no sir…"
+						},
+						{
+							"duration" : 6.0,
+							"sound" : "hubert_q05_02_08",
+							"text" : "Why if I did, bet I could be done in a jiffy! Say, I bet you could do it in two shakes of a woc’s tail!"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_q05_02_09",
+							"text" : "How about it?"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_q05_02_10",
+							"text" : "You'll do it? Thunderation, you're a life saver!"
+						},
+						{
+							"duration" : 5.0,
+							"sound" : "hubert_q05_02_11",
+							"text" : "I went ahead and...drew up some plans. Nothin’ too fancy, hint of a hint of a blueprint."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_q05_02_12",
+							"text" : "Should help you get it done in a flash."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "hubert_q05_02_13",
+							"text" : "Come on, I’ll make it worth your while…"
+						}
+					],
+					"name" : "MeetHubert",
+					"speaker" : "#{DIALOG_NAME_HUBERT}"
+				},
+				{
+					"audio" : "Dialog - Npc",
+					"lines" : 
+					[
+						{
+							"duration" : 4.0,
+							"sound" : "hubert_q05_03_01",
+							"text" : "*Whistles* Whoo-ee! Would you look at that!"
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "hubert_q05_03_02",
+							"text" : "Yes siree, now that's a place where I can stretch my legs."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_q05_03_03",
+							"text" : "You earned this one and then some."
+						},
+						{
+							"duration" : 6.0,
+							"sound" : "hubert_q05_03_04",
+							"text" : "See this? New and improved Spud Gun. My own design. Single fire rate, improved range."
+						},
+						{
+							"duration" : 6.0,
+							"sound" : "hubert_q05_03_05",
+							"text" : "Zero reload time, too: simply attach the feed to your backpack and watch those potatoes fly!"
+						},
+						{
+							"duration" : 5.0,
+							"sound" : "hubert_q05_03_06",
+							"text" : "As for firepower? Them tubers can shoot through some walls, yes sir."
+						},
+						{
+							"duration" : 5.0,
+							"sound" : "hubert_q05_03_07",
+							"text" : "You hit a bot with a couple of these and they're off to the scrap yard!"
+						},
+						{
+							"duration" : 5.0,
+							"sound" : "hubert_q05_03_08",
+							"text" : "But look at me flappin' my gums. Here's the schematic. I know you're gonna need it."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "hubert_q05_03_09",
+							"text" : "Well go on! Show them clankers what for!"
+						}
+					],
+					"name" : "Return",
+					"speaker" : "#{DIALOG_NAME_HUBERT}"
+				}
+			],
+			"speaker" : "#{DIALOG_NAME_HUBERT}",
+			"title" : "The Watchtower",
+			"uuid" : "90fd350b-9af4-4f29-9c0e-cfcea8233526"
+		}
+	]
+}

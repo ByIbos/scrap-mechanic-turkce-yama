@@ -1,0 +1,104 @@
+{
+	"list" : 
+	[
+		{
+			"entries" : 
+			[
+				{
+					"audio" : "Dialog - NpcPhone",
+					"lines" : 
+					[
+						{
+							"duration" : 5.0,
+							"sound" : "hubert_q07_01_01",
+							"text" : "Selam! O ses kayıt cihazlarını çözebildin mi? Çözdün mü? İçinde ne varmış?"
+						},
+						{
+							"duration" : 6.0,
+							"sound" : "hubert_q07_01_02",
+							"text" : "Hı-hı... Yok artık! Bu gezegende başka bir Tamirci daha olduğunu mu söylüyorsun?"
+						},
+						{
+							"duration" : 7.0,
+							"sound" : "hubert_q07_01_03",
+							"text" : "Eğer tüm bunlardan sağ çıktıysa, çok dayanıklı biri olmalı. Nereye gitmiş olabileceğini tahmin edebiliyorum."
+						},
+						{
+							"duration" : 6.0,
+							"sound" : "hubert_q07_01_04",
+							"text" : "Ama seni uyarmalıyım: Eğer düşündüğüm yere gittiyse, orası gerçekten çok tehlikeli bir yerdir."
+						},
+						{
+							"duration" : 7.0,
+							"sound" : "hubert_q07_01_05",
+							"text" : "Eski Wonk Deposundan bahsediyorum. Orası Bant Robotları (Tapebot) ve Tanrı bilir başka nelerle dolu."
+						},
+						{
+							"duration" : 6.0,
+							"sound" : "hubert_q07_01_06",
+							"text" : "Günlerdir oraya girip çıkıyorlar. İçeride her ne varsa çok önemli olmalı."
+						},
+						{
+							"duration" : 6.0,
+							"sound" : "hubert_q07_01_07",
+							"text" : "Ama bir o kadar da tehlikeli. Senin yerinde olsam yanına bile yaklaşmazdım."
+						},
+						{
+							"duration" : 6.0,
+							"sound" : "hubert_q07_01_08",
+							"text" : "Eğer içeri gireceksen, elindeki o Balyoz ve Patates Silahı tek başına yetmeyecektir."
+						},
+						{
+							"duration" : 7.0,
+							"sound" : "hubert_q07_01_09",
+							"text" : "Yanına bolca yiyecek ve yığınla patates mermisi depolamalısın."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "hubert_q07_01_10",
+							"text" : "Sana bu konuda yardımcı olacak bir şeyim olabilir. Buraya bir uğrar mısın?"
+						}
+					],
+					"name" : "Start",
+					"speaker" : "#{DIALOG_NAME_HUBERT}"
+				},
+				{
+					"audio" : "Dialog - Npc",
+					"lines" : 
+					[
+						{
+							"duration" : 7.0,
+							"sound" : "hubert_q07_02_01",
+							"text" : "Seni o Depoya gitmekten vazgeçiremeyeceğime emin misin? Vay canına Tamirci, bu çılgınlık!"
+						},
+						{
+							"duration" : 5.0,
+							"sound" : "hubert_q07_02_02",
+							"text" : "Belki adam orada bile değildir. Hiç bunu düşündün mü? Belki de o..."
+						},
+						{
+							"duration" : 7.0,
+							"sound" : "hubert_q07_02_03",
+							"text" : "Hey, bana öyle bakma. Sadece seni güvende tutmaya çalışıyorum. Bizim için yaptığın her şeyden sonra yapabileceğim en az şey bu."
+						},
+						{
+							"duration" : 6.0,
+							"sound" : "hubert_q07_02_04",
+							"text" : "Al bakalım. Çocuklardan birinde Depo için yedek bir anahtar vardı. Bu içeri rahatça girmeni sağlar."
+						},
+						{
+							"duration" : 5.0,
+							"sound" : "hubert_q07_02_05",
+							"text" : "Sadece… orada kendine dikkat et, tamam mı? Seni kaybetmeyi göze alamayız."
+						}
+					],
+					"name" : "GetKey",
+					"speaker" : "#{DIALOG_NAME_HUBERT}"
+				}
+			],
+			"speaker" : "#{DIALOG_NAME_HUBERT}",
+			"title" : "The Warehouse",
+			"uuid" : "4753c0b3-dd4e-44a6-b5e6-5d4b8a511da9"
+		}
+	]
+}

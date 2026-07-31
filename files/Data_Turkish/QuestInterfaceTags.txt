@@ -1,0 +1,432 @@
+﻿
+---- Main Quests in order -----
+--------------------------------------------------------------------------
+QUEST_TUTORIAL_TITLE Başlangıç
+QUEST_TUTORIAL_FIRE_DESC Dinlenecek zaman yok; yanan gemiyi söndür!
+QUEST_TUTORIAL_BUCKET Bir su #FFFFC0kovası#FFFFFF bul
+QUEST_TUTORIAL_EXTINGUISH Geminin #FFFFC0içindeki#FFFFFF tüm yangınları söndür
+QUEST_TUTORIAL_POWER_DESC Güç kesildi. Eksik pili bulmak için enkaz alanını ara!
+QUEST_TUTORIAL_CONNECT_DESC Geminin konsolu bozuk ve kablolar kopmuş.
+QUEST_TUTORIAL_CRAFT Bir #FFFFC0Bağlantı Aracı#FFFFFF üret
+QUEST_TUTORIAL_CONNECT Gemi konsolunu tekrar bağla
+QUEST_TUTORIAL_USE_CONSOLE_DESC Geminin konsolu artık çalışır durumda.
+QUEST_TUTORIAL_USE_CONSOLE Geminin konsolunu kullan
+QUEST_TUTORIAL_FIND_STATION_DESC #FFFFC0Tamirci El Kitabı#FFFFFF her Tamirci için temel bir araçtır.
+QUEST_TUTORIAL_OPEN #FFFFC0Tamirci El Kitabını#FFFFFF açmak için #FFFFC0%s#FFFFFF tuşuna bas
+QUEST_TUTORIAL_TRACK #FFFFC0Tamirci İstasyonuna#FFFFFF hedef noktası koy
+
+--------------------------------------------------------------------------
+QUEST_MECHANICSTATION_TITLE Tamirci İstasyonu
+QUEST_MECHANICSTATION_FIND_DESC Gezegendeki #FFFFC0Tamirci istasyonu#FFFFFF hayatta kalmak için ihtiyacınız olan ekipmanlara sahip olmalı.
+QUEST_MECHANICSTATION_FIND #FFFFC0Tamirci İstasyonuna#FFFFFF ulaş
+QUEST_MECHANICSTATION_INVESTIGATE İstasyonu incele
+QUEST_MECHANICSTATION_BATTERY_DESC Kontrol paneline gücü geri yüklemelisin.
+QUEST_MECHANICSTATION_CRAFTBOT_DESC Hayatta kalmak için daha iyi eşyalar üretmek üzere bir #FFFFC0Zanaat Robotuna (Craftbot)#FFFFFF ihtiyacınız var!
+QUEST_MECHANICSTATION_BUILD_CRAFTBOT Bir #FFFFC0Zanaat Robotu (Craftbot)#FFFFFF inşa et
+
+--------------------------------------------------------------------------
+
+QUEST_FIND_BATTERY Yakındaki #FFFFC0Ana Güç Pilini#FFFFFF bul
+QUEST_RESTORE_POWER Gücü geri yükle
+--------------------------------------------------------------------------
+
+QUEST_MYSTERIOUSCALLER_TITLE Yardıma Muhtaç Yabancı
+QUEST_MYSTERIOUSCALLER_HIDEOUT_DESC Yabancı endişeli görünüyor. Neler olduğunu öğrenin.
+QUEST_MYSTERIOUSCALLER_HIDEOUT_FIND Yabancıyı bul
+QUEST_MYSTERIOUSCALLER_DEFEND_DESC Yabancı saldırı altında. Ona yardım et!
+QUEST_MYSTERIOUSCALLER_DEFEND Yabancıyı koru
+QUEST_MYSTERIOUSCALLER_APPROACH Yabancıya yaklaş
+QUEST_MYSTERIOUSCALLER_RUINS_DESC Hubert'e robotları temizlemede yardım et.
+QUEST_MYSTERIOUSCALLER_RUINS_FIND #FFFFC0Yakındaki harabeye#FFFFFF git
+QUEST_MYSTERIOUSCALLER_RUINS_DESTROY Tüm robotları yok et
+
+--------------------------------------------------------------------------
+
+QUEST_FEEDTHEFARMERS_TITLE Damak Temizleyici
+QUEST_FEEDTHEFARMERS_FIND_DESC Çiftçiler açlıktan ölüyor. Onlara yardım et!
+QUEST_FEEDTHEFARMERS_FIND_STATION Yakındaki #FFFFC0Paketleme İstasyonunu#FFFFFF bul
+QUEST_FEEDTHEFARMERS_TOMATOES Domatesler teslim edildi
+QUEST_FEEDTHEFARMERS_DELIVER_CRATE_DESC #FFFFC0Çiftçilerin Sığınağına#FFFFFF geri dön.
+QUEST_FEEDTHEFARMERS_DELIVER_CRATE Kasayı Sığınağa teslim et
+QUEST_FEEDTHEFARMERS_DEPOSIT_CRATE Kasayı Tüccara bırak
+
+--------------------------------------------------------------------------
+
+QUEST_CLEARMINIDUNGEON_TITLE Bir Çiftçinin Yan İşi 
+QUEST_CLEARMINIDUNGEON_HUBERT_DESC Hubert'in neyin peşinde olduğunu öğrenin.
+QUEST_CLEARMINIDUNGEON_KEY #FFFFC0Büyütme Laboratuvarı Anahtarını#FFFFFF al
+QUEST_CLEARMINIDUNGEON_TRACK_DESC Büyütme Laboratuvarının konumunu #FFFFC0Görev Günlüğünden#FFFFFF takip edin.
+QUEST_CLEARMINIDUNGEON_ENTER #FFFFC0Büyütme Laboratuvarına#FFFFFF gir
+QUEST_CLEARMINIDUNGEON_END_DESC #FFFFC0Büyütme Laboratuvarını#FFFFFF keşfet.
+QUEST_CLEARMINIDUNGEON_END Sona ulaş
+QUEST_CLEARMINIDUNGEON_REWARD Ödülünü al
+QUEST_CLEARMINIDUNGEON_EXIT #FFFFC0Çöp bacasından#FFFFFF çık
+
+--------------------------------------------------------------------------
+
+QUEST_WATCHTOWER_TITLE Evin Koltuğunun Olduğu Yerdir
+QUEST_WATCHTOWER_BUILD_DESC Hubert'e kulesini yeniden inşa etmesi için yardım edin. Gerekli malzemeleri #FFFFC0konsolda#FFFFFF veya #FFFFC0Görev günlüğünde#FFFFFF görün.
+QUEST_WATCHTOWER_BUILD Hubert'in Gözetleme Kulesini Yeniden İnşa Et
+
+--------------------------------------------------------------------------
+
+QUEST_FINDRECORDING_TITLE Kayıp Eşya Büro
+QUEST_FINDRECORDING_RECORDING_DESC Hubert ile #FFFFC0Sığınağın#FFFFFF girişinde buluşun.
+QUEST_FINDRECORDING_RECORDING_LISTEN Hubert'ten #FFFFC0Ses Kaydını#FFFFFF al ve dinle
+QUEST_FINDRECORDING_FIND_DESC Kayıtta bahsedilen #FFFFC0terk edilmiş ranzaları#FFFFFF bul.
+QUEST_FIND_LOCATION_BUNKS #FFFFC0Ranzaları#FFFFFF bul
+QUEST_FINDRECORDING_INVESTIGATE #FFFFC0Ranzaları#FFFFFF incele
+QUEST_FINDRECORDING_RETRIEVE_DESC Burada başka bir kayıt var, onu al ve çal.
+QUEST_FINDRECORDING_RETRIEVE_LISTEN #FFFFC0Ses Kaydını#FFFFFF dinle
+
+--------------------------------------------------------------------------
+
+QUEST_CLEARWAREHOUSE_TITLE Depo
+QUEST_CLEARWAREHOUSE_KEY #FFFFC0Depo Anahtarını#FFFFFF al
+QUEST_CLEARWAREHOUSE_LOOK_DESC Depoya ulaşın ve kayıtları yapan #FFFFC0Tamirciyi#FFFFFF arayın.
+QUEST_CLEARWAREHOUSE_FIND #FFFFC0Depoyu#FFFFFF bul
+QUEST_CLEARWAREHOUSE_ENTER #FFFFC0Depoya#FFFFFF gir
+QUEST_CLEARWAREHOUSE_INVESTIGATE #FFFFC0Depoyu#FFFFFF incele
+QUEST_CLEARWAREHOUSE_SHAKING_DESC Depo sallanıyor. Çatıda büyük bir şey var.
+QUEST_CLEARWAREHOUSE_ROOF Çatıya ulaş
+QUEST_CLEARWAREHOUSE_DEFEAT #FFFFC0Çöp Robotunu (Trashbot)#FFFFFF mağlup et
+
+--------------------------------------------------------------------------
+
+QUEST_WAREHOUSEDESTRUCTIONQUEST_TITLE Tehlikeli İşler
+QUEST_WAREHOUSEDESTRUCTIONQUEST_FOLLOW_DESC Lorenzo neler olduğunu biliyor gibi görünüyor. Onu takip et
+QUEST_WAREHOUSEDESTRUCTIONQUEST_FOLLOW Lorenzo'yu takip et
+QUEST_WAREHOUSEDESTRUCTIONQUEST_BREAK_CHEST Balon sandığını kır
+QUEST_WAREHOUSEDESTRUCTIONQUEST_APPROACH Lorenzo'ya yaklaş
+QUEST_WAREHOUSEDESTRUCTIONQUEST_OPEN Konsolla etkileşime geç
+QUEST_WAREHOUSEDESTRUCTIONQUEST_BREAK_MAINFRAME_DESC Ana bilgisayarı kır
+QUEST_WAREHOUSEDESTRUCTIONQUEST_BREAK_MAINFRAME Ana bilgisayarı kır
+QUEST_WAREHOUSEDESTRUCTIONQUEST_ESCAPE_DESC Depo kendi kendini imha etmek üzere
+QUEST_WAREHOUSEDESTRUCTIONQUEST_ESCAPE Depodan kaç
+
+--------------------------------------------------------------------------
+
+QUEST_SAVEWATCHTOWER_TITLE Yangın Nerede?
+QUEST_SAVEWATCHTOWER_RETURN_DESC Hubert'in sana ihtiyacı var!
+QUEST_SAVEWATCHTOWER_RETURN #FFFFC0Sığınağa#FFFFFF geri dön
+QUEST_SAVEWATCHTOWER_EXTINGUISH_DESC Hubert'e yangınları söndürmede yardım et.
+QUEST_SAVEWATCHTOWER_EXTINGUISHER Yangın Söndürücüyü Hubert'ten al
+QUEST_SAVEWATCHTOWER_FIRES Yangınları söndür
+
+--------------------------------------------------------------------------
+
+QUEST_REBUILD_WATCHTOWER_TITLE Uzun Ömürlü Yapı
+QUEST_REBUILD_WATCHTOWER_REBUILD_DESC Gözetleme Kulesi yine yıkıldı... Hubert'e yardım et!
+QUEST_REBUILD_WATCHTOWER_REBUILD Yeni Gözetleme Kulesini inşa et
+
+--------------------------------------------------------------------------
+
+QUEST_FINDEXCAVATION_TITLE Yer Altı
+QUEST_FINDEXCAVATION_LORENZO_DESC Lorenzo bir planı olduğunu söylüyor. Uzun bir yolculuğa hazırlansan iyi olur!
+QUEST_FINDEXCAVATION_FIND Lorenzo ile buluş
+QUEST_FINDEXCAVATION_KEY Anahtarı al
+QUEST_FINDEXCAVATION_ISLAND_DESC Köprüyü geçin ve adada #FFFFC0Yer Altına#FFFFFF giden bir yol arayın.
+QUEST_FINDEXCAVATION_PULL_LEVER Kolu çek
+QUEST_FINDEXCAVATION_SEARCH Adayı ara
+QUEST_FINDEXCAVATION_OPEN_ELEVATOR Girin ve #FFFFC0Asansörü#FFFFFF kullanın
+QUEST_FINDEXCAVATION_UNDERGROUND_DESC #FFFFC0Yer Altını#FFFFFF keşfet.
+QUEST_FINDEXCAVATION_EXPLORE Terk edilmiş tüneli takip et
+
+--------------------------------------------------------------------------
+
+QUEST_ACTIVATE_MININGHUB_TITLE Madencilik Merkezi
+QUEST_ACTIVATE_MININGHUB_POWER_DESC #FFFFC0Güç Pillerini#FFFFFF bulun ve istasyonlara yerleştirin.
+QUEST_ACTIVATE_MININGHUB_POWER_DISPENSER #FFFFC0Dağıtıcı#FFFFFF Etkinleştirildi
+QUEST_ACTIVATE_MININGHUB_POWER_SMELTER #FFFFC0Eritici#FFFFFF Etkinleştirildi
+QUEST_ACTIVATE_MININGHUB_POWER_CASTER #FFFFC0Dökümcü#FFFFFF Etkinleştirildi
+QUEST_ACTIVATE_MININGHUB_POWER_POWERRAILS #FFFFC0Güç Rayları#FFFFFF Etkinleştirildi
+QUEST_ACTIVATE_MININGHUB_ACTIVATE_PYLON_MAIN #FFFFC0Madencilik Merkezi#FFFFFF etkinleştirilmeye hazır.
+QUEST_ACTIVATE_MININGHUB_ACTIVATE_PYLON #FFFFC0Kolu#FFFFFF Çek
+QUEST_ACTIVATE_MININGHUB_VAULT_DESC #FFFFC0Madencilik Merkezi#FFFFFF tamamen etkinleştirildi ve #FFFFC0Kasa#FFFFFF açıldı.
+QUEST_ACTIVATE_MININGHUB_ENTER_VAULT #FFFFC0Kasayı#FFFFFF incele
+QUEST_ACTIVATE_MININGHUB_INTERACT_SHOP_WAKE Uuyan robotu uyandır
+QUEST_ACTIVATE_MININGHUB_INTERACT_SHOP Robotla etkileşime geç
+QUEST_ACTIVATE_MININGHUB_PLACE_VALUABLE_DESC #FFFFC0Madencilik Merkezi#FFFFFF tamamen etkinleştirildi ve #FFFFC0Kasa#FFFFFF açıldı.
+QUEST_ACTIVATE_MININGHUB_PICKUP_VALUABLE Bir #FFFFC0Değerli Eşya#FFFFFF al
+QUEST_ACTIVATE_MININGHUB_PLACE_VALUABLE #FFFFC0Değerli Eşyayı#FFFFFF #FFFFC0Kasaya#FFFFFF yerleştir
+QUEST_ACTIVATE_MININGHUB_GET_CARD Wonky'den #FFFFC0Erişim Kartını#FFFFFF al
+QUEST_ACTIVATE_MININGHUB_GET_CARD_VERSION_2 Axobot'tan #FFFFC0Erişim Kartını#FFFFFF al
+
+--------------------------------------------------------------------------
+
+QUEST_VAULT_1_TITLE Kasa
+QUEST_VAULT_1_DESC #FFFFC0Kasa#FFFFFF için değerli eşyalar aramak üzere #FFFFC0Asansörle#FFFFFF daha derine inin.
+QUEST_VAULT_STEP_1 Kota ilerlemesi
+
+--------------------------------------------------------------------------
+
+QUEST_MYSTERIOUS_SIGNAL_TITLE Gizemli Sinyal
+QUEST_MYSTERIOUS_SIGNAL_GO_TO_STATION_DESC Lorenzo alt kattan gelen bir sinyalden bahsetti.
+QUEST_MYSTERIOUS_SIGNAL_GO_TO_STATION #FFFFC0Seviye 3'e#FFFFFF gitmek için #FFFFC0Asansöre#FFFFFF bin
+QUEST_MYSTERIOUS_SIGNAL_STATION_EXPLORE_AREA Bölgeyi incele
+QUEST_MYSTERIOUS_SIGNAL_EXPLORE_STATION_DESC Lorenzo alt kattan gelen bir sinyalden bahsetti.
+QUEST_MYSTERIOUS_SIGNAL_EXPLORE_STATION #FFFFC0İstasyonu#FFFFFF keşfet
+QUEST_MYSTERIOUS_SIGNAL_REACH_CONTROL_ROOM_DESC Lorenzo alt kattan gelen bir sinyalden bahsetti.
+QUEST_MYSTERIOUS_SIGNAL_REACH_CONTROL_ROOM #FFFFC0Kontrol Odasına#FFFFFF ulaş
+
+--------------------------------------------------------------------------
+
+QUEST_VAULT_2_TITLE Derin Cepler
+QUEST_VAULT_2_SPEAK_LORENZO Lorenzo ile konuş
+QUEST_VAULT_2_SPEAK_LORENZO_DESC Bundan sonra ne yapılacağını tartışmak için #FFFFC0Madencilik Merkezinde#FFFFFF Lorenzo'yu bulun. 
+QUEST_VAULT_2_DESC #FFFFC0Kasaya#FFFFFF daha fazla değerli eşya yatırın ve sonraki kotaya ulaşın.
+QUEST_VAULT_STEP_2 Kota ilerlemesi
+
+--------------------------------------------------------------------------
+
+QUEST_SCRAPYARD_TITLE Kötü Koku
+QUEST_SCRAPYARD_DESC #FFFFC0Asansör#FFFFFF sıkıştı, bir şey mekanizmayı tıkıyor. 
+QUEST_SCRAPYARD_DEFEAT #FFFFC0Asansördeki#FFFFFF tıkanıklığı aç
+
+--------------------------------------------------------------------------
+
+QUEST_VAULT_3_TITLE Dolu Dizgin
+QUEST_VAULT_3_DESC #FFFFC0Kasa#FFFFFF için değerli eşyalar aramak üzere #FFFFC0Asansörle#FFFFFF daha derine inin.
+QUEST_VAULT_STEP_3 Kasaya yatırılan değer
+
+--------------------------------------------------------------------------
+
+QUEST_STATION_2_TITLE Patlayıcı Gerçek
+QUEST_STATION_2_GO_TO_STATION_DESC Bir sonraki seviyede başka bir #FFFFC0İstasyon#FFFFFF var gibi görünüyor. Dövüşe hazırlan.
+QUEST_STATION_2_GO_TO_STATION #FFFFC0Seviye 6'ya#FFFFFF gitmek için #FFFFC0Asansöre#FFFFFF bin
+QUEST_STATION_2_GO_TO_STATION_ALTERNATE #FFFFC0İstasyona#FFFFFF ulaş
+QUEST_STATION_2_REACH_CONTROL_ROOM #FFFFC0Kontrol Odasına#FFFFFF ulaş
+
+--------------------------------------------------------------------------
+
+QUEST_DRILLBOT_FIGHT_TITLE Cayro Çekirdek
+QUEST_BOSSTRAIN_DESCEND_DESC Wonk'un sırları ortaya çıktı. Madenin dibinde diğerleriyle buluşun.
+QUEST_BOSSTRAIN_ENTER_ELEVATOR #FFFFC0Asansöre#FFFFFF bin
+QUEST_BOSSTRAIN_TAKE_ELEVATOR #FFFFC0Asansörle#FFFFFF en aşağı in
+QUEST_BOSSTRAIN_REACH_LORENZO Lorenzo'ya ulaş
+QUEST_BOSSTRAIN_BOSS_DESC #FFFFC0Cayro Çekirdek#FFFFFF yakınlarda bir yerde. #FFFFC0Trene#FFFFFF binin ve onu alın.
+QUEST_BOSSTRAIN_SPEAK_LORENZO Hareket etmek için Lorenzo ile konuş
+QUEST_BOSSTRAIN_CORE_DESC Matkap Robotu mağlup edildi.
+QUEST_BOSSTRAIN_INSPECT_WRECK Enkazı incele
+QUEST_BOSSTRAIN_GET_CORE #FFFFC0Cayro Çekirdeği#FFFFFF al
+QUEST_BOSSTRAIN_CORE_RETRIVED Çekirdek alındı. Gemi nihayet tamir edilebilir!
+QUEST_BOSSTRAIN_CORE_RETRIVED_ALTERNATE #FFFFC0Cayro Çekirdek#FFFFFF alındı. Gemi nihayet tamir edilebilir!
+QUEST_BOSSTRAIN_INSERT_CORE #FFFFC0Cayro Çekirdeği#FFFFFF #FFFFC0Gemiye#FFFFFF yerleştir
+
+--------------------------------------------------------------------------
+
+QUEST_ENDGAME_TITLE Son Sürüş
+
+QUEST_ENDGAME_SHIP_DESC Lorenzo tamiratla ilgilenirken ona küçük bir iyilik yapın.
+QUEST_ENDGAME_GOTO_SHIP #FFFFC0Kritik Nesneyi#FFFFFF al
+QUEST_ENDGAME_PICKUP_PHOTO #FFFFC0Fotoğrafı#FFFFFF Lorenzo'ya geri getir
+
+QUEST_ENGAME_GOODBYE_DESC #FFFFC0Gemi#FFFFFF yepyeni görünüyor ve ayrılmaya hazır. Veda etmek için zaman ayırın.
+QUEST_ENGAME_GOODBYE_HUBERT Hubert ile konuş
+QUEST_ENGAME_GOODBYE_PHAE Phae ile konuş
+
+QUEST_ENGAME_FINAL_DESC Hazır olduğunda Lorenzo bekliyor.
+QUEST_ENGAME_FINAL_DEPART #FFFFC0Ayrılmak#FFFFFF için Lorenzo ile konuş
+
+--------------------------------------------------------------------------
+
+QUEST_BUILDPLATFORM_DESC Şunun İçin Yer Tutucu Açıklama:
+
+QUEST_FARMER_MEET #FFFFC0Sığınağın#FFFFFF girişinde Hubert ile buluş.
+QUEST_FARMER_TALK Hubert ile konuş
+QUEST_FARMER_LISTEN Hubert'i dinle
+QUEST_LORENZO_TALK Lorenzo ile konuş
+QUEST_LORENZO_LISTEN Lorenzo'yu dinle
+QUEST_TAKE_ITEM Eşyayı al
+QUEST_STRANGER_TALK Yabancı ile konuş
+QUEST_STRANGER_LISTEN Yabancıyı dinle
+
+QUEST_FIND_LOCATION Konumu bul
+
+QUEST_PLAY_AUDIO_LOG Ses kaydını çal
+
+QUEST_SHARED_DEFEAT_BOTS Robotları mağlup et
+
+DIALOG_NAME_FARMER HUZURSUZ ÇİFTÇİ
+DIALOG_NAME_LORENZO LORENZO
+DIALOG_NAME_MYSTERIOUS ????
+DIALOG_NAME_HUBERT HUBERT
+DIALOG_NAME_PHAE PHAE
+DIALOG_NAME_RECORDING SES KAYDI
+DIALOG_NAME_BUILDERQUEST_FARMER HUZURSUZ ÇİFTÇİ
+DIALOG_NAME_BUILDERQUEST_SCRAPPER HURDA TOPLAYICI
+DIALOG_NAME_MAINFRAME ANA BİLGİSAYAR
+DIALOG_NAME_AXOBOT AXOBOT
+
+
+---- Builder Quests in (order) -----
+--------------------------------------------------------------------------
+
+QUEST_SCRAPCAR_TITLE İlk Arabanız
+QUEST_SCRAPCAR_DESC Bir araba, her Tamircinin en önemli ulaşım aracıdır. Biraz vakit ayırın ve ilk arabanızı inşa edin! 
+QUEST_SCRAPCAR_PLACE_ON_LIFT Yapı Kılavuzunu Kriko üzerine yerleştirin.
+QUEST_BUILDERGUIDE_LIFT Krikonuzu vurgulanan alana yerleştirin.
+QUEST_SCRAPCAR_BUILD_00 Vurgulanan alana bloklar yerleştirin. Blokları ve parçaları %s tuşunu kullanarak döndürebilirsiniz.
+QUEST_SCRAPCAR_BUILD_01 Vurgulanan alana bloklar yerleştirin. Daha fazla blok yerleştirmek için basılı tutup sürükleyin.
+QUEST_SCRAPCAR_BUILD_02 Vurgulanan alana bloklar yerleştirin. Krikoyu yukarı ve aşağı hareket ettirmek için %s ve %s tuşlarını kullanın.
+QUEST_SCRAPCAR_BUILD_03 Parçaların ve blokların dönmesini sağlamak için Rulmanlar yerleştirin. Gemideki Küçük Zanaat Robotu Rulman üretmenize yardımcı olabilir.
+QUEST_SCRAPCAR_BUILD_04 Vurgulanan alana bloklar yerleştirin.
+QUEST_SCRAPCAR_BUILD_05 Tekerleklerin dönebilmesi için Rulmanlar yerleştirin.
+QUEST_SCRAPCAR_BUILD_06 Rulmanların üzerine Tekerlekler yerleştirin.
+QUEST_SCRAPCAR_BUILD_07A Bir Sürücü Koltuğu ekleyin. %s tuşuna basarak döndürün.
+QUEST_SCRAPCAR_BUILD_07B Bağlantı Aracını kullanarak Sürücü Koltuğunu Rulmanlara bağlayın. Rulmanlardaki dönüş yönünü Bağlantı Aracı ile değiştirin.
+QUEST_SCRAPCAR_BUILD_08 Tekerleklere ve Sürücü Koltuğuna bir Benzinli Motor yerleştirip bağlayın. Bağlantı Aracını kullanarak sol tekerleklerdeki dönüş yönünü değiştirin.
+QUEST_SCRAPCAR_ADD_FUEL Benzinli Motora Benzin ekleyin. Benzin harabelerde bulunabilir ve daha sonra Ham Petolden de üretilebilir.
+
+--------------------------------------------------------------------------
+
+QUEST_ADVANCED_CAR_TITLE Güzel Arabanız
+QUEST_ADVANCED_CAR_DESC Keşif için tasarlanmış güzel bir araba inşa edin.
+
+--------------------------------------------------------------------------
+
+QUEST_HARVEST_CAR_TITLE İş Arabanız
+QUEST_HARVEST_CAR_DESC Kayaları kırmak ve kütükleri taşımak için harika bir araç inşa etmek üzere talimatları izleyin.
+
+--------------------------------------------------------------------------
+
+QUEST_WOCHOUSE_TITLE Ev Woc'un Olduğu Yerdir
+QUEST_WOCHOUSE_DESC Bu çiftçinin Woc'u üşümüş görünüyor. Bir Woc ağılı inşa edin!
+QUEST_WOCHOUSE_CHARACTER ENDİŞELİ ÇİFTÇİ
+
+--------------------------------------------------------------------------
+
+QUEST_POOP_TITLE Karton Atıştırmalıkları
+QUEST_POOP_DESC Bu Işık Böceği aç görünüyor. Ona biraz karton getirin.
+QUEST_POOP_CHARACTER AÇ IŞIK BÖCEĞİ
+
+--------------------------------------------------------------------------
+
+QUEST_TRADER_TITLE Biraz Takas
+QUEST_TRADER_DESCRIPTION Biraz daha takas tamamlayın.
+QUEST_TRADER_COUNTER Tamamen tamamlanan takaslar
+
+QUEST_TOTEBOTKEY_TITLE Kafesteki Robot
+QUEST_TOTEBOTKEY_DESC Bu Totebot kapana kısılmış. Bir anahtarla onu dışarı çıkarabilirsin.
+QUEST_TOTEBOTKEY_CHARACTER KAFESTEKİ TOTEBOT
+
+--------------------------------------------------------------------------
+
+QUEST_CORNHEART_TITLE Mısırın Kalbi
+QUEST_CORNHEART_DESC Bu Woc üzgün görünüyor. Mısır kalbi onu neşelendirmeli!
+QUEST_CORNHEART_CHARACTER YALNIZ WOC
+
+--------------------------------------------------------------------------
+
+QUEST_COZYBED_TITLE Ev Yatmaya Gittiğin Yerdir
+QUEST_COZYBED_DESC Bu Çiftçi bitkin görünüyor. Bir yatağa ihtiyacı olabilir.
+QUEST_COZYBED_CHARACTER UYKULU ÇİFTÇİ
+
+--------------------------------------------------------------------------
+
+QUEST_XYLOPHONE_TITLE Biraz Gürültü Yap
+QUEST_XYLOPHONE_DESC Bu Çiftçi biraz müzik yapmak istiyor. Bir ksilofon işini görür!
+QUEST_XYLOPHONE_CHARACTER MÜZİKSEVER ÇİFTÇİ
+
+--------------------------------------------------------------------------
+
+QUEST_BEESUIT_TITLE Benim Gibi Arı Ol
+QUEST_BEESUIT_DESC Bu Çiftçi biraz bal toplamaya çalışıyor. Bir arıcı kıyafeti yardımcı olacaktır.
+QUEST_BEESUIT_CHARACTER BAL TOPLAYAN ÇİFTÇİ
+
+--------------------------------------------------------------------------
+
+QUEST_BIGFAN_TITLE Sıcaktan Bunalıyorsan…
+QUEST_BIGFAN_DESC Hurda Toplayıcı sıcağa dayanamıyor. Dev bir pervaneye ihtiyacı var.
+
+--------------------------------------------------------------------------
+
+QUEST_CAROUSEL_TITLE Döner De Döner
+QUEST_CAROUSEL_DESC Hurda Toplayıcının canı sıkılıyor. Bir atlıkarınca işini görebilir.
+
+--------------------------------------------------------------------------
+
+QUEST_CATAPULT_TITLE İleriye Ve Yukarıya
+QUEST_CATAPULT_DESC Hurda Toplayıcı bir çıkış yolu bulmak istiyor. Bir mancınık onu havalandıracaktır.
+
+--------------------------------------------------------------------------
+
+QUEST_CROWBAR_TITLE Kafes Topu Rock
+QUEST_CROWBAR_DESC Bu Çiftçi kaçmak istiyor. Bir levye işini görebilir.
+QUEST_CROWBAR_CHARACTER KAPANA KISILMIŞ ÇİFTÇİ
+--------------------------------------------------------------------------
+
+QUEST_COMPASS_TITLE Evden Başka Her Yöne
+QUEST_COMPASS_DESC Bu Çiftçi sığınağa geri dönemiyor. Bir pusula ona yardımcı olacaktır!
+QUEST_COMPASS_CHARACTER KAYBOLMUŞ ÇİFTÇİ
+--------------------------------------------------------------------------
+
+QUEST_GARDEN_TITLE Şimdi Çiçekler Büyüyecek
+QUEST_GARDEN_DESC Bu Çiftçi bir şeyler dikmek istiyor. Bir bahçeye ihtiyacı var.
+QUEST_GARDEN_CHARACTER BAHÇEVAN ÇİFTÇİ
+
+--------------------------------------------------------------------------
+
+QUEST_SAWBLADEARM_TITLE Odunlar Aşağı!
+QUEST_SAWBLADEARM_DESC Hurda Toplayıcı biraz ağaç kesmek istiyor. Ona bir testere bıçağı bulmalısın!
+
+--------------------------------------------------------------------------
+
+QUEST_POPCORN_TITLE Patlama Durmaz
+QUEST_POPCORN_DESC Bu Çiftçi bir atıştırmalık istiyor. Bir patlamış mısır makinesi işini görür.
+QUEST_POPCORN_CHARACTER HUYSUZ ÇİFTÇİ
+
+--------------------------------------------------------------------------
+
+QUEST_MUSICBOX_TITLE Minik Müzik
+QUEST_MUSICBOX_DESC Hurda Toplayıcının tuhaf bir fikri var. 7 tane Totebot kafasına ihtiyacı var.
+
+--------------------------------------------------------------------------
+
+QUEST_NICEHOUSE_TITLE Hurdalarınızı Dökebileceğiniz Bir Yer
+QUEST_NICEHOUSE_DESC Bu Çiftçi dinlenecek bir yer istiyor. Ona bir ev inşa etmelisin.
+QUEST_NICEHOUSE_CHARACTER EV SİZ ÇİFTÇİ
+
+--------------------------------------------------------------------------
+
+QUEST_SLEDGEHAMMER_TITLE Her Robot Bir Çivi Gibi Görünür
+QUEST_SLEDGEHAMMER_DESC Bu Çiftçi bazı robotlardan kurtulmak için bir balyoz istiyor.
+QUEST_SLEDGEHAMMER_CHARACTER ÖFKELİ ÇİFTÇİ
+
+--------------------------------------------------------------------------
+
+QUEST_STEELBRIDGE_TITLE Köprüler Kurmak
+QUEST_STEELBRIDGE_DESC Bu Çiftçi nehri geçemiyor. Ona bir köprü inşa etmelisin.
+QUEST_STEELBRIDGE_CHARACTER ENGELLE KARŞILAŞAN ÇİFTÇİ
+
+--------------------------------------------------------------------------
+
+QUEST_BAGUETTE_TITLE Önemli Öğün
+QUEST_BAGUETTE_DESC Bu Çiftçi bayılmış durumda. Ona bir canlandırma bageti getirmelisin.
+QUEST_BAGUETTE_CHARACTER BAYGIN ÇİFTÇİ
+
+--------------------------------------------------------------------------
+
+QUEST_BUILDPLATFORM_TITLE Platformu İnşa Et
+
+QUEST_BUILDERGUIDE_REQUEST İsteği dinle
+QUEST_BUILDERGUIDE_BUILD İstenen yapıyı inşa et
+QUEST_BUILDERGUIDE_TALK İstekte bulunan kişiyle konuş
+QUEST_BUILDERGUIDE_FINISH_FARMER Çiftçi ile konuş
+QUEST_BUILDERGUIDE_FINISH_SCRAPPER Hurda Toplayıcı ile konuş
+QUEST_BUILDERGUIDE_FINISH_WOC Woc ile konuş
+QUEST_BUILDERGUIDE_FINISH_TOTEBOT Totebot ile konuş
+QUEST_BUILDERGUIDE_FINISH_GLOWBUG Işık Böceği ile konuş
+QUEST_BUILDERGUIDE_REWARD Ödülünü al
+
+--------------------------------------------------------------------------------
+
+QUEST_TRADER_TRACKING_TITLE Çiftçilere Mal Tedariki
+QUEST_TRADER_TRACKING_TOMATOES_DESC Çiftçilerin Mal Tedarik talebini tamamlayın.
+QUEST_TRADER_TRACKING_CARROTS_DESC Totebotlar #FFFFC0Büyütme Laboratuvarının#FFFFFF havuç tohumu rezervlerini boşalttı. Onları bulun ve çiftçiliğe başlayın!
+QUEST_TRADER_TRACKING_DELIVERIES Tamamlanan teslimatlar
+QUEST_TRADER_TRACKING_DEPOSITS Tamamlanan birikimler
+QUEST_TRADER_TRACKING_NEW_SEEDS_DESC İhtiyacınız olan tohum rezervleri başka bir #FFFFC0Büyütme Laboratuvarında.#FFFFFF #FFFFC0Anahtarı#FFFFFF alın ve orayı temizleyin!
+QUEST_TRADER_TRACKING_KEY Bir #FFFFC0Büyütme Laboratuvarı anahtarı#FFFFFF bul
+QUEST_TRADER_TRACKING_CLEAR_GROWLAB #FFFFC0Büyütme Laboratuvarını#FFFFFF temizle
+QUEST_TRADER_TRACKING_FINISH_DESC Çiftçilerin Mal Tedarik talebini tamamlayın.

@@ -1,0 +1,114 @@
+{
+	"list" : 
+	[
+		{
+			"entries" : 
+			[
+				{
+					"audio" : "Dialog - NpcPhone",
+					"lines" : 
+					[
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_q04_01_01",
+							"text" : "Hello? You cleared out them Growlabs yet? You have! Woo-ee!"
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "hubert_q04_01_02",
+							"text" : "Thunderation, I knew we could count on ya. You ain't no simple fixer, no sir."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "hubert_q04_01_03",
+							"text" : "We should be set for now, but things always need fixin' so how about we cut you a deal."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "hubert_q04_01_04",
+							"text" : "You help us get some things we need and we'll make it worth your while."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_q04_01_05",
+							"text" : "When you can make it, of course. We know you're busy."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "hubert_q04_01_06",
+							"text" : "Now I weren't the only one with a...personal growin' space, you understand."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_q04_01_07",
+							"text" : "Thing is, all the other keys were lost when the bots went gaga."
+						},
+						{
+							"duration" : 5.0,
+							"sound" : "hubert_q04_01_08",
+							"text" : "If'n you can find them and clear more of them Growlabs out, you can grow even more stuff!"
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_q04_01_09",
+							"text" : "How about it?"
+						}
+					],
+					"name" : "Start",
+					"speaker" : "#{DIALOG_NAME_HUBERT}"
+				},
+				{
+					"audio" : "Dialog - NpcPhone",
+					"lines" : 
+					[
+						{
+							"duration" : 4.0,
+							"sound" : "hubert_q05_04_01",
+							"text" : "Hello? I see you cleared up one of them fruit Growlabs. She a beaut, ain't she?"
+						},
+						{
+							"duration" : 6.0,
+							"sound" : "hubert_q05_04_02",
+							"text" : "Now I wouldn't dream of suggestin' this any other day, but you seen those Seedbots going around?"
+						},
+						{
+							"duration" : 6.0,
+							"sound" : "hubert_q05_04_03",
+							"text" : "If you break one o'them open, you can get their banana seeds and we can get a little plantation goin'."
+						},
+						{
+							"duration" : 5.0,
+							"sound" : "hubert_q05_04_04",
+							"text" : "Should be a good change o'pace for the old palate. And we'd love it if'n you could get us some..."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "hubert_q05_04_05",
+							"text" : "Now, company policy don't let veg packing stations handle fruit."
+						},
+						{
+							"duration" : 3.0,
+							"sound" : "hubert_q05_04_06",
+							"text" : "It ain't the best idea but Wonk wants what Wonk wants."
+						},
+						{
+							"duration" : 5.0,
+							"sound" : "hubert_q05_04_07",
+							"text" : "You're gonna have to go to a fruit packin' station. Here, I'll send you the coordinates to the closest one."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "hubert_q05_04_08",
+							"text" : "Hot dog, I knew we could count on ya! Happy trails, pardner!"
+						}
+					],
+					"name" : "NeedFruit",
+					"speaker" : "#{DIALOG_NAME_HUBERT}"
+				}
+			],
+			"speaker" : "#{DIALOG_NAME_HUBERT}",
+			"title" : "Supplying the Farmers",
+			"uuid" : "33e04e3d-3307-4adf-9eed-1c547f655048"
+		}
+	]
+}

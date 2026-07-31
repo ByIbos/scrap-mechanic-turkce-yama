@@ -1,0 +1,84 @@
+{
+	"list" : 
+	[
+		{
+			"entries" : 
+			[
+				{
+					"audio" : "Dialog - Mainframe",
+					"lines" : 
+					[
+						{
+							"duration" : 4.0,
+							"sound" : "mainframe_q08_25_01",
+							"text" : "WARNING. CRITICAL HARDWARE FAILURE."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "mainframe_q08_25_02",
+							"text" : "ANTI-THEFT SYSTEMS DISABLED."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "mainframe_q08_25_04",
+							"text" : "WONK SELF-DESTRUCT DRM ACTIVATED."
+						},
+						{
+							"duration" : 4.0,
+							"sound" : "mainframe_q08_25_05",
+							"text" : "TO UNDO, PRESS ANY KEY IN 3...2..1..."
+						}
+					],
+					"hideInLogbook" : true,
+					"name" : "MainframeDialog01",
+					"speaker" : "#{DIALOG_NAME_MAINFRAME}"
+				},
+				{
+					"audio" : "Dialog - Mainframe",
+					"lines" : 
+					[
+						{
+							"duration" : 7.0,
+							"sound" : "mainframe_q08_25_07",
+							"text" : "COMMENCING SELF-DESTRUCT SEQUENCE. PLEASE ASSUME MINIMUM SAFE DISTANCE."
+						}
+					],
+					"hideInLogbook" : true,
+					"name" : "MainframeDialog02",
+					"speaker" : "#{DIALOG_NAME_MAINFRAME}"
+				},
+				{
+					"audio" : "Dialog - Mainframe",
+					"lines" : 
+					[
+						{
+							"duration" : 5.0,
+							"sound" : "mainframe_q08_25_08",
+							"text" : "SELF-DESTRUCT SEQUENCE INITIATED."
+						}
+					],
+					"hideInLogbook" : true,
+					"name" : "MainframeDialog03",
+					"speaker" : "#{DIALOG_NAME_MAINFRAME}"
+				},
+				{
+					"audio" : "Dialog - Mainframe",
+					"lines" : 
+					[
+						{
+							"duration" : 5.0,
+							"sound" : "mainframe_q08_25_13",
+							"text" : "THANK YOU FOR USING WONK'S IP PROTECTING DRM."
+						}
+					],
+					"hideInLogbook" : true,
+					"name" : "MainframeDialog04",
+					"speaker" : "#{DIALOG_NAME_MAINFRAME}"
+				}
+			],
+			"speaker" : "#{DIALOG_NAME_MAINFRAME}",
+			"title" : "Warehouse Mainframe",
+			"uuid" : "9a2add6a-e172-4d7c-9240-169af954f6e2"
+		}
+	]
+}
