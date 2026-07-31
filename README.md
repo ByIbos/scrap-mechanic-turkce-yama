@@ -132,6 +132,15 @@ Pull requests are welcome.
 
 ---
 
+## License
+
+MIT — see [LICENSE](LICENSE). Use it, fork it, ship it.
+
+The license covers the installer scripts, the documentation and the Turkish
+translation text in this repository. It does not cover Scrap Mechanic itself.
+The tag names, identifiers and file structure the patch targets belong to the
+game and are referenced here only so the translation loads.
+
 ## Disclaimer
 
 Unofficial, community-made, not affiliated with or endorsed by Axolot Games.
