@@ -12,7 +12,7 @@
 						{
 							"duration" : 4.0,
 							"sound" : "lorenzo_q07_04_07",
-							"text" : "Stop. Tossing me. Around. Ya clanker!"
+							"text" : "Kes şunu. Beni. Savurmayı. Seni teneke!"
 						}
 					],
 					"name" : "Jump",
@@ -26,12 +26,12 @@
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_q07_04_09",
-							"text" : "The head! Get its friggin' head!"
+							"text" : "Kafası! Şu lanet kafasına vur!"
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_q07_04_11",
-							"text" : "The head! Bust its head open!"
+							"text" : "Kafası! Kafasını patlat!"
 						}
 					],
 					"name" : "Downed",
@@ -45,7 +45,7 @@
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_q07_04_05",
-							"text" : "Oh, you got it real mad now!"
+							"text" : "Oo, iyice sinirlendirdin şimdi!"
 						}
 					],
 					"name" : "Volley",
@@ -59,7 +59,7 @@
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_q07_04_12",
-							"text" : "He’s on the ropes. Get him!"
+							"text" : "Köşeye sıkıştı. Yakala!"
 						}
 					],
 					"name" : "FirstPhaseDone",
@@ -73,7 +73,7 @@
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_q07_04_03",
-							"text" : "Choke on it, ya pile of scrap!"
+							"text" : "Ye bakalım, seni hurda yığını!"
 						}
 					],
 					"name" : "SecondPhaseDone",
@@ -87,7 +87,7 @@
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_q07_04_01",
-							"text" : "Get me outta this hunk-a-junk!"
+							"text" : "Çıkarın beni şu döküntünün içinden!"
 						}
 					],
 					"name" : "MilleAdded_01",
@@ -101,7 +101,7 @@
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_q07_04_02",
-							"text" : "Ah, lugnuts!"
+							"text" : "Ah, somunlarım!"
 						}
 					],
 					"name" : "MilleAdded_02",
@@ -115,7 +115,7 @@
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_q07_04_04",
-							"text" : "Aw no, there’s trash in my mouth! (followed by sounds of Lorenzo spitting )"
+							"text" : "Ah hayır, ağzıma çöp kaçtı! (ardından Lorenzo'nun tükürme sesleri gelir)"
 						}
 					],
 					"name" : "MilleAdded_03",
@@ -129,7 +129,7 @@
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_q07_04_06",
-							"text" : "Bet it felt that one!"
+							"text" : "Bahse girerim bunu hissetmiştir!"
 						}
 					],
 					"name" : "MilleAdded_04",
@@ -143,7 +143,7 @@
 						{
 							"duration" : 6.0,
 							"sound" : "lorenzo_q07_04_08",
-							"text" : "Whoo! Whack that clanker!"
+							"text" : "Vuhu! Geçir şu tenekeye!"
 						}
 					],
 					"name" : "MilleAdded_05",
@@ -157,7 +157,7 @@
 						{
 							"duration" : 4.0,
 							"sound" : "lorenzo_q07_04_10",
-							"text" : "Pow! Right in the noggin!"
+							"text" : "Güm! Tam kafasının ortasına!"
 						}
 					],
 					"name" : "MilleAdded_06",
@@ -171,7 +171,7 @@
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_q07_04_13",
-							"text" : "What are ya waiting for? Bust it up already!"
+							"text" : "Ne bekliyorsun? Parçala şunu artık!"
 						}
 					],
 					"name" : "MilleAdded_07",

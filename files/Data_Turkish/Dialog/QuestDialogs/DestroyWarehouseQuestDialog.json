@@ -21,7 +21,7 @@
 					[
 						{
 							"duration" : 2.0,
-							"text" : "Let go"
+							"text" : "Bırak"
 						}
 					],
 					"hideInLogbook" : true,
@@ -33,7 +33,7 @@
 					[
 						{
 							"duration" : 3.0,
-							"text" : "Use this key to unlock the door"
+							"text" : "Kapıyı açmak için bu anahtarı kullan"
 						}
 					],
 					"hideInLogbook" : true,
@@ -45,7 +45,7 @@
 					[
 						{
 							"duration" : 3.0,
-							"text" : "Open the door"
+							"text" : "Kapıyı aç"
 						}
 					],
 					"hideInLogbook" : true,
@@ -57,7 +57,7 @@
 					[
 						{
 							"duration" : 3.0,
-							"text" : "Take the items!"
+							"text" : "Eşyaları al!"
 						}
 					],
 					"hideInLogbook" : true,
@@ -69,7 +69,7 @@
 					[
 						{
 							"duration" : 2.0,
-							"text" : "Interesting."
+							"text" : "İlginç."
 						}
 					],
 					"hideInLogbook" : true,
@@ -81,7 +81,7 @@
 					[
 						{
 							"duration" : 3.0,
-							"text" : "Destroy the console!"
+							"text" : "Konsolu parçala!"
 						}
 					],
 					"hideInLogbook" : true,
@@ -93,7 +93,7 @@
 					[
 						{
 							"duration" : 3.0,
-							"text" : "Get out of here! I still have some things to do."
+							"text" : "Çık buradan! Benim hâlâ yapacak işlerim var."
 						}
 					],
 					"hideInLogbook" : true,
@@ -107,12 +107,12 @@
 						{
 							"duration" : 4.0,
 							"sound" : "lorenzo_q08_01_01",
-							"text" : "Whuzzat? Oh! I’m out! Sweet load-bearing sunshakes, I’m out!"
+							"text" : "Ne o? Oo! Çıktım! Şükürler olsun, çıktım!"
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "lorenzo_q08_01_02",
-							"text" : "Hey! Hey you! Did you do that? Aw man, I could kiss you."
+							"text" : "Hey! Hey sen! Bunu sen mi yaptın? Vay be, seni öpebilirim."
 						}
 					],
 					"name" : "LorenzoTrashbotFree01Dialog",
@@ -125,62 +125,62 @@
 						{
 							"duration" : 5.0,
 							"sound" : "lorenzo_q08_02_01",
-							"text" : "Thanks for taking out that clanker. You're a real hotshot. I owe ya big time."
+							"text" : "O tenekeyi hallettiğin için sağ ol. Tam bir kaptansın. Sana çok şey borçluyum."
 						},
 						{
 							"duration" : 5.0,
 							"sound" : "lorenzo_q08_02_02",
-							"text" : "Name's Lazers. Lorenzo Lazers. You with Wonk? Where's the rest of ya?"
+							"text" : "Adım Lazers. Lorenzo Lazers. Wonk'la mısın? Diğerleri nerede?"
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "lorenzo_q08_02_03",
-							"text" : "Hold on, it's just you? Aw no, that's bad. That's real bad."
+							"text" : "Dur bakalım, bir tek sen mi varsın? Ah olamaz, bu kötü. Bu cidden kötü."
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "lorenzo_q08_02_04",
-							"text" : "Listen, we gotta get off this dang planet. You got a ship, right?"
+							"text" : "Dinle, bu lanet gezegenden gitmemiz lazım. Bir gemin var, değil mi?"
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "lorenzo_q08_02_05",
-							"text" : "Aw drillbits. You’re stranded here too, ain’t ya?"
+							"text" : "Ah matkap uçlarım. Sen de burada mahsur kaldın, değil mi?"
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "lorenzo_q08_02_06",
-							"text" : "Bet you had no luck raising HQ, either. If only we had a ship..."
+							"text" : "Bahse girerim sen de merkeze ulaşamadın. Bir gemimiz olsaydı..."
 						},
 						{
 							"duration" : 6.0,
 							"sound" : "lorenzo_q08_02_07",
-							"text" : "Mine got blasted to bits on impact. Can't even sell it for scrap. How about yours?"
+							"text" : "Benimki çarpışmada paramparça oldu. Hurdaya bile satamam. Seninki nasıl?"
 						},
 						{
 							"duration" : 7.0,
 							"sound" : "lorenzo_q08_02_08",
-							"text" : "Ah, what's a little fire. Is the engine still running? It is? That's what I'm talkin' about!"
+							"text" : "Ne olacak biraz yangından. Motor hâlâ çalışıyor mu? Çalışıyor mu? İşte bundan bahsediyorum!"
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "lorenzo_q08_02_09",
-							"text" : "If we can find the stuff to fix it, we got a shot."
+							"text" : "Onu tamir edecek malzemeyi bulabilirsek bir şansımız var."
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "lorenzo_q08_02_10",
-							"text" : "Way I see it, there’s only one thing left to try."
+							"text" : "Bana kalırsa denenecek tek bir şey kaldı."
 						},
 						{
 							"duration" : 5.0,
 							"sound" : "lorenzo_q08_02_11",
-							"text" : "There’s a door one floor down that's all locked up. Looks important."
+							"text" : "Bir alt katta upuzun kilitli bir kapı var. Önemli görünüyor."
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_q08_02_12",
-							"text" : "I say we try it. How's about it, hotshot?"
+							"text" : "Bence deneyelim. Ne dersin kaptan?"
 						}
 					],
 					"name" : "LorenzoTrashbotFree02Dialog",
@@ -193,32 +193,32 @@
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_q08_03_01",
-							"text" : "Here's the plan: we break through that door, see what's hiding there."
+							"text" : "Plan şu: o kapıyı kırıp orada ne saklanıyor göreceğiz."
 						},
 						{
 							"duration" : 2.0,
 							"sound" : "lorenzo_q08_03_02",
-							"text" : "Worst case scenario, there's a long range comms station in there."
+							"text" : "En kötü ihtimalle içeride uzun menzilli bir iletişim istasyonu vardır."
 						},
 						{
 							"duration" : 2.5,
 							"sound" : "lorenzo_q08_03_03",
-							"text" : "I can get us in. Or break us in."
+							"text" : "Bizi içeri sokabilirim. Ya da kırıp girerim."
 						},
 						{
 							"duration" : 2.5,
 							"sound" : "lorenzo_q08_03_04",
-							"text" : "See, the Trashbot picked all sorts of stuff up."
+							"text" : "Bak, o Çöpbot her türlü şeyi topluyordu."
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_q08_03_05",
-							"text" : "Scraps of paper, old cans, bits of lint…this weird key I found."
+							"text" : "Kâğıt parçaları, eski kutular, tüy parçaları... bir de bulduğum şu tuhaf anahtar."
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_q08_03_06",
-							"text" : "Looks fancy, so it’s gotta work."
+							"text" : "Süslü görünüyor, yani işe yaramalı."
 						}
 					],
 					"name" : "LorenzoElevatorDialog",
@@ -231,7 +231,7 @@
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_q08_04_01",
-							"text" : "This way, hotshot! Hustle!"
+							"text" : "Bu taraftan kaptan! Acele et!"
 						}
 					],
 					"hideInLogbook" : true,
@@ -245,7 +245,7 @@
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_q08_05_01",
-							"text" : "There we are. Wanna do the honors?"
+							"text" : "İşte geldik. Şerefi sana bırakayım mı?"
 						}
 					],
 					"hideInLogbook" : true,
@@ -259,7 +259,7 @@
 						{
 							"duration" : 5.0,
 							"sound" : "lorenzo_q08_06_01",
-							"text" : "What are ya waiting for? A written invitation?"
+							"text" : "Ne bekliyorsun? Yazılı davetiye mi?"
 						}
 					],
 					"hideInLogbook" : true,
@@ -273,7 +273,7 @@
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_q08_07_01",
-							"text" : "What's that? Oh, it’s opening! Haha, it’s opening! Woo!"
+							"text" : "Ne oluyor? Oo, açılıyor! Haha, açılıyor! Vuhu!"
 						}
 					],
 					"hideInLogbook" : true,
@@ -287,17 +287,17 @@
 						{
 							"duration" : 4.0,
 							"sound" : "lorenzo_q08_08_01",
-							"text" : "This don't look like no Warehouse I've ever seen."
+							"text" : "Burası gördüğüm hiçbir Depo'ya benzemiyor."
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "lorenzo_q08_08_02",
-							"text" : "Whatever Wonk's doin' here, it's gotta be shady."
+							"text" : "Wonk burada ne yapıyorsa karanlık bir iş olmalı."
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_q08_08_03",
-							"text" : "... Well, shadier than usual, anyway."
+							"text" : "...Yani, her zamankinden de karanlık."
 						}
 					],
 					"name" : "LorenzoCorridorDialog",
@@ -310,17 +310,17 @@
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_q08_09_01",
-							"text" : "Suffering sprockets, look at this place."
+							"text" : "Amanın, şu yere bak."
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_q08_09_02",
-							"text" : "It's some kinda secret Wonk... something."
+							"text" : "Bir çeşit gizli Wonk... şeyi."
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_q08_09_03",
-							"text" : "What do they need all that stuff for?"
+							"text" : "Bütün bunlar ne işlerine yarıyor?"
 						}
 					],
 					"name" : "LorenzoLookAroundDialog",
@@ -333,52 +333,52 @@
 						{
 							"duration" : 4.0,
 							"sound" : "lorenzo_q08_10_01",
-							"text" : "That's a planetary survey map. What's that island?"
+							"text" : "Bu bir gezegen etüt haritası. Şu ada ne?"
 						},
 						{
 							"duration" : 6.0,
 							"sound" : "lorenzo_q08_10_02",
-							"text" : "Says it's “Mining Site 01.” Mining what? This is a farm world, not a mining planet."
+							"text" : "'Madencilik Sahası 01' yazıyor. Neyin madenciliği? Burası bir çiftlik dünyası, maden gezegeni değil."
 						},
 						{
 							"duration" : 5.0,
 							"sound" : "lorenzo_q08_11_01",
-							"text" : "What's that? “Remaining population?” So there's people still stuck here."
+							"text" : "O ne? 'Kalan nüfus' mu? Demek hâlâ burada mahsur kalan insanlar var."
 						},
 						{
 							"duration" : 5.0,
 							"sound" : "lorenzo_q08_11_02",
-							"text" : "Some straggling farmers, maybe. We gotta get them outta here, hotshot!"
+							"text" : "Belki birkaç geride kalmış çiftçi. Onları buradan çıkarmamız lazım kaptan!"
 						},
 						{
 							"duration" : 1.5,
 							"sound" : "lorenzo_q08_12_01",
-							"text" : "Hotshot, look!"
+							"text" : "Kaptan, bak!"
 						},
 						{
 							"duration" : 5.0,
 							"sound" : "lorenzo_q08_12_02",
-							"text" : "That's a gyro-core signature! It's somewhere underground. Deep underground."
+							"text" : "Bu bir jiro-çekirdeği sinyali! Yer altında bir yerde. Hem de çok derinde."
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_q08_12_03",
-							"text" : "You know what that means, don't you?"
+							"text" : "Bunun ne demek olduğunu biliyorsun, değil mi?"
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_q08_12_04",
-							"text" : "If we get that big one, I can fix your ship and we can leave this rock!"
+							"text" : "O büyük olanı alırsak gemini tamir edip bu kayalıktan gidebiliriz!"
 						},
 						{
 							"duration" : 4.5,
 							"sound" : "lorenzo_q08_12_05",
-							"text" : "Problem is, how do we get that far down? We ain't got the drill power."
+							"text" : "Sorun şu, o kadar aşağıya nasıl ineceğiz? Yeterli matkap gücümüz yok."
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "lorenzo_q08_12_06",
-							"text" : "We're gonna need some real heavy machinery for that..."
+							"text" : "Bunun için cidden ağır makineler lazım..."
 						}
 					],
 					"name" : "LorenzoScreenDialog",
@@ -391,22 +391,22 @@
 						{
 							"duration" : 2.0,
 							"sound" : "lorenzo_q08_13_01",
-							"text" : "Would you look at that!"
+							"text" : "Şuna bak sen!"
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_q08_13_02",
-							"text" : "Some gasket-brain musta left this behind."
+							"text" : "Contası patlamış birileri bunu geride bırakmış olmalı."
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_q08_13_03",
-							"text" : "You know what they say - finders keepers according to space law or somethin'."
+							"text" : "Ne derler bilirsin: uzay hukukuna göre bulan sahiplenir falan."
 						},
 						{
 							"duration" : 2.5,
 							"sound" : "lorenzo_q08_13_04",
-							"text" : "You gonna crack that open or what?"
+							"text" : "Şunu açacak mısın, ne olacak?"
 						}
 					],
 					"name" : "LorenzoChestDialog",
@@ -419,17 +419,17 @@
 						{
 							"duration" : 5.0,
 							"sound" : "lorenzo_q08_14_01",
-							"text" : "Suffering sprockets, would you look at that beauty. You know what that is?"
+							"text" : "Amanın, şu güzelliğe bak. Bu ne biliyor musun?"
 						},
 						{
 							"duration" : 5.0,
 							"sound" : "lorenzo_q08_14_02",
-							"text" : "That's a plasma drill! This baby can cut through rock like it's butter."
+							"text" : "Bu bir plazma matkabı! Bu güzellik kayayı tereyağı gibi keser."
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_q08_14_03",
-							"text" : "Bet that's gonna come in useful, if we're going where we're going."
+							"text" : "Gideceğimiz yere gideceksek işimize yarayacak bahse girerim."
 						}
 					],
 					"name" : "LorenzoChestOpenedDialog",
@@ -442,12 +442,12 @@
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_q08_15_01",
-							"text" : "Hello, hello, what’s this?"
+							"text" : "Vay vay, bu da ne?"
 						},
 						{
 							"duration" : 5.0,
 							"sound" : "lorenzo_q08_15_02",
-							"text" : "Welp. They ain't made a lock that's kept me out yet."
+							"text" : "Bak sen. Beni dışarıda tutabilecek kilit daha yapmadılar."
 						}
 					],
 					"name" : "LorenzoDoorDialog",
@@ -460,7 +460,7 @@
 						{
 							"duration" : 4.0,
 							"sound" : "lorenzo_q08_16_01",
-							"text" : "Let me just try a little mechanic magic… [BBZZZTT]"
+							"text" : "Dur biraz tamirci sihri deneyeyim... [BZZZTT]"
 						}
 					],
 					"hideInLogbook" : true,
@@ -474,7 +474,7 @@
 						{
 							"duration" : 4.0,
 							"sound" : "lorenzo_q08_16_02",
-							"text" : "Awright, awright, how about some of the old... [BBZZZTT]"
+							"text" : "Tamam, tamam, şu eski numaraya ne dersin... [BZZZTT]"
 						}
 					],
 					"hideInLogbook" : true,
@@ -488,7 +488,7 @@
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_q08_16_03",
-							"text" : "What if I just... [BBZZZTT] "
+							"text" : "Ya şöyle yapsam... [BZZZTT] "
 						}
 					],
 					"hideInLogbook" : true,
@@ -502,7 +502,7 @@
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_q08_16_04",
-							"text" : "Okay. I’m jus’ gonna... [BBZZZTT]"
+							"text" : "Tamam. Ben sadece... [BZZZTT]"
 						}
 					],
 					"hideInLogbook" : true,
@@ -516,7 +516,7 @@
 						{
 							"duration" : 4.0,
 							"sound" : "lorenzo_q08_16_05",
-							"text" : "*unintelligible garbled cartoon cussing noises* [BBZZZTT]"
+							"text" : "*anlaşılmaz, boğuk çizgi film küfürleri* [BZZZTT]"
 						}
 					],
 					"hideInLogbook" : true,
@@ -530,7 +530,7 @@
 						{
 							"duration" : 4.0,
 							"sound" : "lorenzo_q08_16_06",
-							"text" : "Spud-stuffing [BBZZZTT] lugnutting [BBZZZTT] son of a CRANK!"
+							"text" : "Patates tıkayan [BZZZTT] somun kafalı [BZZZTT] KOL kırığı!"
 						}
 					],
 					"hideInLogbook" : true,
@@ -544,7 +544,7 @@
 						{
 							"duration" : 3.5,
 							"sound" : "lorenzo_q08_16_07",
-							"text" : "[BBZZZTT] Aw I didn't even touch it that time!"
+							"text" : "[BZZZTT] Ah bu sefer dokunmadım bile!"
 						}
 					],
 					"hideInLogbook" : true,
@@ -558,7 +558,7 @@
 						{
 							"duration" : 4.0,
 							"sound" : "lorenzo_q08_17_01",
-							"text" : "Hey, hotshot! You wanna give this bucket of bolts a try?"
+							"text" : "Hey kaptan! Bu cıvata kovasını bir denemek ister misin?"
 						}
 					],
 					"hideInLogbook" : true,
@@ -572,12 +572,12 @@
 						{
 							"duration" : 2.5,
 							"sound" : "lorenzo_q08_18_01",
-							"text" : "What the..."
+							"text" : "Ne oluyor..."
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "lorenzo_q08_18_02",
-							"text" : "Ah, I’d loosened that up for ya already. Come on, hotshot!"
+							"text" : "Ah, ben onu senin için çoktan gevşetmiştim. Hadi kaptan!"
 						}
 					],
 					"name" : "LorenzoDoorOpenedDialog",
@@ -590,7 +590,7 @@
 						{
 							"duration" : 4.5,
 							"sound" : "lorenzo_q08_19_01",
-							"text" : "…Well I'll be a grease monkey's uncle. Look at this place!"
+							"text" : "...Vay canına. Şu yere bak!"
 						}
 					],
 					"hideInLogbook" : true,
@@ -604,12 +604,12 @@
 						{
 							"duration" : 5.0,
 							"sound" : "lorenzo_q08_20_01",
-							"text" : "Suffering sprockets. It's making bots. A million billion of them."
+							"text" : "Amanın. Bot üretiyor. Milyonlarca, milyarlarca."
 						},
 						{
 							"duration" : 5.0,
 							"sound" : "lorenzo_q08_20_02",
-							"text" : "How'd they smuggle a whole bot making factory without anyone knowing?"
+							"text" : "Koca bir bot fabrikasını kimseye sezdirmeden nasıl kaçırmışlar?"
 						}
 					],
 					"name" : "LorenzoFindConverterDialog02",
@@ -622,12 +622,12 @@
 						{
 							"duration" : 5.0,
 							"sound" : "lorenzo_q08_21_01",
-							"text" : "It's slapping all those explosive tape rolls on the clankers."
+							"text" : "Tenekelerin üstüne o patlayıcı bant rulolarını yapıştırıyor."
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "lorenzo_q08_21_02",
-							"text" : "So they’re arming them on top of everythin’ else."
+							"text" : "Yani her şeyin üstüne bir de onları silahlandırıyorlar."
 						}
 					],
 					"name" : "LorenzoFindConverterDialog03",
@@ -640,12 +640,12 @@
 						{
 							"duration" : 6.0,
 							"sound" : "lorenzo_q08_22_01",
-							"text" : "If those bots get outta here, every place on this rock is gonna be swarming with them."
+							"text" : "O botlar buradan çıkarsa bu kayalıktaki her yer onlarla kaynayacak."
 						},
 						{
 							"duration" : 6.5,
 							"sound" : "lorenzo_q08_22_02",
-							"text" : "We gotta stop this factory somehow, hotshot. Let's see, one of those buttons should do something..."
+							"text" : "Bu fabrikayı bir şekilde durdurmamız lazım kaptan. Bakalım, şu düğmelerden biri bir işe yarar..."
 						}
 					],
 					"name" : "LorenzoFindConverterDialog04",
@@ -658,27 +658,27 @@
 						{
 							"duration" : 7.0,
 							"sound" : "lorenzo_q08_23_01",
-							"text" : "The control panel's making the factory tick. If we wreck it, the factory's gonna be useless."
+							"text" : "Kontrol paneli fabrikayı çalıştırıyor. Onu parçalarsak fabrika işe yaramaz hâle gelir."
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_q08_23_02",
-							"text" : "Or it oughtta, anyway."
+							"text" : "En azından öyle olmalı."
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "lorenzo_q08_23_03",
-							"text" : "Aw, they took out the kill switch! What kind of lugnut does that?"
+							"text" : "Ah, kapatma düğmesini sökmüşler! Ne biçim somun kafa böyle yapar?"
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "lorenzo_q08_23_04",
-							"text" : "Welp, I'm all outta ideas, hotshot. Can't figure out how to stop it."
+							"text" : "Bak, fikrim kalmadı kaptan. Nasıl durduracağımı çözemiyorum."
 						},
 						{
 							"duration" : 2.5,
 							"sound" : "lorenzo_q08_23_05",
-							"text" : "You know what? Just use your hammer. Smash it to bits. What’s the harm?"
+							"text" : "Bak ne diyeceğim? Çekicini kullan. Paramparça et. Ne zararı olabilir?"
 						}
 					],
 					"name" : "LorenzoInspectConsoleDialog",
@@ -689,23 +689,23 @@
 					[
 						{
 							"duration" : 1.0,
-							"text" : "Jumping jackhammers, you scared me!"
+							"text" : "Vay darbeli matkap, ödümü kopardın!"
 						},
 						{
 							"duration" : 1.0,
-							"text" : "Show ‘em who's boss, hotshot!"
+							"text" : "Göster onlara patron kimmiş kaptan!"
 						},
 						{
 							"duration" : 1.0,
-							"text" : "Yeah, break it down!"
+							"text" : "Evet, parçala şunu!"
 						},
 						{
 							"duration" : 1.0,
-							"text" : "Just one more shot, hotshot!"
+							"text" : "Bir vuruş daha kaptan!"
 						},
 						{
 							"duration" : 1.0,
-							"text" : "Woo! Ain't no fixing that!"
+							"text" : "Vuhu! Bunun tamiri yok!"
 						}
 					],
 					"name" : "LorenzoDestroyConsoleDialog",
@@ -718,7 +718,7 @@
 						{
 							"duration" : 1.0,
 							"sound" : "lorenzo_q08_24_01",
-							"text" : "Show ‘em who's boss, hotshot!"
+							"text" : "Göster onlara patron kimmiş kaptan!"
 						}
 					],
 					"hideInLogbook" : true,
@@ -732,7 +732,7 @@
 						{
 							"duration" : 1.0,
 							"sound" : "lorenzo_q08_24_02",
-							"text" : "Yeah, break it down!"
+							"text" : "Evet, parçala şunu!"
 						}
 					],
 					"hideInLogbook" : true,
@@ -746,7 +746,7 @@
 						{
 							"duration" : 1.0,
 							"sound" : "lorenzo_q08_24_03",
-							"text" : "Woo! Ain't no fixing that!"
+							"text" : "Vuhu! Bunun tamiri yok!"
 						}
 					],
 					"hideInLogbook" : true,
@@ -760,7 +760,7 @@
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_q08_25_03",
-							"text" : "Aw no no no, I don't like the sounda that."
+							"text" : "Ah yok yok yok, bu sesi hiç sevmedim."
 						}
 					],
 					"hideInLogbook" : true,
@@ -774,7 +774,7 @@
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_q08_25_06",
-							"text" : "Welp. That didn't do nothing."
+							"text" : "Bak sen. Hiçbir işe yaramadı."
 						}
 					],
 					"hideInLogbook" : true,
@@ -788,12 +788,12 @@
 						{
 							"duration" : 7.0,
 							"sound" : "lorenzo_q08_25_09",
-							"text" : "If this Warehouse blows up, there goes our evidence. No evidence means that Wonk gets away with it."
+							"text" : "Bu Depo havaya uçarsa kanıtımız da gider. Kanıt yoksa Wonk yanına kâr kalır."
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_q08_25_10",
-							"text" : "And I ain't lettin' that happen!"
+							"text" : "Ve buna izin vermeyeceğim!"
 						}
 					],
 					"name" : "LorenzoFixConsoleDialog03",
@@ -806,12 +806,12 @@
 						{
 							"duration" : 7.0,
 							"sound" : "lorenzo_q08_25_11",
-							"text" : "Listen, hotshot! I'll see if I can stop this thing before it goes kablooey. I'll meet you outside, okay?"
+							"text" : "Dinle kaptan! Bu şeyi patlamadan durdurabilecek miyim bakacağım. Dışarıda buluşuruz, tamam mı?"
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_q08_25_12",
-							"text" : "Move it! Last one out's a rusty wrench!"
+							"text" : "Kımılda! En son çıkan paslı anahtardır!"
 						}
 					],
 					"name" : "LorenzoFixConsoleGoDialog",

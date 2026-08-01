@@ -11,112 +11,112 @@
 						{
 							"duration" : 4.0,
 							"sound" : "lorenzo_q06_03_01",
-							"text" : "Right. Light’s on, look like it's recording. Alright..."
+							"text" : "Tamam. Işık yandı, kaydediyor gibi. Pekâlâ..."
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "lorenzo_q06_03_02",
-							"text" : "It’s uh…day ten since my ship got shot down in orbit."
+							"text" : "Gemim yörüngede vurulalı... on gün oldu."
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "lorenzo_q06_03_03",
-							"text" : "I wasn’t gonna do this, but I gotta record somethin'."
+							"text" : "Bunu yapmayacaktım ama bir şeyler kaydetmem lazım."
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_q06_03_04",
-							"text" : "Just in case things go south, you dig?"
+							"text" : "İşler ters giderse diye, anlarsın ya?"
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "lorenzo_q06_03_05",
-							"text" : "No idea what hit me up there but it was hard and fast."
+							"text" : "Yukarıda bana neyin çarptığını bilmiyorum ama sert ve hızlıydı."
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "lorenzo_q06_03_06",
-							"text" : "It's a miracle my hunk-a-junk ship held together during entry."
+							"text" : "O döküntü geminin girişte dağılmaması mucize."
 						},
 						{
 							"duration" : 5.0,
 							"sound" : "lorenzo_q06_03_07",
-							"text" : "That's Wonk for ya: they make 'em cheap, but they make 'em last…"
+							"text" : "Wonk işte: ucuza yaparlar ama dayanıklı yaparlar..."
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_q06_03_08",
-							"text" : "Don’t make ‘em fireproof though."
+							"text" : "Yangına dayanıklı yapmazlar ama."
 						},
 						{
 							"duration" : 5.0,
 							"sound" : "lorenzo_q06_03_09",
-							"text" : "So I crawled out, followed the signage til I got to the nearest comms bunk."
+							"text" : "Ben de sürünerek çıktım, tabelaları takip edip en yakın iletişim barınağına ulaştım."
 						},
 						{
 							"duration" : 5.0,
 							"sound" : "lorenzo_q06_03_10",
-							"text" : "I’ve been living off sunshakes, ready-meals...got a mother of a headache."
+							"text" : "Güneş kokteyli ve hazır yemekle idare ediyorum... başım çatlıyor."
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_q06_03_11",
-							"text" : "Pinged HR. No response, of course."
+							"text" : "İnsan Kaynakları'na sinyal yolladım. Cevap yok tabii."
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "lorenzo_q06_03_12",
-							"text" : "Keep hearing things, out there. Big things, small things."
+							"text" : "Dışarıdan sesler geliyor sürekli. İri şeyler, ufak şeyler."
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "lorenzo_q06_03_13",
-							"text" : "Lotsa little clankers going around, tearin' stuff up."
+							"text" : "Bir sürü küçük teneke dolaşıp ortalığı dağıtıyor."
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "lorenzo_q06_03_14",
-							"text" : "Tried pinging HQ on every company frequency. Zilch."
+							"text" : "Her şirket frekansından merkeze ulaşmayı denedim. Sıfır."
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "lorenzo_q06_03_15",
-							"text" : "Ran the math on the food. Got about a week's supplies left."
+							"text" : "Yiyeceğin hesabını yaptım. Bir haftalık erzağım kaldı."
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_q06_03_16",
-							"text" : "After that...it's anyone's guess."
+							"text" : "Ondan sonrası... Allah kerim."
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_q06_03_17",
-							"text" : "There's a Wonk Warehouse a ways from here."
+							"text" : "Buradan biraz uzakta bir Wonk Deposu var."
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "lorenzo_q06_03_18",
-							"text" : "This is a homestead planet so it's gotta store produce."
+							"text" : "Burası bir yerleşim gezegeni, yani ürün depolamak zorundalar."
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_q06_03_19",
-							"text" : "It's useless to me, but it beats starving."
+							"text" : "Bana bir faydası yok ama açlıktan iyidir."
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_q06_03_20",
-							"text" : "Dang. I'd kill for a boiled potato right now."
+							"text" : "Lanet olsun. Şu an haşlanmış bir patates için adam öldürürüm."
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "lorenzo_q06_03_21",
-							"text" : "Okay. Enough bellyachin'. Ma Lazers didn't raise no moaner."
+							"text" : "Tamam. Yeter bu kadar sızlanma. Annem Lazers mızmız yetiştirmedi."
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_q06_03_22",
-							"text" : "Lorenzo out."
+							"text" : "Lorenzo kapatıyor."
 						}
 					],
 					"name" : "FindRecordingFirst",

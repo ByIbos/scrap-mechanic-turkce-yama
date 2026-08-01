@@ -11,37 +11,37 @@
 						{
 							"duration" : 3.0,
 							"sound" : "hubert_q03_01_01",
-							"text" : "I gotta tell ya, Wonk man, those tomatoes were a breath of fresh air."
+							"text" : "Şunu söylemeliyim Wonk elemanı, o domatesler bize can suyu oldu."
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "hubert_q03_01_02",
-							"text" : "Yes sireee, all red and juicey and big as a woc's head. Should last us a while."
+							"text" : "Valla billa, kıpkırmızı, sulu ve woc kafası kadar iri. Bir süre idare eder."
 						},
 						{
 							"duration" : 5.0,
 							"sound" : "hubert_q03_01_03",
-							"text" : "By the way! That scrap gun you just received. I gotta warn ya… The crosshair’s bent and the launcher can barely send them spuds flyin’ but hey: it’s that or nothin'!"
+							"text" : "Bu arada! Az önce aldığın şu hurda silah. Seni uyarayım... Nişangâhı eğri ve fırlatıcı patatesleri zar zor savuruyor ama olsun: ya o ya hiç!"
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "hubert_q03_01_04",
-							"text" : "Now, I hate ta ask you for another thing after everythin' you done for everybody."
+							"text" : "Herkes için yaptığın onca şeyden sonra senden bir şey daha istemek istemezdim."
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "hubert_q03_01_05",
-							"text" : "But it's sort of a...personal request, you understand. Not the kinda thing I could tell you over the phone."
+							"text" : "Ama bu biraz... kişisel bir ricam, anlarsın ya. Telefonda konuşulacak cinsten değil."
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "hubert_q03_01_06",
-							"text" : "If you could hop on by, I can fill you in. No pressure. You coming yet?"
+							"text" : "Bir uğrayabilirsen sana anlatırım. Zorlamıyorum. Geliyor musun bari?"
 						},
 						{
 							"duration" : 8.0,
 							"sound" : "hubert_q03_01_07",
-							"text" : "No pressure of course. See you soon!"
+							"text" : "Zorlama yok tabii. Yakında görüşürüz!"
 						}
 					],
 					"name" : "Delivery"
@@ -53,62 +53,62 @@
 						{
 							"duration" : 4.0,
 							"sound" : "hubert_q03_02_01",
-							"text" : "There you are! So, there’s this one thing I gotta tell ya…"
+							"text" : "İşte geldin! Şimdi, sana anlatmam gereken bir şey var..."
 						},
 						{
 							"duration" : 6.0,
 							"sound" : "hubert_q03_02_02",
-							"text" : "See, I used to have this little um, personal retreat I’d use for… side stuff."
+							"text" : "Bak, eskiden küçük bir, şey, kişisel köşem vardı, yan işler için kullandığım..."
 						},
 						{
 							"duration" : 6.0,
 							"sound" : "hubert_q03_02_03",
-							"text" : "And by side stuff I mean growin’ non-Wonk regulated produce. For sellin’."
+							"text" : "Yan iş derken Wonk onaylı olmayan ürün yetiştirmekten bahsediyorum. Satmak için."
 						},
 						{
 							"duration" : 6.0,
 							"sound" : "hubert_q03_02_04",
-							"text" : "I know, I know. That's a user policy violation but it ain't like I was hurtin' anybody."
+							"text" : "Biliyorum, biliyorum. Kullanıcı sözleşmesi ihlali ama kimseye zararım dokunmuyordu ki."
 						},
 						{
 							"duration" : 6.0,
 							"sound" : "hubert_q03_02_05",
-							"text" : "Thing is, I had to scramble outta there when the bots went cuckoo. Haven't been able to get to it since."
+							"text" : "Mesele şu, botlar çıldırınca oradan kaçmak zorunda kaldım. O günden beri de gidemedim."
 						},
 						{
 							"duration" : 6.0,
 							"sound" : "hubert_q03_02_06",
-							"text" : "It should have gone on lockdown but some bots might've gotten trapped inside…"
+							"text" : "Kilitlenmiş olması lazımdı ama içeride birkaç bot kapana kısılmış olabilir..."
 						},
 						{
 							"duration" : 6.0,
 							"sound" : "hubert_q03_02_07",
-							"text" : "If’n you could clear it out though, we could have some extra space for crops."
+							"text" : "Sen orayı temizleyebilirsen ekin için fazladan yerimiz olur."
 						},
 						{
 							"duration" : 5.0,
 							"sound" : "hubert_q03_02_08",
-							"text" : "We could keep outta your hair that way. No more packin' tomatoes or nothin'."
+							"text" : "Böylece senin ayağına da dolaşmayız. Bir daha domates paketletmek falan yok."
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "hubert_q03_02_09",
-							"text" : "An’ who knows? Maybe you’ll find some new things to grow, too!"
+							"text" : "Hem kim bilir? Belki yetiştirecek yeni şeyler de bulursun!"
 						},
 						{
 							"duration" : 5.0,
 							"sound" : "hubert_q03_02_10",
-							"text" : "What's that? You'll do it? Thunderation, I knew we could count on ya!"
+							"text" : "Ne dedin? Yapacak mısın? Vay be, sana güvenebileceğimizi biliyordum!"
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "hubert_q03_02_11",
-							"text" : "Now here's the key. I only got the one, so don't lose it."
+							"text" : "Al bakalım anahtar. Tek tane var, sakın kaybetme."
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "hubert_q03_02_12",
-							"text" : "Be careful out there, you hear?"
+							"text" : "Dışarıda dikkatli ol, olur mu?"
 						}
 					],
 					"name" : "ClearMinidungeonRequestA"

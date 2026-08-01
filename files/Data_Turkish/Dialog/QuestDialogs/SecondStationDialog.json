@@ -11,27 +11,27 @@
 						{
 							"duration" : 3.0,
 							"sound" : "phae_q18_02_01",
-							"text" : "Grousin’ Glitterin’ Grus, dynamo, it's another station."
+							"text" : "Vay parlayan yıldızlar aşkına dinamo, bir istasyon daha."
 						},
 						{
 							"duration" : 5.0,
 							"sound" : "phae_q18_02_02",
-							"text" : "Looks bigger than the last one too. But if they put another one here, that means..."
+							"text" : "Öncekinden de büyük görünüyor. Buraya bir tane daha koyduysalar, demek ki..."
 						},
 						{
 							"duration" : 5.0,
 							"sound" : "phae_q18_02_03",
-							"text" : "It's gotta be the Grabber’s staging station. Whatever Wonk's hiding, it's in there."
+							"text" : "Kapan'ın hazırlık istasyonu olmalı. Wonk ne saklıyorsa içeride."
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "phae_q18_02_04",
-							"text" : "They've probably armed this place top to bottom, so you better watch out."
+							"text" : "Burayı tepeden tırnağa silahlandırmışlardır, o yüzden dikkat et."
 						},
 						{
 							"duration" : 2.0,
 							"sound" : "phae_q18_02_05",
-							"text" : "Good luck, dynamo!"
+							"text" : "Bol şans dinamo!"
 						}
 					],
 					"name" : "PhaeExploreStation",
@@ -44,152 +44,152 @@
 						{
 							"duration" : 3.0,
 							"sound" : "phae_q18_03_01",
-							"text" : "What’s up, dynamo?"
+							"text" : "Ne oldu dinamo?"
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "phae_q18_03_02",
-							"text" : "Sure, I can take a look at that station for you. Link me up."
+							"text" : "Tabii, o istasyona senin için bakabilirim. Bağlan bana."
 						},
 						{
 							"duration" : 5.0,
 							"sound" : "phae_q18_03_03",
-							"text" : "*Gasps*"
+							"text" : "*Nefesi kesilir*"
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "phae_q18_03_04",
-							"text" : "Shivering Sirius, dynamo, you found the motherload!"
+							"text" : "Vay Sirius aşkına dinamo, ana damarı bulmuşsun!"
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "phae_q18_03_05",
-							"text" : "The full files to operation Grabber. No ifs or butts about it!"
+							"text" : "Kapan operasyonunun bütün dosyaları. Hem de tastamam!"
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "phae_q18_03_06",
-							"text" : "Some Wonk fool musta forgot to scrub ‘em before skipping the planet."
+							"text" : "Wonk'lu bir salak gezegenden kaçmadan önce silmeyi unutmuş olmalı."
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "phae_q18_03_07",
-							"text" : "Says here Wonk bought the planet from under the farmers and shipped 'em off."
+							"text" : "Burada Wonk'un gezegeni çiftçilerin elinden alıp onları sürdüğü yazıyor."
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "phae_q18_03_08",
-							"text" : "I knew it didn't make sense. Wonk makes produce."
+							"text" : "Mantıklı gelmiyordu zaten. Wonk ürün üretir."
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "phae_q18_03_09",
-							"text" : "Why would they waste the acreage?"
+							"text" : "Neden onca araziyi çöpe atsınlar ki?"
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "phae_q18_03_10",
-							"text" : "It don’t make sense…unless you’re getting into real estate."
+							"text" : "Mantıklı değil... tabii emlak işine girmiyorsan."
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "phae_q18_03_11",
-							"text" : "Specifically, making real estate."
+							"text" : "Daha doğrusu emlak üretmiyorsan."
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "phae_q18_03_12",
-							"text" : "You can’t make it from scratch…but you can move it around."
+							"text" : "Sıfırdan yapamazsın... ama yerini değiştirebilirsin."
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "phae_q18_03_13",
-							"text" : "See, that’s what ‘Grabber’ is: Wonk’s big deal real-estate repurposing plan."
+							"text" : "Bak, 'Kapan' işte bu: Wonk'un dev emlak dönüştürme planı."
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "phae_q18_03_14",
-							"text" : "First, Wonk picks an underperforming homestead planet."
+							"text" : "Önce Wonk verimsiz bir yerleşim gezegeni seçiyor."
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "phae_q18_03_16",
-							"text" : "Then, you get rid of the population by causing a clanker uprising."
+							"text" : "Sonra teneke ayaklanması çıkarıp nüfustan kurtuluyorsun."
 						},
 						{
 							"duration" : 5.0,
 							"sound" : "phae_q18_03_17",
-							"text" : "Finally, you sell it off. Piece by piece. A piece of land here, a stretch of ocean there."
+							"text" : "En sonunda da parça parça satıyorsun. Buradan bir arazi, şuradan bir okyanus parçası."
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "phae_q18_03_18",
-							"text" : "A continent somewhere else. The soil and water’s used for terraforming."
+							"text" : "Başka bir yerden bir kıta. Toprak ve su terraform için kullanılıyor."
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "phae_q18_03_19",
-							"text" : "The ore is sold for stellar strip mining. and what’s left…"
+							"text" : "Cevher yıldızlararası madencilik için satılıyor. Geriye kalan da..."
 						},
 						{
 							"duration" : 5.0,
 							"sound" : "phae_q18_03_20",
-							"text" : "I bet you could make a moon out of that. Or use the bedrock to reinforce a mining station."
+							"text" : "Ondan bahse girerim bir uydu yapabilirsin. Ya da ana kayayı bir maden istasyonunu güçlendirmekte kullanırsın."
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "phae_q18_03_21",
-							"text" : "Sure you'd need some real powerful ordnance. Lasers so strong you can dice up a planet."
+							"text" : "Tabii bunun için gerçekten güçlü silahlar lazım. Bir gezegeni doğrayacak kadar güçlü lazerler."
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "phae_q18_03_22",
-							"text" : "Drills so powerful you can carve it into cubes for easy shipping."
+							"text" : "Kolay taşınsın diye onu küplere kesecek kadar güçlü matkaplar."
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "phae_q18_03_23",
-							"text" : "And we ain't seen anything like that."
+							"text" : "Ve biz öyle bir şey görmedik."
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "phae_q18_03_24",
-							"text" : "But you don't need to make it on the surface."
+							"text" : "Ama onu yüzeyde yapman gerekmiyor ki."
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "phae_q18_03_25",
-							"text" : "Work like this, you start from the bottom…"
+							"text" : "Böyle bir işe en dipten başlarsın..."
 						},
 						{
 							"duration" : 2.0,
 							"sound" : "phae_q18_03_26",
-							"text" : "*Shaking and rumbling*"
+							"text" : "*Sarsıntı ve gümbürtü*"
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "phae_q18_03_27",
-							"text" : "And you work your way up. Bit by bit by bit."
+							"text" : "Ve yukarı doğru çalışırsın. Azar azar."
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "phae_q18_03_28",
-							"text" : "All you need is time…and a big enough energy source."
+							"text" : "Tek gereken zaman... ve yeterince büyük bir enerji kaynağı."
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "phae_q18_03_29",
-							"text" : "Like a gyro-core. For one really big device."
+							"text" : "Mesela bir jiro-çekirdeği. Cidden büyük tek bir cihaz için."
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "phae_q18_03_30",
-							"text" : "We can take this to the universe, bring Wonk to justice."
+							"text" : "Bunu evrene duyurabiliriz, Wonk'u adalete teslim edebiliriz."
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "phae_q18_03_31",
-							"text" : "Way to go, dynamo. You done good."
+							"text" : "Aferin dinamo. İyi iş çıkardın."
 						}
 
 					],

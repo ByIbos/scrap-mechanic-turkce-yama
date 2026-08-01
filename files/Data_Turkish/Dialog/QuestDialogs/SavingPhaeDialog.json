@@ -11,17 +11,17 @@
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_q14_01_01",
-							"text" : "Hey! Looks like another floor has been unlocked."
+							"text" : "Hey! Bir kat daha açılmış gibi görünüyor."
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "lorenzo_q14_01_02",
-							"text" : "I gotta say! You keep amazing me! You give me a lot of hope!"
+							"text" : "Şunu söylemeliyim! Beni şaşırtmaya devam ediyorsun! Bana umut veriyorsun!"
 						},
 						{
 							"duration" : 5.0,
 							"sound" : "lorenzo_q14_01_03",
-							"text" : "Anyways! Make sure you grab some sunshakes or something before you head down there!"
+							"text" : "Neyse! Aşağı inmeden önce biraz güneş kokteyli falan almayı unutma!"
 						}
 					],
 					"name" : "LorenzoFirstStationStart",
@@ -34,22 +34,22 @@
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_q14_02_01",
-							"text" : "Ey, hotshot, remember how I told you about those energy signatures?"
+							"text" : "Ey kaptan, şu enerji izlerinden bahsetmiştim ya, hatırlıyor musun?"
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "lorenzo_q14_02_02",
-							"text" : "Looks like most of it's coming from ordnance. As in big 'bye-bye' kinda guns."
+							"text" : "Çoğu silahlardan geliyormuş. Yani 'hoşça kal' türü büyük silahlardan."
 						},
 						{
 							"duration" : 5.0,
 							"sound" : "lorenzo_q14_02_03",
-							"text" : "I don't know what they're protecting, but Wonk look like they ain't fooling around."
+							"text" : "Neyi koruduklarını bilmiyorum ama Wonk şakaya gelmiyor gibi."
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_q14_02_04",
-							"text" : "So tread carefully and carry a big hammer, alright?"
+							"text" : "O yüzden dikkatli yürü ve büyük bir çekiç taşı, tamam mı?"
 						}
 					],
 					"name" : "LorenzoFirstStationReveal",
@@ -62,7 +62,7 @@
 						{
 							"duration" : 4.0,
 							"sound" : "lorenzo_r01_05",
-							"text" : "Better make sure we got everything sorted before we go, alright?"
+							"text" : "Gitmeden önce her şeyi yoluna koyduğumuzdan emin olalım, tamam mı?"
 						}
 					],
 					"name" : "LorenzoDrill1Warning",
@@ -75,37 +75,37 @@
 						{
 							"duration" : 2.0,
 							"sound" : "lorenzo_q15_01_01",
-							"text" : "Ey, hotshot, what's cooking?"
+							"text" : "Ey kaptan, ne var ne yok?"
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_q15_01_02",
-							"text" : "You found what? Locked up where?"
+							"text" : "Ne buldun? Nerede kilitli?"
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "lorenzo_q15_01_03",
-							"text" : "Crankin' candroys, hotshot, you're tellin' me there's more people down there?"
+							"text" : "Vay anasına kaptan, aşağıda başka insanlar da mı var diyorsun?"
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_q15_01_04",
-							"text" : "Well you know what they say: the more the merrier."
+							"text" : "Ne derler bilirsin: kalabalık daha iyi."
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "lorenzo_q15_01_05",
-							"text" : "But if Wonk's gonna lock some people up, they gotta be up to somethin' real rotten."
+							"text" : "Ama Wonk birilerini kilit altına alıyorsa cidden çirkin bir iş çeviriyorlar demektir."
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_q15_01_06",
-							"text" : "I'm telling you, hotshot, this is bigger than we think."
+							"text" : "Sana diyorum kaptan, bu iş sandığımızdan büyük."
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_q15_01_07",
-							"text" : "Why don't you come over here so we can chat in person!"
+							"text" : "Buraya gelsene de yüz yüze konuşalım!"
 						}
 					],
 					"name" : "LorenzoAfterStationNextQuotaStart",
@@ -126,107 +126,107 @@
 						{
 							"duration" : 4.0,
 							"sound" : "phae_q14_03_01",
-							"text" : "Huh!?"
+							"text" : "Ha!?"
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "phae_q14_03_02",
-							"text" : "It's open. You got it open! Glittering Ganymede, we can leave!"
+							"text" : "Açık. Açmışsın! Vay Ganymede aşkına, çıkabiliriz!"
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "phae_q14_03_03",
-							"text" : "You with Wonk? So your masters think they can get you to change my mind?"
+							"text" : "Wonk'la mısın? Yani efendilerin seni gönderip fikrimi değiştirebileceklerini mi sanıyor?"
 						},
 						{
 							"duration" : 6.0,
 							"sound" : "phae_q14_03_04",
-							"text" : "After what they did when I got close to exposing their third-rate, two-bit, good-for-nothin’-"
+							"text" : "O üçüncü sınıf, beş paralık, işe yaramaz işlerini ifşa etmeye yaklaştığımda yaptıklarından sonra-"
 						},
 						{
 							"duration" : 5.0,
 							"sound" : "phae_q14_03_05",
-							"text" : "Wait. You’re stranded here too? How'd you even get past all the defense systems?"
+							"text" : "Dur. Sen de mi burada mahsur kaldın? Bütün savunma sistemlerini nasıl geçtin?"
 						},
 						{
 							"duration" : 6.0,
 							"sound" : "phae_q14_03_06",
-							"text" : "Wait a minute. Did you cause all those explosions? Saturn's Rings, you almost brought the ceiling down!"
+							"text" : "Bir dakika. O patlamalara sen mi sebep oldun? Satürn'ün halkaları aşkına, az kalsın tavanı indiriyordun!"
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "phae_q14_03_07",
-							"text" : "But if the defense systems are online, it means the Wonk folks are gone."
+							"text" : "Ama savunma sistemleri çalışıyorsa Wonk'çular gitmiş demektir."
 						},
 						{
 							"duration" : 5.0,
 							"sound" : "phae_q14_03_08",
-							"text" : "And if all the Wonk folks are gone, that means operation ‘Grabber’ is underway"
+							"text" : "Ve bütün Wonk'çular gittiyse 'Kapan' operasyonu başlamış demektir."
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "phae_q14_03_09",
-							"text" : "We were brought in to do some infrastructure work: set up the clanker factories,"
+							"text" : "Bizi altyapı işi için getirmişlerdi: teneke fabrikalarını kurmak,"
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "phae_q14_03_10",
-							"text" : "build some comms relays, things like that. Standard stuff. Until…"
+							"text" : "birkaç iletişim rölesi dikmek falan. Standart işler. Ta ki..."
 						},
 						{
 							"duration" : 5.0,
 							"sound" : "phae_q14_03_11",
-							"text" : "I found this old dossier attached to an email. HQ didn’t like us askin’ questions."
+							"text" : "Bir e-postaya eklenmiş şu eski dosyayı bulana kadar. Merkez soru sormamızdan hoşlanmadı."
 						},
 						{
 							"duration" : 5.0,
 							"sound" : "phae_q14_03_12",
-							"text" : "But it was building up slowly: the shady firmware updates, gettin’ the farmers off planet."
+							"text" : "Ama yavaş yavaş birikiyordu: şaibeli yazılım güncellemeleri, çiftçilerin gezegenden çıkarılması."
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "phae_q14_03_13",
-							"text" : "We barely scratched the surface."
+							"text" : "Daha yüzeyini bile kazımamıştık."
 						},
 						{
 							"duration" : 6.0,
 							"sound" : "phae_q14_03_14",
-							"text" : "I’m telling you, they’re up to something really shady underground. Shadier than usual, anyway."
+							"text" : "Sana diyorum, yer altında cidden karanlık bir iş çeviriyorlar. Her zamankinden de karanlık."
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "phae_q14_03_15",
-							"text" : "Lots of infrastructure bein’ built, all clankers, no humans involved."
+							"text" : "Bir sürü altyapı kuruluyor, hepsi teneke, hiç insan yok."
 						},
 						{
 							"duration" : 5.0,
 							"sound" : "phae_q14_03_16",
-							"text" : "So we got to diggin’, literally. Worked in secret, all the way down here. Found all this."
+							"text" : "Biz de kazmaya başladık, kelimenin tam anlamıyla. Gizlice çalıştık, ta buraya kadar. Bütün bunları bulduk."
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "phae_q14_03_17",
-							"text" : "By the time we made it in here, something happened. Everything shut down."
+							"text" : "Buraya vardığımızda bir şey oldu. Her şey kapandı."
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "phae_q14_03_18",
-							"text" : "We’ve been trying to call for help but there’s no comms, no nothing."
+							"text" : "Yardım çağırmaya çalışıyoruz ama ne iletişim var ne bir şey."
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "phae_q14_03_19",
-							"text" : "Whatever is going on here, it can’t be good."
+							"text" : "Burada her ne dönüyorsa hayra alamet değil."
 						},
 						{
 							"duration" : 6.0,
 							"sound" : "phae_q14_03_20",
-							"text" : "Listen, we appreciate you setting us free, but we can't stick around. Me and my guys, we gotta get to the bottom of this."
+							"text" : "Dinle, bizi kurtardığın için minnettarız ama burada kalamayız. Ben ve adamlarım, bu işin aslını öğrenmeliyiz."
 						},
 						{
 							"duration" : 2.0,
 							"sound" : "phae_q14_03_21",
-							"text" : "Catch you topside, dynamo!"
+							"text" : "Yukarıda görüşürüz dinamo!"
 						}
 					],
 					"name" : "PhaeSaved",

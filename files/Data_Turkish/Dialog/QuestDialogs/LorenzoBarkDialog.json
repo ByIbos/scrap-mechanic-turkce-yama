@@ -12,7 +12,7 @@
 							"animation" : "emote_wave",
 							"duration" : 3.0,
 							"sound" : "lorenzo_bi01_01",
-							"text" : "Ayyy, there’s my favorite Mechanic!"
+							"text" : "Ayy, işte benim en sevdiğim Tamirci!"
 						}
 					],
 					"name" : "lorenzo_bark_01",
@@ -26,7 +26,7 @@
 							"animation" : "emote_doublethumbup",
 							"duration" : 2.0,
 							"sound" : "lorenzo_bi01_02",
-							"text" : "Looking good, hotshot!" 
+							"text" : "İyi görünüyorsun kaptan!" 
 						}
 					],
 					"name" : "lorenzo_bark_02",
@@ -39,7 +39,7 @@
 						{
 							"duration" : 2.0,
 							"sound" : "lorenzo_bi01_03",
-							"text" : "You good, Mechanic?" 
+							"text" : "İyi misin Tamirci?" 
 						}
 					],
 					"name" : "lorenzo_bark_03",
@@ -52,7 +52,7 @@
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_bi01_04",
-							"text" : "Look who decided to show up! Ah, the Scrap Mechanic." 
+							"text" : "Bakın kim gelmiş! Ah, Scrap Mechanic'in ta kendisi." 
 						}
 					],
 					"name" : "lorenzo_bark_04",

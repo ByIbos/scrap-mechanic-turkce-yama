@@ -12,7 +12,7 @@
 						{
 							"duration" : 2.0,
 							"sound" : "hubert_q19_13_03",
-							"text" : "*Whimpers*"
+							"text" : "*İnler*"
 						}
 					],
 					"name" : "hubert_dbo_01",
@@ -26,7 +26,7 @@
 						{
 							"duration" : 4.0,
 							"sound" : "hubert_q19_13_06",
-							"text" : "Oh! Oh, we’re alive! Thunderation, we’re alive!"
+							"text" : "Oh! Oh, yaşıyoruz! Vay anasına, yaşıyoruz!"
 						}
 					],
 					"name" : "hubert_dbo_02",
@@ -40,7 +40,7 @@
 						{
 							"duration" : 4.0,
 							"sound" : "lorenzo_q19_13_01",
-							"text" : "Wakey-wakey, hotshot. It’s done."
+							"text" : "Uyan bakalım kaptan. Bitti."
 						}
 					],
 					"name" : "lorenzo_dbo_01",
@@ -54,7 +54,7 @@
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_q19_13_02",
-							"text" : "Ding dong, the clanker’s dead."
+							"text" : "Ding dong, teneke gebermiş."
 						}
 					],
 					"name" : "lorenzo_dbo_02",
@@ -68,7 +68,7 @@
 						{
 							"duration" : 4.0,
 							"sound" : "lorenzo_q19_13_04",
-							"text" : "One second, will ya?"
+							"text" : "Bir saniye, olur mu?"
 						}
 					],
 					"name" : "lorenzo_dbo_03",
@@ -82,7 +82,7 @@
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_q19_13_05",
-							"text" : "Up and at ‘em, Hubert!"
+							"text" : "Kalk ayağa Hubert!"
 						}
 					],
 					"name" : "lorenzo_dbo_04",
@@ -104,12 +104,12 @@
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_q19_14_01",
-							"text" : "Loose my lugnuts, I think the core’s up there."
+							"text" : "Vay somunlarıma, sanırım çekirdek yukarıda."
 						},
 						{
 							"duration" : 2.0,
 							"sound" : "lorenzo_q19_14_02",
-							"text" : "See if you can grab it, hotshot."
+							"text" : "Bakalım alabilecek misin kaptan."
 						}
 					],
 					"name" : "GyroCoreGet",
@@ -123,12 +123,12 @@
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_q19_14_04",
-							"text" : "There’s our hotshot! Everybody! Back to the ship!"
+							"text" : "İşte kaptanımız! Millet! Gemiye dönüyoruz!"
 						},
 						{
 							"duration" : 2.0,
 							"sound" : "lorenzo_q19_14_05",
-							"text" : "I’ll catch ya there, alright?"
+							"text" : "Orada buluşuruz, tamam mı?"
 						}
 					],
 					"name" : "GyroCoreRetrieved",

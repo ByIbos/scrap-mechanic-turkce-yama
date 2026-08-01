@@ -11,72 +11,72 @@
 						{
 							"duration" : 3.0,
 							"sound" : "phae_bb09_01",
-							"text" : "What’s up, dynamo? I didn’t mean to pry but…"
+							"text" : "Ne var ne yok dinamo? Karışmak istemem ama..."
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "phae_bb09_02",
-							"text" : "I saw your personnel file, when I was going over the transmission logs."
+							"text" : "İletişim kayıtlarını incelerken personel dosyanı gördüm."
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "phae_bb09_03",
-							"text" : "First planetary job, huh? And you get sent to this?"
+							"text" : "İlk gezegen görevin, ha? Ve seni buna mı yolladılar?"
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "phae_bb09_04",
-							"text" : "Talk about rough."
+							"text" : "Amma zormuş."
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "phae_bb09_05",
-							"text" : "My first job was in an asteroid mining field. Talk about textbook…"
+							"text" : "Benim ilk işim bir asteroit madencilik sahasındaydı. Tam ders kitabı işi..."
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "phae_bb09_06",
-							"text" : "All I did was clean solar panels, maintain comms dishes…"
+							"text" : "Tek yaptığım güneş panellerini temizlemek, iletişim çanaklarının bakımını yapmaktı..."
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "phae_bb09_07",
-							"text" : "I remember thinking ‘I just wish something would happen.’"
+							"text" : "'Keşke bir şey olsa' diye düşündüğümü hatırlıyorum."
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "phae_bb09_08",
-							"text" : "Careful what you wish for, huh?"
+							"text" : "Ne dilediğine dikkat et, değil mi?"
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "phae_bb09_09",
-							"text" : "The important thing is…you got thrown into the water. Had to sink or swim."
+							"text" : "Önemli olan şu... suya atıldın. Ya batacaktın ya yüzecektin."
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "phae_bb09_10",
-							"text" : "But you flew, dynamo. You flew."
+							"text" : "Ama sen uçtun dinamo. Uçtun."
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "phae_bb09_11",
-							"text" : "So, whenever you feel sad or exhausted…"
+							"text" : "O yüzden ne zaman üzülsen ya da yorulsan..."
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "phae_bb09_12",
-							"text" : "Just think about how far you've come. It's been a long way."
+							"text" : "Ne kadar yol katettiğini düşün. Uzun bir yoldu."
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "phae_bb09_13",
-							"text" : "But you pulled through."
+							"text" : "Ama üstesinden geldin."
 						},
 						{
 							"duration" : 2.0,
 							"sound" : "phae_bb09_14",
-							"text" : "Good luck, dynamo."
+							"text" : "Bol şans dinamo."
 						}
 
 					],
@@ -99,72 +99,72 @@
 						{
 							"duration" : 4.0,
 							"sound" : "phae_bb10_01",
-							"text" : "Hey dynamo, you know what I was thinking about all that time we were locked down there?"
+							"text" : "Hey dinamo, aşağıda kilitli kaldığımız onca zaman ne düşünüyordum biliyor musun?"
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "phae_bb10_02",
-							"text" : "Where I'd go, when we got out. After we settled Wonk, anyway."
+							"text" : "Çıkınca nereye gideceğimi. Wonk'un işini bitirdikten sonra tabii."
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "phae_bb10_03",
-							"text" : "There’s this place, out in the Eagle Nebula, called the Pillars of Creation."
+							"text" : "Kartal Bulutsusu'nda Yaratılış Sütunları diye bir yer var."
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "phae_bb10_04",
-							"text" : "They’re these gas columns stretching for light years."
+							"text" : "Işık yılları boyunca uzanan gaz sütunları."
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "phae_bb10_05",
-							"text" : "Like they’re holding up the universe."
+							"text" : "Sanki evreni ayakta tutuyorlar."
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "phae_bb10_06",
-							"text" : "They’re so far away, Wonk hasn’t even gotten to ‘em. Nobody has."
+							"text" : "O kadar uzaktalar ki Wonk bile onlara ulaşamamış. Kimse ulaşamamış."
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "phae_bb10_07",
-							"text" : "It’s pristine, like the day they were made. No people, no clankers…"
+							"text" : "Yaratıldıkları günkü gibi el değmemiş. Ne insan var ne teneke..."
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "phae_bb10_08",
-							"text" : "No Wonk signs blaring in the dark."
+							"text" : "Ne de karanlıkta bağıran Wonk tabelaları."
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "phae_bb10_09",
-							"text" : "It’d just be me and the universe, quiet as can be."
+							"text" : "Sadece ben ve evren olurduk, sapasessiz."
 						},
 						{
 							"duration" : 2.0,
 							"sound" : "phae_bb10_10",
-							"text" : "Ain’t that nice."
+							"text" : "Ne güzel olurdu."
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "phae_bb10_11",
-							"text" : "*sigh*"
+							"text" : "*İç çeker*"
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "phae_bb10_12",
-							"text" : "Just something to think about. Keeps me sane."
+							"text" : "Düşünecek bir şey işte. Aklımı başımda tutuyor."
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "phae_bb10_13",
-							"text" : "You should go somewhere nice too. I think you earned it."
+							"text" : "Sen de güzel bir yere gitmelisin. Bence hak ettin."
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "phae_bb10_14",
-							"text" : "Alright. Back to work for me. Keep it up, dynamo!"
+							"text" : "Neyse. Ben işime döneyim. Böyle devam dinamo!"
 						}
 
 					],
@@ -187,102 +187,102 @@
 						{
 							"duration" : 3.0,
 							"sound" : "phae_bb11_01",
-							"text" : "You know, Wonk wasn’t even my first job."
+							"text" : "Biliyor musun, Wonk ilk işim bile değildi."
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "phae_bb11_02",
-							"text" : "I used to work with Goormet Food Station, as a cook."
+							"text" : "Eskiden Goormet Yemek İstasyonu'nda aşçı olarak çalışıyordum."
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "phae_bb11_03",
-							"text" : "Of course, they called us ‘smart chefs.’ So I thought I was that too."
+							"text" : "Tabii bize 'akıllı şefler' diyorlardı. Ben de öyle olduğumu sandım."
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "phae_bb11_04",
-							"text" : "On account of how we just pressed a bunch of buttons and food came out."
+							"text" : "Çünkü bir sürü düğmeye basıyorduk ve yemek çıkıyordu."
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "phae_bb11_05",
-							"text" : "But I did my best. I really did. Told everyone how proud of it I was."
+							"text" : "Ama elimden geleni yaptım. Cidden yaptım. Herkese ne kadar gurur duyduğumu anlattım."
 						},
 						{
 							"duration" : 5.0,
 							"sound" : "phae_bb11_06",
-							"text" : "I was in charge of the Spagootti. This pasta ball that plopped right into the boiler."
+							"text" : "Spagootti benim sorumluluğumdaydı. Kaynatıcıya şap diye düşen bir makarna topu."
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "phae_bb11_07",
-							"text" : "I did that for six months before I suggested, maybe we could use a mold?"
+							"text" : "Altı ay bunu yaptım, sonra 'belki bir kalıp kullanabiliriz' dedim."
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "phae_bb11_08",
-							"text" : "Make ‘em look like dinosaurs or wocs or something."
+							"text" : "Dinozor ya da woc şeklinde falan yapalım dedim."
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "phae_bb11_09",
-							"text" : "Fired on the spot. ‘Doesn’t follow company policy’ they said."
+							"text" : "Anında kovuldum. 'Şirket politikasına uymuyor' dediler."
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "phae_bb11_10",
-							"text" : "Worked in construction after that. Then landscaping. Then marketing, somehow."
+							"text" : "Ondan sonra inşaatta çalıştım. Sonra peyzajda. Sonra nasıl olduysa pazarlamada."
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "phae_bb11_11",
-							"text" : "Every single time, I’d make a suggestion or I’d try somethin’ different…"
+							"text" : "Her seferinde bir öneri getiriyordum ya da farklı bir şey deniyordum..."
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "phae_bb11_12",
-							"text" : "BOOM, out the door, don’t let it hit you on the way out."
+							"text" : "GÜM, kapı dışarı, çıkarken kapıyı da çarpma."
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "phae_bb11_13",
-							"text" : "So I tried Wonk. They told me I could work anywhere, be my own boss."
+							"text" : "Ben de Wonk'u denedim. Her yerde çalışabileceğimi, kendi patronum olacağımı söylediler."
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "phae_bb11_14",
-							"text" : "Didn’t have to see people, unless I wanted to."
+							"text" : "İstemedikçe insan yüzü görmeyecektim."
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "phae_bb11_15",
-							"text" : "All that mattered was gettin’ the job done."
+							"text" : "Tek önemli olan işin bitmesiydi."
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "phae_bb11_16",
-							"text" : "And I was happy, for a while. I really was. It was everythin’ to me."
+							"text" : "Ve bir süre mutluydum. Cidden mutluydum. Benim için her şeydi."
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "phae_bb11_17",
-							"text" : "I got so caught up in it, I didn’t even see the shady stuff happenin’."
+							"text" : "O kadar kaptırdım ki dönen karanlık işleri görmedim bile."
 						},
 						{
 							"duration" : 5.0,
 							"sound" : "phae_bb11_18",
-							"text" : "Because I had a job. And a job, they’d told me, was everything. It was who I was."
+							"text" : "Çünkü bir işim vardı. Ve iş, bana söyledikleri gibi, her şeydi. Benim kimliğimdi."
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "phae_bb11_19",
-							"text" : "Until it wasn’t. And now…now I guess I can just be me."
+							"text" : "Ta ki olmayana kadar. Ve şimdi... şimdi sanırım sadece ben olabilirim."
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "phae_bb11_20",
-							"text" : "So…be you, dynamo. Okay? Just be you."
+							"text" : "O yüzden... sen de sen ol dinamo. Tamam mı? Sadece kendin ol."
 						}
 
 					],

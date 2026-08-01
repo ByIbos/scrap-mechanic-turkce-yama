@@ -10,11 +10,11 @@
 						{
 							"animation" : "talk",
 							"duration" : 4.0,
-							"text" : "Sufferin’ stars, I set the forest on fire tryin' to start my jetpack."
+							"text" : "Amanın, jetpaketimi çalıştırmaya çalışırken ormanı ateşe verdim."
 						},
 						{
 							"duration" : 4.0,
-							"text" : "If I had a catapult, I could get myself out of this mess!"
+							"text" : "Bir mancınığım olsaydı kendimi bu beladan kurtarırdım!"
 						}
 					],
 					"name" : "StartQuest"
@@ -25,11 +25,11 @@
 						{
 							"animation" : "talk",
 							"duration" : 4.0,
-							"text" : "Ah, she's a beauty! Here: a reward for a job well done."
+							"text" : "Ah, ne güzellik! Al: iyi iş çıkardığın için ödülün."
 						},
 						{
 							"duration" : 4.0,
-							"text" : "Just gotta tweak it a little first. Hm, this'll take a while..."
+							"text" : "Önce biraz ayar çekmem lazım. Hmm, bu biraz sürer..."
 						}
 					],
 					"name" : "FinishQuest"
@@ -49,11 +49,11 @@
 						{
 							"animation" : "talk",
 							"duration" : 4.0,
-							"text" : "Dag nabbit, I went and got myself caught in this cage."
+							"text" : "Hay aksi, kendimi bu kafese kapattırdım."
 						},
 						{
 							"duration" : 4.0,
-							"text" : " I gotta get myself out. Get me a crowbar, will you?"
+							"text" : " Kendimi çıkarmam lazım. Bana bir levye getirir misin?"
 						}
 					],
 					"name" : "StartQuest"
@@ -64,11 +64,11 @@
 						{
 							"animation" : "talk",
 							"duration" : 4.0,
-							"text" : "Glory be! Now that's a crowbar. Here: something for your trouble."
+							"text" : "Şükürler olsun! İşte buna levye denir. Al: zahmetin için."
 						},
 						{
 							"duration" : 4.0,
-							"text" : " Dang it, this is way too big to handle! Back to the drawin' board…"
+							"text" : " Lanet olsun, bu taşınamayacak kadar büyük! Yeniden çizim tahtasına..."
 						}
 					],
 					"name" : "FinishQuest"
@@ -88,11 +88,11 @@
 						{
 							"animation" : "talk",
 							"duration" : 4.0,
-							"text" : "You’re that Mechanic, right? Them dang bots been ruinin' my stuff."
+							"text" : "Sen şu Tamircisin, değil mi? O lanet botlar eşyalarımı mahvediyor."
 						},
 						{
 							"duration" : 4.0,
-							"text" : "Say, could you get me a sledgehammer? I'll make it worth your while..."
+							"text" : "Baksana, bana bir balyoz getirebilir misin? Karşılıksız bırakmam..."
 						}
 					],
 					"name" : "StartQuest"
@@ -103,11 +103,11 @@
 						{
 							"animation" : "talk",
 							"duration" : 4.0,
-							"text" : "Haha! Them clankers are scrap, I tell ya! Um, hold on..."
+							"text" : "Haha! O tenekelerin hepsi hurda oldu, sana diyorum! Ee, dur bakalım..."
 						},
 						{
 							"duration" : 4.0,
-							"text" : "I can't lift this. Dang. Guess it's time I started working out."
+							"text" : "Bunu kaldıramıyorum. Lanet olsun. Spor yapmaya başlama vaktim geldi galiba."
 						}
 					],
 					"name" : "FinishQuest"
@@ -127,11 +127,11 @@
 						{
 							"animation" : "talk",
 							"duration" : 4.0,
-							"text" : "Hey Mechanic. I stepped out to pick some corn and got myself lost!"
+							"text" : "Hey Tamirci. Mısır toplamaya çıktım ve kayboldum!"
 						},
 						{
 							"duration" : 4.0,
-							"text" : "If I had a compass, I could find my way back. How about it?"
+							"text" : "Bir pusulam olsaydı yolumu bulurdum. Ne dersin?"
 						}
 					],
 					"name" : "StartQuest"
@@ -142,11 +142,11 @@
 						{
 							"animation" : "talk",
 							"duration" : 4.0,
-							"text" : "Woohoo! That should do it! Here: for your trouble."
+							"text" : "Vuhu! Bu iş görür! Al: zahmetin için."
 						},
 						{
 							"duration" : 4.0,
-							"text" : "Now which way's north? Ah, I’ll figure it out."
+							"text" : "Şimdi kuzey ne tarafta? Neyse, çözerim."
 						}
 					],
 					"name" : "FinishQuest"
@@ -166,11 +166,11 @@
 						{
 							"animation" : "talk",
 							"duration" : 4.0,
-							"text" : "It'll be night soon, and it gets mighty chilly around these parts."
+							"text" : "Yakında gece olacak ve buralarda hava epey soğur."
 						},
 						{
 							"duration" : 4.0,
-							"text" : "If I had a saw blade, I could cut those trees down in a jiffy!"
+							"text" : "Bir testere bıçağım olsaydı o ağaçları bir çırpıda keserdim!"
 						}
 					],
 					"name" : "StartQuest"
@@ -181,11 +181,11 @@
 						{
 							"animation" : "talk",
 							"duration" : 4.0,
-							"text" : "That's what I'm talking about! Here; it ain't much, but thanks."
+							"text" : "İşte bundan bahsediyorum! Al; büyük bir şey değil ama sağ ol."
 						},
 						{
 							"duration" : 4.0,
-							"text" : "Now how do I get this dang thing started?"
+							"text" : "Şimdi bu lanet şeyi nasıl çalıştırıyordum?"
 						}
 					],
 					"name" : "FinishQuest"
@@ -265,11 +265,11 @@
 						{
 							"animation" : "talk",
 							"duration" : 4.0,
-							"text" : "Uh muh get me a nice bed…git all cozy."
+							"text" : "Bana güzel bir yatak getirin... rahat rahat uyuyayım."
 						},
 						{
 							"duration" : 3.0,
-							"text" : "So cold...*starts snoring again*"
+							"text" : "Çok soğuk... *tekrar horlamaya başlar*"
 						}
 					],
 					"name" : "StartQuest"
@@ -280,11 +280,11 @@
 						{
 							"animation" : "talk",
 							"duration" : 3.0,
-							"text" : "Whuh? Whut’s...oh that’s nice."
+							"text" : "Ne? Ne oluy- oo, bu güzelmiş."
 						},
 						{
 							"duration" : 4.0,
-							"text" : "Here…here you go...uh*resumes cartoonish snoring*"
+							"text" : "Al... al bakalım... ıh *yeniden abartılı horlamaya başlar*"
 						}
 					],
 					"name" : "FinishQuest"
@@ -306,12 +306,12 @@
 							"animation" : "ko_talk",
 							"duration" : 3.0,
 							"sound" : "farmer_talk_ko01",
-							"text" : "Ow. Ow, ow ow."
+							"text" : "Ay. Ay, ay ay."
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "farmer_talk_ko02",
-							"text" : "Dang bot…gots me good."
+							"text" : "Lanet bot... beni fena benzetti."
 						}
 					],
 					"name" : "StartQuest"
@@ -322,11 +322,11 @@
 						{
 							"animation" : "talk",
 							"duration" : 4.0,
-							"text" : "Suffering stars, Mechanic, thanks for that! Here!"
+							"text" : "Amanın Tamirci, bunun için sağ ol! Al!"
 						},
 						{
 							"duration" : 4.0,
-							"text" : "Now, where’s that dag nabbin’ clanker? When I get my hands on it..."
+							"text" : "Şimdi nerede o lanet teneke? Elime bir geçerse..."
 						}
 					],
 					"name" : "FinishQuest"
@@ -346,11 +346,11 @@
 						{
 							"animation" : "talk",
 							"duration" : 4.0,
-							"text" : "You’re the one’s been goin’ around scrappin’ clankers, right?"
+							"text" : "Ortalıkta tenekeleri hurdaya çeviren sensin, değil mi?"
 						},
 						{
 							"duration" : 4.0,
-							"text" : "Can you get me this many Totebot heads? It’s for a good cause."
+							"text" : "Bana şu kadar Totebot kafası getirebilir misin? İyi bir amaç için."
 						}
 					],
 					"name" : "StartQuest"
@@ -361,11 +361,11 @@
 						{
 							"animation" : "talk",
 							"duration" : 4.0,
-							"text" : "Yippee! That’s what I’m talking about. Here. A lil’ somethin’ for ya."
+							"text" : "Yaşasın! İşte bundan bahsediyorum. Al. Sana ufak bir şey."
 						},
 						{
 							"duration" : 4.0,
-							"text" : "Now turn that crank for me, will ya? Woo-ee!"
+							"text" : "Şimdi şu kolu çevirsene, olur mu? Vay be!"
 						}
 					],
 					"name" : "FinishQuest"
@@ -416,11 +416,11 @@
 						{
 							"animation" : "talk",
 							"duration" : 4.0,
-							"text" : "Suffering stars, I can't drive through this river!"
+							"text" : "Amanın, bu nehrin içinden geçemem!"
 						},
 						{
 							"duration" : 3.0,
-							"text" : "If’n only I had a bridge..."
+							"text" : "Bir köprüm olsaydı..."
 						}
 					],
 					"name" : "StartQuest"
@@ -431,7 +431,7 @@
 						{
 							"animation" : "talk",
 							"duration" : 4.0,
-							"text" : "Hot dog, you’re the best! I’ll be on the other side in a jiffy."
+							"text" : "Vay be, sen bir harikasın! Bir çırpıda karşıya geçerim."
 						}
 					],
 					"name" : "FinishQuest"
@@ -451,11 +451,11 @@
 						{
 							"animation" : "talk",
 							"duration" : 4.0,
-							"text" : "Them clankers went and broke my glockenspiel."
+							"text" : "O tenekeler gelip glockenspiel'imi kırdılar."
 						},
 						{
 							"duration" : 4.0,
-							"text" : "I’d give anything to make some music again..."
+							"text" : "Yeniden müzik yapabilmek için her şeyimi verirdim..."
 						}
 					],
 					"name" : "StartQuest"
@@ -466,11 +466,11 @@
 						{
 							"animation" : "talk",
 							"duration" : 3.0,
-							"text" : "I’ll be danged; she’s a beauty!"
+							"text" : "Vay canına; ne güzellik!"
 						},
 						{
 							"duration" : 4.0,
-							"text" : "Oh, thank you Mechanic, a million times thank you!"
+							"text" : "Ah, teşekkürler Tamirci, milyon kere teşekkürler!"
 						}
 					],
 					"name" : "FinishQuest"
@@ -490,11 +490,11 @@
 						{
 							"animation" : "talk",
 							"duration" : 4.0,
-							"text" : "I jus’ wanted a little honey. Look what them bees done to me!"
+							"text" : "Ben sadece biraz bal istemiştim. Bak arılar bana ne yaptı!"
 						},
 						{
 							"duration" : 4.0,
-							"text" : "If I could pass like one of the...hm..."
+							"text" : "Onlardan biri gibi geçebilseydim... hmm..."
 						}
 					],
 					"name" : "StartQuest"
@@ -505,11 +505,11 @@
 						{
 							"animation" : "talk",
 							"duration" : 4.0,
-							"text" : "Hoo-ah, look at that! Thanks Mechanic!"
+							"text" : "Vay be, şuna bak! Sağ ol Tamirci!"
 						},
 						{
 							"duration" : 4.0,
-							"text" : "I’ll be knee deep in honey in a jiffy."
+							"text" : "Bir çırpıda dizime kadar bala batacağım."
 						}
 					],
 					"name" : "FinishQuest"
@@ -529,11 +529,11 @@
 						{
 							"animation" : "talk",
 							"duration" : 4.0,
-							"text" : "My Bessy’s bound to get sick in all this wind and rain."
+							"text" : "Bessy'm bu rüzgârda ve yağmurda kesin hastalanır."
 						},
 						{
 							"duration" : 4.0,
-							"text" : "If I could make her a pen…she wouldn’t have ta catch a cold."
+							"text" : "Ona bir ağıl yapabilseydim... üşütmezdi."
 						}
 					],
 					"name" : "StartQuest"
@@ -544,11 +544,11 @@
 						{
 							"animation" : "talk",
 							"duration" : 4.0,
-							"text" : "Woo-ee! Here’s something for your trouble."
+							"text" : "Vay be! Al, zahmetin için."
 						},
 						{
 							"duration" : 3.0,
-							"text" : "Git along, Bessy!"
+							"text" : "Hadi bakalım Bessy!"
 						}
 					],
 					"name" : "FinishQuest"
@@ -568,11 +568,11 @@
 						{
 							"animation" : "talk",
 							"duration" : 4.0,
-							"text" : "How’m I supposed to look for oil in this dang heat?"
+							"text" : "Bu lanet sıcakta nasıl petrol arayacağım?"
 						},
 						{
 							"duration" : 4.0,
-							"text" : "If’n I had a big fan, I could keep myself cool, yes sir..."
+							"text" : "Büyük bir vantilatörüm olsaydı serin kalırdım, evet efendim..."
 						}
 					],
 					"name" : "StartQuest"
@@ -583,11 +583,11 @@
 						{
 							"animation" : "talk",
 							"duration" : 4.0,
-							"text" : "Oh bless you, Mechanic. Here; it ain’t much..."
+							"text" : "Ah, sağ ol Tamirci. Al; büyük bir şey değil..."
 						},
 						{
 							"duration" : 3.0,
-							"text" : "Gonna get started…soon as I’m cool..."
+							"text" : "Serinler serinlemez... işe başlayacağım..."
 						}
 					],
 					"name" : "FinishQuest"
@@ -607,11 +607,11 @@
 						{
 							"animation" : "talk",
 							"duration" : 4.0,
-							"text" : "Aw shucks, the quiet’s nice, but I’m bored."
+							"text" : "Amanın, sessizlik güzel ama sıkıldım."
 						},
 						{
 							"duration" : 4.0,
-							"text" : "Wish I had a carousel. I’d ride that all day, yes sir."
+							"text" : "Keşke bir atlıkarıncam olsaydı. Bütün gün binerdim, evet efendim."
 						}
 					],
 					"name" : "StartQuest"
@@ -622,11 +622,11 @@
 						{
 							"animation" : "talk",
 							"duration" : 4.0,
-							"text" : "Yipee! Look at that! Here; for your trouble."
+							"text" : "Yaşasın! Şuna bak! Al; zahmetin için."
 						},
 						{
 							"duration" : 4.0,
-							"text" : "I uh...I can’t ride it if you’re lookin’ so…would ya mind?"
+							"text" : "Şey... sen bakarken binemem, yani... bir zahmet?"
 						}
 					],
 					"name" : "FinishQuest"
@@ -646,11 +646,11 @@
 						{
 							"animation" : "talk",
 							"duration" : 4.0,
-							"text" : "Aw dag nab that soil! Can’t get nothin’ to grow!"
+							"text" : "Hay bu toprağa lanet olsun! Hiçbir şey yetişmiyor!"
 						},
 						{
 							"duration" : 4.0,
-							"text" : "Where am I gonna put my tomaters now?"
+							"text" : "Domateslerimi şimdi nereye ekeceğim?"
 						}
 					],
 					"name" : "StartQuest"
@@ -661,11 +661,11 @@
 						{
 							"animation" : "talk",
 							"duration" : 4.0,
-							"text" : "Well I’ll be danged. Here; for a job well done."
+							"text" : "Vay canına. Al; iyi iş çıkardığın için."
 						},
 						{
 							"duration" : 3.0,
-							"text" : "Now to make me a proper salad."
+							"text" : "Şimdi kendime doğru düzgün bir salata yapayım."
 						}
 					],
 					"name" : "FinishQuest"
@@ -685,11 +685,11 @@
 						{
 							"animation" : "talk",
 							"duration" : 4.0,
-							"text" : "I hate to bother you, but I could really use a snack."
+							"text" : "Rahatsız etmek istemem ama cidden bir atıştırmalık iyi giderdi."
 						},
 						{
 							"duration" : 4.0,
-							"text" : "Some popcorn oughta do it. Think you can swing it?"
+							"text" : "Biraz patlamış mısır iş görür. Ayarlayabilir misin dersin?"
 						}
 					],
 					"name" : "StartQuest"
@@ -700,11 +700,11 @@
 						{
 							"animation" : "talk",
 							"duration" : 4.0,
-							"text" : "Sufferin’ stars, it’s beautiful. Please, take this."
+							"text" : "Amanın, ne güzel. Lütfen, bunu al."
 						},
 						{
 							"duration" : 4.0,
-							"text" : "Oh it’s beautiful. Almost too good to eat."
+							"text" : "Ah, çok güzel. Yemeye kıyamayacağım neredeyse."
 						}
 					],
 					"name" : "FinishQuest"
@@ -724,11 +724,11 @@
 						{
 							"animation" : "talk",
 							"duration" : 4.0,
-							"text" : "Ow my poor bones. Must be getting colder..."
+							"text" : "Ay zavallı kemiklerim. Hava soğuyor olmalı..."
 						},
 						{
 							"duration" : 4.0,
-							"text" : "Wish I had a nice place to rest. Call my own, you know?"
+							"text" : "Keşke dinlenecek güzel bir yerim olsaydı. Kendime ait, anlarsın ya?"
 						}
 					],
 					"name" : "StartQuest"
@@ -739,11 +739,11 @@
 						{
 							"animation" : "talk",
 							"duration" : 4.0,
-							"text" : "Oh my stars, it’s perfect. Here; it’s all I got, take it."
+							"text" : "Vay canına, mükemmel. Al; elimdeki her şey, senin olsun."
 						},
 						{
 							"duration" : 4.0,
-							"text" : "I’m gonna go and take me a proper nap, yes sir."
+							"text" : "Gidip doğru düzgün bir şekerleme yapacağım, evet efendim."
 						}
 					],
 					"name" : "FinishQuest"

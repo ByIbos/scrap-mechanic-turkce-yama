@@ -11,107 +11,107 @@
 						{
 							"duration" : 4.0,
 							"sound" : "lorenzo_q11_01_01",
-							"text" : "Ey, hotshot, what’s cookin’? It’s your pal, Lorenzo!"
+							"text" : "Ey kaptan, ne var ne yok? Ben dostun Lorenzo!"
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "lorenzo_q11_01_02",
-							"text" : "You know how hard it is to get proper reception on this rock?"
+							"text" : "Bu kayalıkta düzgün çekim bulmak ne zor biliyor musun?"
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_q11_01_03",
-							"text" : "Aw buddy you won’t believe what I went through!"
+							"text" : "Ah dostum, neler yaşadığıma inanamazsın!"
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "lorenzo_q11_01_04",
-							"text" : "What? You thought a lil’ explosion could stop me? Fat chance!"
+							"text" : "Ne? Küçük bir patlamanın beni durdurabileceğini mi sandın? Ne münasebet!"
 						},
 						{
 							"duration" : 4.5,
 							"sound" : "lorenzo_q11_01_05",
-							"text" : "When I knew the place was gonna blow, I went for that package drop."
+							"text" : "Buranın havaya uçacağını anlayınca o kargo bırakma noktasına koştum."
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "lorenzo_q11_01_06",
-							"text" : "Barely held onto it when the whole place went kablooey!"
+							"text" : "Her yer güm diye patlarken ona zar zor tutundum!"
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "lorenzo_q11_01_07",
-							"text" : "I’m telling you hotshot, I rode that thing like a wave."
+							"text" : "Sana diyorum kaptan, o şeyin üstünde dalga sörfü yaptım."
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "lorenzo_q11_01_08",
-							"text" : "I musta looked cool as all getout...until I hadda land."
+							"text" : "Havalı görünüyordum kesin... ta ki inmem gerekene kadar."
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_q11_01_09",
-							"text" : "Not gonna mince words: it was pretty rough."
+							"text" : "Lafı dolandırmayacağım: epey sert oldu."
 						},
 						{
 							"duration" : 6.5,
 							"sound" : "lorenzo_q11_01_10",
-							"text" : "Luckily I landed in some meadow. It’s a good thing I’m great with my hands, cause I made me a splint."
+							"text" : "Neyse ki bir çayıra düştüm. İyi ki ellerim işe yarıyor, kendime atel yaptım."
 						},
 						{
 							"duration" : 5.0,
 							"sound" : "lorenzo_q11_01_11",
-							"text" : "Who needs insurance when you got some good scrap lyin’ around, am I right?"
+							"text" : "Etrafta iyi hurda varken sigortaya ne gerek var, değil mi?"
 						},
 						{
 							"duration" : 5.5,
 							"sound" : "lorenzo_q11_01_12",
-							"text" : "Anyway, I was looking for materials when I caught me a bot, popped its headbox."
+							"text" : "Neyse, malzeme ararken bir bot yakaladım, kafa kutusunu açtım."
 						},
 						{
 							"duration" : 4.5,
 							"sound" : "lorenzo_q11_01_13",
-							"text" : "I wanted to see what was up with them, why they’d gone all feral."
+							"text" : "Onlarda ne var ne yok görmek istedim, neden vahşileştiklerini."
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "lorenzo_q11_01_14",
-							"text" : "Know what I found? Zilch, Nothing. It was all factory standard."
+							"text" : "Ne mi buldum? Sıfır. Hiçbir şey. Hepsi fabrika standardı."
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "lorenzo_q11_01_15",
-							"text" : "Meanin’ this is software. And all I know about software…"
+							"text" : "Yani bu bir yazılım işi. Yazılım hakkında bildiğim tek şey de..."
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "lorenzo_q11_01_16",
-							"text" : "Is that some pencil neck back at Galactic HQ is writing it."
+							"text" : "Galaktik Merkez'deki bir masa başı memurunun onu yazdığı."
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_q11_01_17",
-							"text" : "That’s all the proof we’re gonna need."
+							"text" : "İhtiyacımız olan bütün kanıt bu."
 						},
 						{
 							"duration" : 6.5,
 							"sound" : "lorenzo_q11_01_18",
-							"text" : "People gotta know, hotshot. And our best chance for that to happen is to get that gyro-core."
+							"text" : "İnsanların bilmesi lazım kaptan. Bunun için de en büyük şansımız o jiro-çekirdeğini almak."
 						},
 						{
 							"duration" : 6.0,
 							"sound" : "lorenzo_q11_01_19",
-							"text" : "Thankfully, I kept the coordinates for that place we found back at the Warehouse."
+							"text" : "Neyse ki Depo'da bulduğumuz o yerin koordinatlarını saklamıştım."
 						},
 						{
 							"duration" : 3.5,
 							"sound" : "lorenzo_q11_01_20",
-							"text" : "I’ll ping them to ya, so meet me there, alright?"
+							"text" : "Sana yolluyorum, orada buluşalım, tamam mı?"
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_q11_01_21",
-							"text" : "Lorenzo, out."
+							"text" : "Lorenzo kapatıyor."
 						}
 					],
 					"name" : "Start",
@@ -124,122 +124,122 @@
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_q11_02_01",
-							"text" : "Ey, hotshot, how’s it hangin’?"
+							"text" : "Ey kaptan, nasıl gidiyor?"
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "lorenzo_q11_02_02",
-							"text" : "Did you see that big scary thing that is flying by?"
+							"text" : "Şu uçup giden büyük korkunç şeyi gördün mü?"
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "lorenzo_q11_02_03",
-							"text" : "That’s a Seekerbot. Planet-class. Ain’t no pushover, that one."
+							"text" : "O bir Arayıcıbot. Gezegen sınıfı. Hafife alınacak bir şey değil."
 						},
 						{
 							"duration" : 4.5,
 							"sound" : "lorenzo_q11_02_04",
-							"text" : "Wonk uses those for planetary security, orbital defense, the works."
+							"text" : "Wonk onları gezegen güvenliği, yörünge savunması falan için kullanır."
 						},
 						{
 							"duration" : 4.5,
 							"sound" : "lorenzo_q11_02_05",
-							"text" : "These bad boys got enough firepower to take down a pirate fleet!"
+							"text" : "Bu haşarıların bir korsan filosunu indirecek kadar ateş gücü var!"
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "lorenzo_q11_02_06",
-							"text" : "Yes sir, they’re bad news...unless you’re working for Wonk."
+							"text" : "Evet efendim, kötü haber demektir... tabii Wonk için çalışmıyorsan."
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_q11_02_07",
-							"text" : "See, them Seekers got this IFF system."
+							"text" : "Bak, o Arayıcılarda bir IFF sistemi var."
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "lorenzo_q11_02_08",
-							"text" : "That’s fancy-schmancy for “Identify Friend or Foe.”"
+							"text" : "Süslü adı 'Dost mu Düşman mı Tanımlama'."
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "lorenzo_q11_02_09",
-							"text" : "Means if you’re a Wonk guy or gal or other, you’re safe."
+							"text" : "Yani Wonk'un adamıysan, kadınıysan ya da her neyse, güvendesin."
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_q11_02_10",
-							"text" : "But this one...this one ain’t that way at all."
+							"text" : "Ama bu... bu hiç öyle değil."
 						},
 						{
 							"duration" : 4.5,
 							"sound" : "lorenzo_q11_02_11",
-							"text" : "See, back when I was at the Warehouse, I was gonna grab onto it."
+							"text" : "Bak, Depo'dayken ona tutunacaktım."
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "lorenzo_q11_02_12",
-							"text" : "Plan was, I’d get snatched, then brought to a retrieval center."
+							"text" : "Plan şuydu: beni kapacak, bir toplama merkezine götürecekti."
 						},
 						{
 							"duration" : 5.0,
 							"sound" : "lorenzo_q11_02_13",
-							"text" : "Someone would come by eventually, and Lorenzo would be home free!"
+							"text" : "Eninde sonunda biri uğrayacak, Lorenzo da kurtulmuş olacaktı!"
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_q11_02_14",
-							"text" : "But it didn’t go that way, not one bit."
+							"text" : "Ama öyle olmadı, hiç de öyle olmadı."
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "lorenzo_q11_02_15",
-							"text" : "You know what that bunch bolts did, soon as it saw me?"
+							"text" : "O cıvata yığını beni görür görmez ne yaptı biliyor musun?"
 						},
 						{
 							"duration" : 5.0,
 							"sound" : "lorenzo_q11_02_16",
-							"text" : "Peppered me with missiles it did. Rained down on me like hellfire!"
+							"text" : "Üstüme füze yağdırdı. Cehennem ateşi gibi indi üstüme!"
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "lorenzo_q11_02_17",
-							"text" : "So I did the only thing I could do that made sense: I let go."
+							"text" : "Ben de mantıklı olan tek şeyi yaptım: bıraktım."
 						},
 						{
 							"duration" : 5.0,
 							"sound" : "lorenzo_q11_02_18",
-							"text" : "I fell and fell… SMACK DAB into that Trashbot’s caboose and like they say…"
+							"text" : "Düştüm de düştüm... tam da o Çöpbot'un kıçının üstüne ve derler ya..."
 						},
 						{
 							"duration" : 2.5,
 							"sound" : "lorenzo_q11_02_19",
-							"text" : "The rest is history."
+							"text" : "Gerisi tarih."
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "lorenzo_q11_02_20",
-							"text" : "Listen, hotshot, thanks for the distraction."
+							"text" : "Dinle kaptan, dikkat dağıttığın için sağ ol."
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "lorenzo_q11_02_21",
-							"text" : "Truth is, I’m in a situation I don’t wanna deal with."
+							"text" : "Doğrusu, uğraşmak istemediğim bir durumun içindeyim."
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "lorenzo_q11_02_22",
-							"text" : "But Ma Lazers didn’t raise no quitter, no sir!"
+							"text" : "Ama annem Lazers pes eden yetiştirmedi, yok efendim!"
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "lorenzo_q11_02_23",
-							"text" : "See ya soon, alright?"
+							"text" : "Yakında görüşürüz, tamam mı?"
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_q11_02_24",
-							"text" : "Lorenzo, out!"
+							"text" : "Lorenzo kapatıyor!"
 						}
 					],
 					"name" : "LorenzoCall",
@@ -252,77 +252,77 @@
 						{
 							"duration" : 4.0,
 							"sound" : "lorenzo_q11_03_01",
-							"text" : "There’s the mechanic of the hour! How’s it hanging eh?"
+							"text" : "İşte günün tamircisi! Nasıl gidiyor bakalım?"
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_q11_03_02",
-							"text" : "Ah come on, don’t be so modest."
+							"text" : "Hadi ama, bu kadar alçakgönüllü olma."
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "lorenzo_q11_03_03",
-							"text" : "If it weren’t for you, I’d still be soaking in trash water!"
+							"text" : "Sen olmasaydın hâlâ çöp suyunda yüzüyor olurdum!"
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "lorenzo_q11_03_04",
-							"text" : "Listen, hotshot, I think I figured how to get us off this rock."
+							"text" : "Dinle kaptan, bizi bu kayalıktan nasıl kurtaracağımı buldum galiba."
 						},
 						{
 							"duration" : 4.5,
 							"sound" : "lorenzo_q11_03_05",
-							"text" : "Remember how I told you I saw this place back in that Wonk office?"
+							"text" : "Şu Wonk ofisinde bir yer gördüğümü söylemiştim ya?"
 						},
 						{
 							"duration" : 5.0,
 							"sound" : "lorenzo_q11_03_06",
-							"text" : "It's a mine. Planetary-class. Means it's loaded with some real heavy-duty stuff."
+							"text" : "Orası bir maden. Gezegen sınıfı. Yani ağır iş makineleriyle dolu."
 						},
 						{
 							"duration" : 6.0,
 							"sound" : "lorenzo_q11_03_07",
-							"text" : "And heavy-duty stuff means heavy-duty power. Those kinds tools need gyro-cores."
+							"text" : "Ağır iş de ağır güç demek. O tür aletler jiro-çekirdeği ister."
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "lorenzo_q11_03_08",
-							"text" : "You see where I'm going with this?"
+							"text" : "Nereye varmak istediğimi anladın mı?"
 						},
 						{
 							"duration" : 3.5,
 							"sound" : "lorenzo_q11_03_09",
-							"text" : "We jes’ need a big one, some power tools, some alloys."
+							"text" : "Bize sadece büyük bir tane, birkaç elektrikli alet ve biraz alaşım lazım."
 						},
 						{
 							"duration" : 3.5,
 							"sound" : "lorenzo_q11_03_10",
-							"text" : "We do that and bada-bing, bada-boom, we fix your ship!"
+							"text" : "Bunu yaparsak şıp diye gemini tamir ederiz!"
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_q11_03_11",
-							"text" : "We can get off this planet whenever we want!"
+							"text" : "Bu gezegenden istediğimiz zaman gideriz!"
 						},
 						{
 							"duration" : 6.0,
 							"sound" : "lorenzo_q11_03_12",
-							"text" : "All you gotta do, is go out there, past the water. And get into this mine with this here key."
+							"text" : "Tek yapman gereken oraya gitmek, suyun ötesine. Ve bu anahtarla bu madene girmek."
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "lorenzo_q11_03_13",
-							"text" : "Don’t worry your pretty head about the first part. I got it all figured out."
+							"text" : "İlk kısım için o güzel kafanı yorma. Hepsini çözdüm."
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_q11_03_14",
-							"text" : "Courtesy of Wonk heavy ordnance, ‘course."
+							"text" : "Wonk'un ağır silahları sayesinde tabii."
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_q11_03_15",
-							"text" : "Come on, you can do the honors."
+							"text" : "Hadi bakalım, şeref sana ait."
 						}
 					],
 					"name" : "MeetLorenzo",
@@ -335,33 +335,33 @@
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_q11_04_01",
-							"text" : "Hotshot! Before you go…"
+							"text" : "Kaptan! Gitmeden önce..."
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "lorenzo_q11_04_02",
-							"text" : "I got this thing I was able to salvage. Real primo stuff."
+							"text" : "Kurtarabildiğim şöyle bir şey var. Cidden kaliteli mal."
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_q11_04_03",
-							"text" : "I call it the Boombox. It’s real loud."
+							"text" : "Adına Boombox diyorum. Sesi çok yüksek."
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "lorenzo_q11_04_04",
-							"text" : "Hope you don’t mind, but I loaded it with my mixtape."
+							"text" : "Kusura bakma ama içine kendi mixtape'imi yükledim."
 						},
 						{
 							"callback" : "cl_e_giveBoombox",
 							"duration" : 3.0,
 							"sound" : "lorenzo_q11_04_05",
-							"text" : "Real fire stuff from back home. You’ll see."
+							"text" : "Memleketten cidden ateş parçaları. Göreceksin."
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_q11_04_06",
-							"text" : "There ya go! See you at the mines!"
+							"text" : "Al bakalım! Madende görüşürüz!"
 						}
 					],
 					"name" : "RaiseBridge",

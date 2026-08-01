@@ -11,7 +11,7 @@
 						{
 							"duration" : 3.0,
 							"sound" : "phae_bi01_01",
-							"text" : "Don’t go showing off now; that’s my job."
+							"text" : "Hava atmaya kalkma sakın; o benim işim."
 						}
 					],
 					"name" : "phae_bark_01",
@@ -24,7 +24,7 @@
 						{
 							"duration" : 2.0,
 							"sound" : "phae_bi01_02",
-							"text" : "Lock and load!"
+							"text" : "Doldur ve ateşle!"
 						}
 					],
 					"name" : "phae_bark_02",
@@ -37,7 +37,7 @@
 						{
 							"duration" : 4.0,
 							"sound" : "phae_bi01_03",
-							"text" : "Could have done this without you. Just…slower. So thanks."
+							"text" : "Sensiz de yapabilirdim. Sadece... daha yavaş. O yüzden sağ ol."
 						}
 					],
 					"name" : "phae_bark_03",
@@ -50,7 +50,7 @@
 						{
 							"duration" : 4.0,
 							"sound" : "phae_bi01_04",
-							"text" : "Ready to roll, dynamo?"
+							"text" : "Yola çıkmaya hazır mısın dinamo?"
 						}
 					],
 					"name" : "phae_bark_04",
@@ -72,37 +72,37 @@
 						{
 							"duration" : 3.0,
 							"sound" : "phae_q20_03_01",
-							"text" : "I know Hubert said you freed us, dynamo."
+							"text" : "Hubert bizi senin özgür kıldığını söyledi, biliyorum dinamo."
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "phae_q20_03_02",
-							"text" : "But you did more than that. You made us strong."
+							"text" : "Ama sen bundan fazlasını yaptın. Bizi güçlendirdin."
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "phae_q20_03_03",
-							"text" : "We got the truth on our side now. And we can take it out into the galaxy."
+							"text" : "Artık gerçek bizim tarafımızda. Ve onu galaksiye taşıyabiliriz."
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "phae_q20_03_04",
-							"text" : "The whole universe is gonna know about what Wonk’s been pulling here."
+							"text" : "Bütün evren Wonk'un burada çevirdiği dolapları öğrenecek."
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "phae_q20_03_05",
-							"text" : "And when they do…oh man! They’re gonna get what’s coming to ‘em."
+							"text" : "Ve öğrendiklerinde... oh be! Hak ettiklerini bulacaklar."
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "phae_q20_03_06",
-							"text" : "I know it probably sounds scary. But if anyone can take them on…"
+							"text" : "Kulağa korkutucu geliyordur, biliyorum. Ama onlarla biri baş edebilecekse..."
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "phae_q20_03_07",
-							"text" : "It’s gotta be you, dynamo."
+							"text" : "O sensin dinamo."
 						}
 					],
 					"name" : "PhaeBlastoff",

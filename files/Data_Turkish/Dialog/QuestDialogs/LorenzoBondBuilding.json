@@ -11,57 +11,57 @@
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_bb01_01",
-							"text" : "How it hangin’ hotshot? You good?"
+							"text" : "Nasıl gidiyor kaptan? İyi misin?"
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_bb01_02",
-							"text" : "I know you been runin’ yourself ragged with everything an uh…"
+							"text" : "Her şeyle kendini paraladığını biliyorum ve şey..."
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_bb01_03",
-							"text" : "I worry ‘bout you."
+							"text" : "Senin için endişeleniyorum."
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_bb01_04",
-							"text" : "Not like, I worry worry, I just…worry you know?"
+							"text" : "Yani öyle endişe endişe değil de, işte... endişeleniyorum, anlıyor musun?"
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_bb01_05",
-							"text" : "Like, you can do this but like, it’s okay if it’s too much, you know?"
+							"text" : "Yani bunu yapabilirsin ama fazla geliyorsa da sorun değil, anlıyor musun?"
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_bb01_06",
-							"text" : "There’s been too much crazy caca happenin’ and you been handlin’ it, sure."
+							"text" : "Çok fazla çılgın bok karıştı ve sen hepsini idare ettin, tamam."
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_bb01_07",
-							"text" : "But I didn’t even think to ask you how you doin’."
+							"text" : "Ama sana nasıl olduğunu sormak aklıma bile gelmedi."
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_bb01_08",
-							"text" : "And you know…that don’t sit right with me."
+							"text" : "Ve biliyorsun... bu bana hiç yakışmadı."
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_bb01_09",
-							"text" : "Ain’t the kinda thing friends do, you know?"
+							"text" : "Dostların yapacağı bir şey değil, anlıyor musun?"
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_bb01_10",
-							"text" : "So like, you ever feel it’s all a little bit too much…"
+							"text" : "Yani, ne zaman her şey biraz fazla gelirse..."
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_bb01_11",
-							"text" : "You can rest, you get me? You earned it."
+							"text" : "Dinlenebilirsin, anlıyor musun? Hak ettin."
 						}
 					],
 					"name" : "lorenzo_bondbuilder1",
@@ -83,37 +83,37 @@
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_bb02_01",
-							"text" : "Okay, hotshot, I know you’re busy, okay? You got a lot on your plate"
+							"text" : "Tamam kaptan, meşgul olduğunu biliyorum, tamam mı? Başın kalabalık."
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_bb02_02",
-							"text" : "But you gotta do somethin’ about Hubert."
+							"text" : "Ama Hubert konusunda bir şeyler yapman lazım."
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_bb02_03",
-							"text" : "Man’s too scared to go near a running engine."
+							"text" : "Adam çalışan bir motora yaklaşmaya bile korkuyor."
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "lorenzo_bb02_04",
-							"text" : "He don’t know a wrench from a bench and don’t get me started on his nagging."
+							"text" : "İngiliz anahtarıyla tezgâhı ayırt edemiyor, dırdırından hiç bahsetmiyorum bile."
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_bb02_05",
-							"text" : "I swear, if he drops another screw in the engine…"
+							"text" : "Yemin ederim, motorun içine bir vida daha düşürürse..."
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_bb02_06",
-							"text" : "Oh, lugnuts. Guess what Hubert just did."
+							"text" : "Ah somunlarım. Hubert'in az önce ne yaptığını tahmin et."
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_bb02_07",
-							"text" : "I’ll call ya later. Okay, hotshot?"
+							"text" : "Seni sonra ararım. Tamam mı kaptan?"
 						}
 					],
 					"name" : "lorenzo_bondbuilder2",
@@ -135,62 +135,62 @@
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_bb03_01",
-							"text" : "You know, hotshot, I been thinkin’. Like…what do you wanna do?"
+							"text" : "Biliyor musun kaptan, düşünüyordum da. Şey... sen ne yapmak istiyorsun?"
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_bb03_02",
-							"text" : "I don’t mean like, now. More like…after, you get me?"
+							"text" : "Şimdi demek istemedim. Daha çok... sonrası için, anlıyor musun?"
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_bb03_03",
-							"text" : "Like, you got anyone to go back to when you’re off this rock or…"
+							"text" : "Yani bu kayalıktan çıkınca dönecek birileri var mı yoksa..."
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "lorenzo_bb03_04",
-							"text" : "I mean, I got Ma and my brothers and my sister and let me tell ya."
+							"text" : "Yani benim annem var, kardeşlerim var, sana diyeyim."
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_bb03_05",
-							"text" : "*whistles*"
+							"text" : "*Islık çalar*"
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_bb03_06",
-							"text" : "I got twelve siblings and every one o’ them is a handful."
+							"text" : "On iki kardeşim var ve her biri başlı başına bir dert."
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_bb03_07",
-							"text" : "You got anybody like that back there?"
+							"text" : "Senin orada öyle birileri var mı?"
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "lorenzo_bb03_08",
-							"text" : "I don’t mean to pry or nothin’ but…it ain’t easy, havin’ nobody."
+							"text" : "Karışmak falan istemem ama... kimsesiz olmak kolay değil."
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_bb03_09",
-							"text" : "Hey, I know what we gotta do!"
+							"text" : "Hey, ne yapmamız gerektiğini buldum!"
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "lorenzo_bb03_10",
-							"text" : "Soon as we get back to civilization, I’m takin’ you to meet the family."
+							"text" : "Medeniyete döner dönmez seni aileyle tanıştırmaya götürüyorum."
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "lorenzo_bb03_11",
-							"text" : "Ma’s gonna make you her signature zozzona, oh hotshot it’s ta die for!"
+							"text" : "Annem sana meşhur zozzona'sını yapacak, ah kaptan, ölürsün!"
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "lorenzo_bb03_12",
-							"text" : "Anyway, I gotta get back to work. Catch you later hotshot!"
+							"text" : "Neyse, işime dönmem lazım. Sonra görüşürüz kaptan!"
 						}
 					],
 					"name" : "lorenzo_bondbuilder3",
@@ -212,67 +212,67 @@
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_bb04_01",
-							"text" : "*Humming*"
+							"text" : "*Mırıldanır*"
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_bb04_02",
-							"text" : "Won’t you get me my spanner."
+							"text" : "Uzatsana şu somun anahtarını."
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_bb04_03",
-							"text" : "Come on, hand me a wrench."
+							"text" : "Hadi ama, ver şu İngiliz anahtarını."
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_bb04_04",
-							"text" : "Squirt some grease and bring me the jack."
+							"text" : "Biraz gres sık, krikoyu de getir."
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_bb04_05",
-							"text" : "Whoops, I ain’t gettin’ that crowbar back!"
+							"text" : "Hoop, o levyeyi bir daha alamam!"
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_bb04_06",
-							"text" : "Oh then rev, rev, rev up the engine"
+							"text" : "Sonra gaz, gaz, gaz ver motora"
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_bb04_07",
-							"text" : "Give that starter what for."
+							"text" : "Marşa gününü göster."
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_bb04_08",
-							"text" : "Cause it’s one, two, three tries then whack!"
+							"text" : "Çünkü bir, iki, üç deneme sonra güm!"
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_bb04_09",
-							"text" : "And away it goes!"
+							"text" : "Ve yola koyulur!"
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_bb04_10",
-							"text" : "*Engine starting*"
+							"text" : "*Motor çalışır*"
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_bb04_11",
-							"text" : "Wa-hay!"
+							"text" : "Yaşasın!"
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "lorenzo_bb04_12",
-							"text" : "Oh, uh, I didn’t notice you there. I was just uh…clearin’ my throat."
+							"text" : "Ha, şey, orada olduğunu fark etmedim. Ben sadece... boğazımı temizliyordum."
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_bb04_13",
-							"text" : "Anyways, gotta go!"
+							"text" : "Neyse, gitmem lazım!"
 						}
 					],
 					"name" : "lorenzo_bondbuilder4",
@@ -294,52 +294,52 @@
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_bb012_01",
-							"text" : "Hey, hotshot. Ya gotta talk to Hubert."
+							"text" : "Hey kaptan. Hubert'le konuşman lazım."
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_bb012_02",
-							"text" : "I don’t mind the guy, he’s pullin’ his weight but…"
+							"text" : "Adamdan rahatsız değilim, üstüne düşeni yapıyor ama..."
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_bb012_03",
-							"text" : "He chews like an old woc heifer."
+							"text" : "Yaşlı bir woc gibi çiğniyor."
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "lorenzo_bb012_04",
-							"text" : "Like, he’ll dig into a sandwich and I can hear it from across the room."
+							"text" : "Yani bir sandviçe dalıyor, odanın öbür ucundan duyuyorum."
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_bb012_05",
-							"text" : "It’s like a woodchipper but for sandwiches, you know?"
+							"text" : "Odun kırma makinesi gibi ama sandviç için, anlıyor musun?"
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_bb012_06",
-							"text" : "Sufferin’ sprockets, the way he smacks his lips."
+							"text" : "Amanın, dudaklarını şapırdatması var ya."
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "lorenzo_bb012_07",
-							"text" : "I keep trying to tell him but he chews so loud he can’t even hear me."
+							"text" : "Ona söylemeye çalışıyorum ama o kadar yüksek sesle çiğniyor ki beni duyamıyor."
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_bb012_08",
-							"text" : "And I don’t know how to break it to ‘im."
+							"text" : "Nasıl söyleyeceğimi de bilmiyorum."
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_bb012_09",
-							"text" : "So like, could you talk to him? For me?"
+							"text" : "Yani, sen onunla konuşabilir misin? Benim için?"
 						},
 						{
 							"duration" : 2.0,
 							"sound" : "lorenzo_bb012_10",
-							"text" : "Thanks, hotshot. Lorenzo out."
+							"text" : "Sağ ol kaptan. Lorenzo kapatıyor."
 						}
 					],
 					"name" : "lorenzo_bondbuilder5",
@@ -361,42 +361,42 @@
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_bb013_01",
-							"text" : "Hey, hotshot. I know you been doin’ your best. "
+							"text" : "Hey kaptan. Elinden geleni yaptığını biliyorum."
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_bb013_02",
-							"text" : "And I bet you’re feelin’ pretty tired by now."
+							"text" : "Ve bahse girerim şimdiye epey yorulmuşsundur."
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_bb013_03",
-							"text" : "All this diggin’ goes on forever an’ you don’t know when it’ll end."
+							"text" : "Bu kazı işi bitmek bilmiyor, ne zaman biteceğini de bilmiyorsun."
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_bb013_04",
-							"text" : "We’ll I’m tellin’ you, you’re gettin’ closer by the minute, alright?"
+							"text" : "Ama sana söylüyorum, her dakika biraz daha yaklaşıyorsun, tamam mı?"
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_bb013_05",
-							"text" : "You’re the one carvin’ and fixin’ and fightin’ us out this mess."
+							"text" : "Bizi bu beladan kazıp, tamir edip, dövüşerek çıkaran sensin."
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_bb013_06",
-							"text" : "They say a mountain moves for no one. Well the mountain ain’t met you yet, you get me?"
+							"text" : "Dağ kimse için yerinden oynamaz derler. Dağ daha seninle tanışmadı, anlıyor musun?"
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_bb013_07",
-							"text" : "You’re one mean, lean, diggin’ clanker-fightin’ machine."
+							"text" : "Sen tam bir kazma makinesisin, teneke dövüşçüsüsün."
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_bb013_08",
-							"text" : "You are… the drilling thunder!"
+							"text" : "Sen... gürleyen matkapsın!"
 						}
 					],
 					"name" : "lorenzo_bondbuilder6",

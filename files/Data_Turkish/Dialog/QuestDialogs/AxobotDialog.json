@@ -11,7 +11,7 @@
 						{
 							"duration" : 4.0,
 							"sound" : "axobot_q13_08_02",
-							"text" : "New quota set. Remember: you are a valuable and appreciated member of WONK SUBSIDIARY."
+							"text" : "Yeni kota belirlendi. Unutma: WONK İŞTİRAKİ'nin değerli ve takdir edilen bir üyesisin."
 						}
 					],
 					"name" : "AxobotQuotaStart",
@@ -24,7 +24,7 @@
 						{
 							"duration" : 4.0,
 							"sound" : "axobot_q13_08_01",
-							"text" : "Quota reached. Access granted. Good job, EMPLOYEE NAME AND NUMBER!"
+							"text" : "Kotaya ulaşıldı. Erişim verildi. Aferin, ÇALIŞAN ADI VE NUMARASI!"
 						}
 					],
 					"name" : "AxobotQuotaComplete",

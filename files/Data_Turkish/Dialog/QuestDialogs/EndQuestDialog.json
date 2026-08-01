@@ -11,62 +11,62 @@
 						{
 							"duration" : 4.0,
 							"sound" : "lorenzo_q20_01_01",
-							"text" : "Whoa, look at this baby. That’s a class-S gyro-core right there, hotshot."
+							"text" : "Vay, şu güzelliğe bak. Bu tam bir S sınıfı jiro-çekirdeği kaptan."
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_q20_01_02",
-							"text" : "Soon as I install it on the ship, that baby’s gonna take us places."
+							"text" : "Bunu gemiye takar takmaz bizi diyar diyar gezdirecek."
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_q20_01_03",
-							"text" : "I’m just uh, missing a uh…critical piece."
+							"text" : "Sadece şey, bir tane... kritik parça eksik."
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "lorenzo_q20_01_04",
-							"text" : "Not like, engine critical or systems critical but like…to me, you get me?"
+							"text" : "Motor açısından ya da sistem açısından kritik değil de... benim için, anlıyor musun?"
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_q20_01_05",
-							"text" : "I know it’s a tall ask, what with everything you did already."
+							"text" : "Yaptığın onca şeyden sonra büyük bir istek, biliyorum."
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_q20_01_06",
-							"text" : "But I swear: you do this one thing and we’re golden, okay?"
+							"text" : "Ama yemin ederim: şu tek şeyi yap, gerisi tamam, tamam mı?"
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_q20_01_07",
-							"text" : "Ain’t never askin’ you for nuthin’ again, swear on my wrench."
+							"text" : "Bir daha senden hiçbir şey istemeyeceğim, anahtarım üstüne yemin ederim."
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "lorenzo_q20_01_08",
-							"text" : "You’ll do it! Aw man, hotshot, I knew I could count on you paisan!"
+							"text" : "Yapacaksın demek! Vay be kaptan, sana güvenebileceğimi biliyordum dostum!"
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_q20_01_09",
-							"text" : "Okay, so, back on my ship, I got this uh…"
+							"text" : "Tamam, şimdi, gemimde şöyle bir..."
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "lorenzo_q20_01_10",
-							"text" : "You know what? I’ll jes’ mark on your map. You’ll know it when you see it."
+							"text" : "Bak ne diyeceğim? Haritana işaretleyeyim. Görünce anlarsın."
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "lorenzo_q20_01_11",
-							"text" : "I’ll handle all the repairs here and the core, alright? You just get the thing."
+							"text" : "Buradaki bütün tamiratı ve çekirdeği ben hallederim, tamam mı? Sen sadece o şeyi getir."
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_q20_01_12",
-							"text" : "So go on, I’m countin’ on ya!"
+							"text" : "Hadi bakalım, sana güveniyorum!"
 						}
 					],
 					"name" : "GyroCoreInstall",
@@ -79,37 +79,37 @@
 						{
 							"duration" : 4.0,
 							"sound" : "lorenzo_q20_02_01",
-							"text" : "Whoa! You got it already? Talk about lightning fast, huh?"
+							"text" : "Vay! Şimdiden aldın mı? Şimşek gibisin harbiden!"
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "lorenzo_q20_02_02",
-							"text" : "Thanks for the picture. I mislaid all my backups a while ago."
+							"text" : "Fotoğraf için sağ ol. Bir süre önce bütün yedeklerimi kaybetmiştim."
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_q20_02_03",
-							"text" : "If I’d lost it, Ma’d tan my hide, you get me?"
+							"text" : "Onu da kaybetseydim annem beni benzetirdi, anlıyor musun?"
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_q20_02_04",
-							"text" : "Okay, I got everything I need."
+							"text" : "Tamam, ihtiyacım olan her şey elimde."
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "lorenzo_q20_02_05",
-							"text" : "This baby’s now good and spaceworthy. We can blast off whenever you want."
+							"text" : "Bu güzellik artık uzaya hazır. Ne zaman istersen kalkabiliriz."
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_q20_02_06",
-							"text" : "Why don’t you take a breather? You deserve it."
+							"text" : "Biraz soluklansana? Hak ettin."
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_q20_02_07",
-							"text" : "We’ll go when you’re ready, huh?"
+							"text" : "Sen hazır olunca gideriz, olur mu?"
 						}
 					],
 					"name" : "LorenzosPhoto",
@@ -122,37 +122,37 @@
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_q20_05_01",
-							"text" : "I was thinking about all that: blastin’ off from here, takin’ on the galaxy."
+							"text" : "Bütün bunları düşünüyordum: buradan kalkıp galaksiye kafa tutmayı."
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_q20_05_02",
-							"text" : "An’ I thought ‘ain’t that a load of busted springs."
+							"text" : "Sonra dedim ki 'yok artık, bu ne saçmalık'."
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_q20_05_03",
-							"text" : "Fugged about the galaxy, hotshot. You can take on the universe."
+							"text" : "Galaksiyi boş ver kaptan. Sen bütün evrene kafa tutarsın."
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_q20_05_04",
-							"text" : "I mean, if they’d told me about you and what you could do?"
+							"text" : "Yani, senden ve yapabildiklerinden bahsetselerdi bana?"
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_q20_05_05",
-							"text" : "Man, I wouldn’t believe them. But here we are, eh? Wild and free."
+							"text" : "Vallahi inanmazdım. Ama işte buradayız. Özgür ve başıboş."
 						},
 						{
 							"duration" : 2.0,
 							"sound" : "lorenzo_q20_05_06",
-							"text" : "And we owe it all to you."
+							"text" : "Hepsini de sana borçluyuz."
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_q20_05_07",
-							"text" : "So how ‘bout it, hotshot? You ready to blow this joint?"
+							"text" : "Ee, ne dersin kaptan? Bu mekânı terk etmeye hazır mısın?"
 						}
 					],
 					"name" : "LorenzoBlastoff",

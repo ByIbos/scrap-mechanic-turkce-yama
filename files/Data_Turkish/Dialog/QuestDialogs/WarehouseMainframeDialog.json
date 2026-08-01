@@ -11,22 +11,22 @@
 						{
 							"duration" : 4.0,
 							"sound" : "mainframe_q08_25_01",
-							"text" : "WARNING. CRITICAL HARDWARE FAILURE."
+							"text" : "UYARI. KRİTİK DONANIM ARIZASI."
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "mainframe_q08_25_02",
-							"text" : "ANTI-THEFT SYSTEMS DISABLED."
+							"text" : "HIRSIZLIK ÖNLEME SİSTEMLERİ DEVRE DIŞI."
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "mainframe_q08_25_04",
-							"text" : "WONK SELF-DESTRUCT DRM ACTIVATED."
+							"text" : "WONK KENDİNİ İMHA DRM'İ ETKİNLEŞTİRİLDİ."
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "mainframe_q08_25_05",
-							"text" : "TO UNDO, PRESS ANY KEY IN 3...2..1..."
+							"text" : "GERİ ALMAK İÇİN 3...2..1 İÇİNDE BİR TUŞA BASIN..."
 						}
 					],
 					"hideInLogbook" : true,
@@ -40,7 +40,7 @@
 						{
 							"duration" : 7.0,
 							"sound" : "mainframe_q08_25_07",
-							"text" : "COMMENCING SELF-DESTRUCT SEQUENCE. PLEASE ASSUME MINIMUM SAFE DISTANCE."
+							"text" : "KENDİNİ İMHA DİZİSİ BAŞLIYOR. LÜTFEN GÜVENLİ MESAFEYE ÇEKİLİN."
 						}
 					],
 					"hideInLogbook" : true,
@@ -54,7 +54,7 @@
 						{
 							"duration" : 5.0,
 							"sound" : "mainframe_q08_25_08",
-							"text" : "SELF-DESTRUCT SEQUENCE INITIATED."
+							"text" : "KENDİNİ İMHA DİZİSİ BAŞLATILDI."
 						}
 					],
 					"hideInLogbook" : true,
@@ -68,7 +68,7 @@
 						{
 							"duration" : 5.0,
 							"sound" : "mainframe_q08_25_13",
-							"text" : "THANK YOU FOR USING WONK'S IP PROTECTING DRM."
+							"text" : "WONK'UN FİKRİ MÜLKİYET KORUMA DRM'İNİ KULLANDIĞINIZ İÇİN TEŞEKKÜRLER."
 						}
 					],
 					"hideInLogbook" : true,

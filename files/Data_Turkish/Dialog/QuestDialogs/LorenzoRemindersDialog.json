@@ -11,7 +11,7 @@
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_r01_01",
-							"text" : "Ey, hotshot, what’s the rush?"
+							"text" : "Ey kaptan, ne bu acele?"
 						}
 					],
 					"name" : "lorenzo_reminder_01",
@@ -24,7 +24,7 @@
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_r01_02",
-							"text" : "Still got a couple things left to do, eh?"
+							"text" : "Daha yapacak birkaç işin var, değil mi?"
 						}
 					],
 					"name" : "lorenzo_reminder_02",
@@ -37,7 +37,7 @@
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_r01_03",
-							"text" : "Wrap ‘em up before you head down, okay?"
+							"text" : "Aşağı inmeden önce onları bitir, olur mu?"
 						}
 					],
 					"name" : "lorenzo_reminder_03",
@@ -50,7 +50,7 @@
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_r01_04",
-							"text" : "Ey, hotshot, where you headin’ off to?"
+							"text" : "Ey kaptan, nereye gidiyorsun bakalım?"
 						}
 					],
 					"name" : "lorenzo_reminder_04",
@@ -63,7 +63,7 @@
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_r01_05",
-							"text" : "Better make sure we got everything sorted before we go, alright?"
+							"text" : "Gitmeden önce her şeyi yoluna koyduğumuzdan emin olalım, tamam mı?"
 						}
 					],
 					"name" : "lorenzo_reminder_05",
@@ -76,7 +76,7 @@
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_r01_06",
-							"text" : "Ey, hotshot, where you going in such a hurry"
+							"text" : "Ey kaptan, bu telaşla nereye gidiyorsun"
 						}
 					],
 					"name" : "lorenzo_reminder_06",
@@ -89,7 +89,7 @@
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_r01_07",
-							"text" : "We still got work to do, eh?"
+							"text" : "Daha işimiz var, değil mi?"
 						}
 					],
 					"name" : "lorenzo_reminder_07",
@@ -102,7 +102,7 @@
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_r01_08",
-							"text" : "So come on, cross the Is, dot the Ts and all that first."
+							"text" : "Hadi ama, önce şu ufak tefek işleri halledelim."
 						}
 					],
 					"name" : "lorenzo_reminder_08",

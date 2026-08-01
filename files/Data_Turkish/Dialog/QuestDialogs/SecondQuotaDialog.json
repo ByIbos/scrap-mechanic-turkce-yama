@@ -11,57 +11,57 @@
 						{
 							"duration" : 5.0,
 							"sound" : "lorenzo_q15_02_01",
-							"text" : "Alright, hotshot, if those floor plans we found are right, you should be past the bedrock."
+							"text" : "Pekâlâ kaptan, bulduğumuz kat planları doğruysa ana kayayı geçmiş olmalısın."
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_q15_02_02",
-							"text" : "So I got good news and bad news. Which’d you want first?"
+							"text" : "İyi haberim ve kötü haberim var. Hangisini önce istersin?"
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_q15_02_03",
-							"text" : "You know what? I’ll give you both at the same time."
+							"text" : "Bak ne diyeceğim? İkisini birden vereyim."
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "lorenzo_q15_02_04",
-							"text" : "So the gyro-core signature’s gotten deeper, somehow. Not sure how that’s happening."
+							"text" : "Jiro-çekirdeği sinyali nasıl olduysa daha da derine indi. Nasıl oluyor bilmiyorum."
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "lorenzo_q15_02_05",
-							"text" : "Could be detector’s on the fritz. They don’t make that stuff like they used to."
+							"text" : "Dedektör bozulmuş olabilir. Eskisi gibi mal yapmıyorlar."
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "lorenzo_q15_02_06",
-							"text" : "That means you gotta keep going down. But the entire strata is waaaay softer."
+							"text" : "Yani inmeye devam etmen lazım. Ama bütün tabaka çoook daha yumuşak."
 						},
 						{
 							"duration" : 5.0,
 							"sound" : "lorenzo_q15_02_07",
-							"text" : "It’s still pretty rough in places, but you ought to get through it with some elbow grease."
+							"text" : "Yer yer hâlâ sert ama biraz dirsek gücüyle geçersin."
 						},
 						{
 							"duration" : 2.0,
 							"sound" : "lorenzo_q15_02_08",
-							"text" : "Or waaaay more drills!"
+							"text" : "Ya da çoook daha fazla matkapla!"
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_q15_02_09",
-							"text" : "Just make sure to hit that quota. It's our only ticket down."
+							"text" : "Yeter ki o kotayı tuttur. Aşağı inmek için tek biletimiz o."
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_q15_02_10",
-							"text" : "You can do it, hotshot. We’re all countin’ on ya."
+							"text" : "Yaparsın kaptan. Hepimiz sana güveniyoruz."
 						},
 						{
 							"duration" : 2.0,
 							"sound" : "lorenzo_q15_02_11",
-							"text" : "Lorenzo out."
+							"text" : "Lorenzo kapatıyor."
 						}
 					],
 					"name" : "LorenzoSecondQuotaStart",
@@ -74,67 +74,67 @@
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_q15_04_01",
-							"text" : "Hey, hotshot, listen, I-"
+							"text" : "Hey kaptan, dinle, ben-"
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_q15_04_02",
-							"text" : "*Retches*"
+							"text" : "*Öğürür*"
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_q15_04_03",
-							"text" : "I think you hit a sulfur pocket or sumthin’."
+							"text" : "Sanırım bir kükürt cebine falan denk geldin."
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_q15_04_04",
-							"text" : "Vents are bringing up this awful smell and-"
+							"text" : "Bacalar berbat bir koku getiriyor ve-"
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "lorenzo_q15_04_05",
-							"text" : "I tried to breathe through my mouth alone but then I’m tastin’ it!"
+							"text" : "Sadece ağzımdan nefes almayı denedim ama bu sefer tadını alıyorum!"
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "lorenzo_q15_04_06",
-							"text" : "Loose my lugnuts, I don’t know what’s down there hotshot, but it reeks."
+							"text" : "Vay somunlarıma, aşağıda ne var bilmiyorum kaptan ama leş gibi kokuyor."
 						},
 						{
 							"duration" : 5.0,
 							"sound" : "lorenzo_q15_04_07",
-							"text" : "Like a tanker of rotten woc’s milk dropped on a pile of rotten pizza burgers."
+							"text" : "Bir tanker bozuk woc sütünü çürük pizza burger yığınının üstüne dökmüşler sanki."
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "lorenzo_q15_04_08",
-							"text" : "Then left inna sun by some rotten broccoli and pineapple peels."
+							"text" : "Sonra çürük brokoli ve ananas kabuklarıyla güneşte bırakmışlar."
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "lorenzo_q15_04_09",
-							"text" : "Before dropping a mountain of outta date pizza burgers on top!"
+							"text" : "Üstüne de bir dağ kadar tarihi geçmiş pizza burger boca etmişler!"
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_q15_04_10",
-							"text" : "But the worst part is…I think I know this smell."
+							"text" : "Ama en kötü kısmı şu... sanırım bu kokuyu tanıyorum."
 						},
 						{
 							"duration" : 2.0,
 							"sound" : "lorenzo_q15_04_11",
-							"text" : "*Retches*"
+							"text" : "*Öğürür*"
 						},
 						{
 							"duration" : 2.0,
 							"sound" : "lorenzo_q15_04_12",
-							"text" : "Sorry, hotshot. I gotta go."
+							"text" : "Kusura bakma kaptan. Kapatmam lazım."
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_q15_04_13",
-							"text" : "*Retches and gags*"
+							"text" : "*Öğürür ve tıkanır*"
 						}
 					],
 					"name" : "LorenzoSecondQuotaHalfway",
@@ -147,27 +147,27 @@
 						{
 							"duration" : 4.0,
 							"sound" : "lorenzo_q18_01_01",
-							"text" : "Grease my gear, hotshot, you got the quota already? Color me impressed!"
+							"text" : "Vay dişlilerime kaptan, kotayı şimdiden tutturdun mu? Etkilendim doğrusu!"
 						},
 						{
 							"duration" : 6.0,
 							"sound" : "lorenzo_q18_01_02",
-							"text" : "I'm getting a pretty big reading from the floor below. There's somethin' big running down there..."
+							"text" : "Alt kattan epey büyük bir sinyal alıyorum. Aşağıda büyük bir şey çalışıyor..."
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "lorenzo_q18_01_03",
-							"text" : "It's gotta be that whatchacallit Wonk station Phae was talkin' about."
+							"text" : "Phae'nin bahsettiği şu Wonk istasyonu olmalı."
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "lorenzo_q18_01_04",
-							"text" : "I say we check it out. But keep your eyes peeled. If it's anythin' like the last one..."
+							"text" : "Bence bir bakalım. Ama gözünü dört aç. Bir öncekine benziyorsa..."
 						},
 						{
 							"duration" : 2.0,
 							"sound" : "lorenzo_q18_01_05",
-							"text" : "Just be careful hotshot."
+							"text" : "Sadece dikkatli ol kaptan."
 						}
 					],
 					"name" : "LorenzoStartStation2",
@@ -188,52 +188,52 @@
 						{
 							"duration" : 2.0,
 							"sound" : "hubert_q14_03_01",
-							"text" : "Hello? Mechanic? You there?"
+							"text" : "Alo? Tamirci? Orada mısın?"
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "hubert_q14_03_02",
-							"text" : "Lorenzo’s been bellyachin’ about a stink coming up from down there."
+							"text" : "Lorenzo aşağıdan gelen bir koku yüzünden sızlanıp duruyor."
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "hubert_q14_03_03",
-							"text" : "Bet he ain’t never had to stir a compost heap, yes sir."
+							"text" : "Bahse girerim hiç kompost yığını karıştırmamıştır, valla."
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "hubert_q14_03_04",
-							"text" : "I was thinkin’ about how Lorenzo said there’s a long way to go, but…"
+							"text" : "Lorenzo'nun daha çok yol var demesini düşünüyordum da ama..."
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "hubert_q14_03_05",
-							"text" : "We’re getting out soon, right? This is just the end of the beginnin’?"
+							"text" : "Yakında çıkıyoruz, değil mi? Bu sadece başlangıcın sonu, öyle mi?"
 						},
 						{
 							"duration" : 2.0,
 							"sound" : "hubert_q14_03_06",
-							"text" : "But you gotta dig for it so…"
+							"text" : "Ama bunun için kazman lazım, yani..."
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "hubert_q14_03_07",
-							"text" : "Mechanic! This.. is.. the.. diginning!"
+							"text" : "Tamirci! Bu.. işin.. kaz.. langıcı!"
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "hubert_q14_03_08",
-							"text" : "You get it? Beginning and digging in one… *laughs*"
+							"text" : "Anladın mı? Kazmak ve başlangıç bir arada... *güler*"
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "hubert_q14_03_09",
-							"text" : "Maybe it’ll sound better with some music behind it."
+							"text" : "Belki arkasına biraz müzik koyunca daha iyi gelir."
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "hubert_q14_03_10",
-							"text" : "Alright, Lorenzo’s retchin’. I’ll call you back."
+							"text" : "Neyse, Lorenzo öğürüyor. Sonra ararım."
 						}
 					],
 					"name" : "HubertSecondQuotaDigging",
@@ -254,37 +254,37 @@
 						{
 							"duration" : 2.0,
 							"sound" : "phae_q15_05_01",
-							"text" : "Woah!"
+							"text" : "Vay!"
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "phae_q15_05_02",
-							"text" : "You got that elevator runnin’ already?"
+							"text" : "Şu asansörü çoktan çalıştırdın mı?"
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "phae_q15_05_03",
-							"text" : "Good golly, dynamo, is there nothin’ you can’t do?"
+							"text" : "Vay canına dinamo, yapamayacağın şey var mı?"
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "phae_q15_05_04",
-							"text" : "I’ve been manning the detector while Lorenzo’s been…indisposed."
+							"text" : "Lorenzo... rahatsızken dedektörün başında ben duruyorum."
 						},
 						{
 							"duration" : 5.0,
 							"sound" : "phae_q15_05_05",
-							"text" : "That core signature’s been actin’ weird. Gotta be connected to ‘Grabber’, for sure."
+							"text" : "O çekirdek sinyali tuhaf davranıyor. Kesin 'Kapan' ile bağlantılı."
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "phae_q15_05_06",
-							"text" : "I guess there’s only one way to find out, isn’t there?"
+							"text" : "Sanırım öğrenmenin tek bir yolu var, değil mi?"
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "phae_q15_05_07",
-							"text" : "Go get ‘em, dynamo, we’re right behind you!"
+							"text" : "Göster onlara dinamo, hemen arkandayız!"
 						}
 					],
 					"name" : "PhaeQuotaComplete",
@@ -297,52 +297,52 @@
 						{
 							"duration" : 2.0,
 							"sound" : "phae_q17_02_01",
-							"text" : "Dynamo, there you are!"
+							"text" : "Dinamo, işte buradasın!"
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "phae_q17_02_02",
-							"text" : "Listen, me and my crew were going through Lorenzo’s plans."
+							"text" : "Dinle, ekibimle Lorenzo'nun planlarını inceliyorduk."
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "phae_q17_02_03",
-							"text" : "We checked them against the maps we salvaged from ‘Grabber’."
+							"text" : "Onları 'Kapan'dan kurtardığımız haritalarla karşılaştırdık."
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "phae_q17_02_04",
-							"text" : "Turns out, the mining station we found was the first…of two."
+							"text" : "Meğer bulduğumuz maden istasyonu iki taneden ilkiymiş."
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "phae_q17_02_05",
-							"text" : "Guess it was just a secondary hub, labelled as 'Staging'."
+							"text" : "Sanırım sadece ikincil bir merkezmiş, 'Hazırlık' diye etiketlenmiş."
 						},
 						{
 							"duration" : 5.0,
 							"sound" : "phae_q17_02_06",
-							"text" : "Whatever that means. But the important thing is: it’s bigger and it’s better equipped."
+							"text" : "Her ne demekse. Ama önemli olan şu: daha büyük ve daha iyi donatılmış."
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "phae_q17_02_07",
-							"text" : "Gyro-core could be in there. Or some Wonk mainframe."
+							"text" : "Jiro-çekirdeği orada olabilir. Ya da bir Wonk ana bilgisayarı."
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "phae_q17_02_08",
-							"text" : "In any case, we think you oughta take a look."
+							"text" : "Her hâlükârda bence bir bakmalısın."
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "phae_q17_02_09",
-							"text" : "Worst case scenario, we just take whatever ain’t nailed down then keep digging."
+							"text" : "En kötü ihtimalle sökebildiğimiz her şeyi alır, kazmaya devam ederiz."
 						},
 						{
 							"duration" : 2.0,
 							"sound" : "phae_q17_02_10",
-							"text" : "Good luck, dynamo!"
+							"text" : "Bol şans dinamo!"
 						}
 					],
 					"name" : "PhaeUndergroundStation2Hint",

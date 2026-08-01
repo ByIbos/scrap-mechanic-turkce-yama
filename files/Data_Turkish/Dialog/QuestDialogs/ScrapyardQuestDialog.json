@@ -11,27 +11,27 @@
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_q16_01_01",
-							"text" : "Well I’ll be a dolly’s uncle. The elevator’s stuck."
+							"text" : "Vay be. Asansör sıkıştı."
 						},
 						{
 							"duration" : 5.0,
 							"sound" : "lorenzo_q16_01_02",
-							"text" : "There’s somethin’ in the shaft. It’s HUGE and sufferin’ sprocket, it stinks!"
+							"text" : "Kuyuda bir şey var. KOCAMAN ve amanın, leş gibi kokuyor!"
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "lorenzo_q16_01_03",
-							"text" : "You gotta get outta there, hotshot. I’ll force the doors."
+							"text" : "Oradan çıkman lazım kaptan. Kapıları zorlayacağım."
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "lorenzo_q16_01_04",
-							"text" : "Looks like you’re on an interim floor. Looks like maintenance or somethin’."
+							"text" : "Ara katta gibisin. Bakım katı falan olmalı."
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "lorenzo_q16_01_05",
-							"text" : "Get out there, unclog the shaft, okay? We can’t go down otherwise."
+							"text" : "Çık oradan, kuyuyu aç, tamam mı? Yoksa aşağı inemeyiz."
 						}
 					],
 					"name" : "ElevatorStuck",
@@ -44,17 +44,17 @@
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_q16_02_01",
-							"text" : "Lob my lugnuts, it’s that Trashbot again!"
+							"text" : "Vay canına, yine o Çöpbot!"
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_q16_02_02",
-							"text" : "I’d recognize that stench anywhere!"
+							"text" : "O kokuyu her yerde tanırım!"
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "lorenzo_q16_02_03",
-							"text" : "Scrap’im up, hotshot! You show that clanker what for, Lorenzo style!"
+							"text" : "Hurdaya çevir onu kaptan! Göster o tenekeye gününü, Lorenzo usulü!"
 						}
 					],
 					"name" : "LorenzoTrashbotReaction",
@@ -67,32 +67,32 @@
 						{
 							"duration" : 5.0,
 							"sound" : "lorenzo_q16_03_01",
-							"text" : "Suffering sprockets, hotshot, is it done? I could hear the fight all the way up here."
+							"text" : "Amanın kaptan, bitti mi? Kavgayı ta buradan duydum."
 						},
 						{
 							"duration" : 2.0,
 							"sound" : "lorenzo_q16_03_02",
-							"text" : "It’s gone? Mother o’ mallets, it’s gone!"
+							"text" : "Gitti mi? Vay anasına, gitmiş!"
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "lorenzo_q16_03_03",
-							"text" : "Wonder how it ended up here. Last we saw it, it was on top of the Warehouse."
+							"text" : "Buraya nasıl düştü acaba. En son gördüğümüzde Depo'nun tepesindeydi."
 						},
 						{
 							"duration" : 2.0,
 							"sound" : "lorenzo_q16_03_04",
-							"text" : "Now that’s a headscratcher, hotshot."
+							"text" : "İşte bu kafa karıştırıcı kaptan."
 						},
 						{
 							"duration" : 6.0,
 							"sound" : "lorenzo_q16_03_05",
-							"text" : "But hey, look at the bright side: all that fightin’ musta knocked the piled trash loose. We can take the elevator again."
+							"text" : "Ama iyi tarafından bak: o kadar kavgada yığılı çöpler gevşemiş olmalı. Yine asansöre binebiliriz."
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "lorenzo_q16_03_06",
-							"text" : "Don’t stop, hotshot. We’re close. I can feel it in my guts. Keep goin’!"
+							"text" : "Durma kaptan. Yaklaştık. İçime doğuyor. Devam et!"
 						}
 
 					],
@@ -114,62 +114,62 @@
 						{
 							"duration" : 3.0,
 							"sound" : "hubert_q17_01_01",
-							"text" : "I been thinkin’. About how that trashbot ended up there."
+							"text" : "Düşünüyordum da. O çöpbotun oraya nasıl düştüğünü."
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "hubert_q17_01_02",
-							"text" : "Could be it dragged itself to a repair station, where rogue clankers put it back together."
+							"text" : "Belki kendini bir tamir istasyonuna sürüklemiştir, başıboş tenekeler de onu toplamıştır."
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "hubert_q17_01_03",
-							"text" : "Was probably fixin’ to get its revenge, until you blew up the Warehouse."
+							"text" : "Muhtemelen intikam peşindeydi, ta ki sen Depo'yu havaya uçurana kadar."
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "hubert_q17_01_04",
-							"text" : "Which caused a minor earthquake that trapped it down here."
+							"text" : "Bu da küçük bir deprem yarattı ve onu buraya hapsetti."
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "hubert_q17_01_05",
-							"text" : "Stuck with no power, left to stew in its hate, plottin’ its revenge."
+							"text" : "Elektriksiz kalmış, nefretiyle kavrulup intikamını planlamış."
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "hubert_q17_01_06",
-							"text" : "Then, of course, you came in and that was that."
+							"text" : "Sonra tabii sen geldin ve iş bitti."
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "hubert_q17_01_07",
-							"text" : "Then again, I’m jes’ guessin’. Coulda been anythin’ really."
+							"text" : "Gerçi bunlar tahmin. Her şey olabilir aslında."
 						},
 						{
 							"duration" : 2.0,
 							"sound" : "hubert_q17_01_08",
-							"text" : "Unless it wasn’t…"
+							"text" : "Tabii öyle değilse..."
 						},
 						{
 							"duration" : 2.0,
 							"sound" : "hubert_q17_01_09",
-							"text" : "Shucks, I’m just kiddin"
+							"text" : "Şaka şaka, dalga geçiyorum"
 						},
 						{
 							"duration" : 2.0,
 							"sound" : "hubert_q17_01_10",
-							"text" : "Or am I?"
+							"text" : "Yoksa geçmiyor muyum?"
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "hubert_q17_01_11",
-							"text" : "Anyway, no reason mullin’ over rotten beets."
+							"text" : "Neyse, boş şeyleri kafaya takmanın anlamı yok."
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "hubert_q17_01_12",
-							"text" : "Let's keep filling that vault so we can go deeper in to the mine!"
+							"text" : "Hadi kasayı doldurmaya devam edelim de madende daha derine inebilelim!"
 						}
 					],
 					"name" : "HubertScrapyardComplete",

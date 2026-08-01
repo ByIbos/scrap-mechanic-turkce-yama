@@ -11,47 +11,47 @@
 						{
 							"duration" : 4.0,
 							"sound" : "hubert_q02_01_01",
-							"text" : "Hello? Are the bots gone? Thunderation, I knew you could do it!"
+							"text" : "Alo? Botlar gitti mi? Vay anasına, yapabileceğini biliyordum!"
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "hubert_q02_01_02",
-							"text" : "Heck, we could hear you goin' at it all the way from here. I'll let the others know the coast is clear."
+							"text" : "Vallahi buradan bile senin gürültünü duyduk. Diğerlerine ortalığın temiz olduğunu söyleyeyim."
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "hubert_q02_01_03",
-							"text" : "By gum, it's good to be out in the open. If only we had somethin' to eat besides sunshakes…"
+							"text" : "Amanın, açık havaya çıkmak ne güzel. Bir de güneş kokteylinden başka yiyecek bir şeyimiz olsa..."
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "hubert_q02_01_04",
-							"text" : "Now I'm not one to complain. Them sunshakes done wonders for my figure. But the others…"
+							"text" : "Şikâyetçi değilim ha. O kokteyller formuma iyi geldi. Ama diğerleri..."
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "hubert_q02_01_05",
-							"text" : "They want something they can sink their teeth in, see. Something big and juicy that doesn't need any cooking."
+							"text" : "Dişlerini geçirebilecekleri bir şey istiyorlar. İri, sulu ve pişirmeye gerek olmayan bir şey."
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "hubert_q02_01_06",
-							"text" : "Also, the peeler's busted so it's gotta be something they can eat straight away. Now what kinda veg's got all that?"
+							"text" : "Ayrıca soyucu da bozuk, yani hemen yenebilecek bir şey olmalı. Hangi sebze bunların hepsini karşılar ki?"
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "hubert_q02_01_07",
-							"text" : "I know! How about some tomatoes? The biggest, reddest ones you can find. Think you can handle it?"
+							"text" : "Buldum! Domates nasıl olur? Bulabildiğin en iri, en kırmızısından. Halledebilir misin dersin?"
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "hubert_q02_01_08",
-							"text" : "Aw shucks, what am I saying? Of course you can. And besides, we're gonna make it worth your while."
+							"text" : "Amanın, ben ne diyorum? Tabii ki halledersin. Hem karşılıksız da bırakmayacağız."
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "hubert_q02_01_09",
-							"text" : "Signin' out now. See you soon!"
+							"text" : "Kapatıyorum. Yakında görüşürüz!"
 						}
 					],
 					"name" : "ClearRuinsReturn",
@@ -64,58 +64,58 @@
 						{
 							"duration" : 5.0,
 							"sound" : "hubert_q02_02_01",
-							"text" : "Hello? You at the packing station yet? You are! Thunderation, that was fast!"
+							"text" : "Alo? Paketleme istasyonuna vardın mı? Varmışsın! Vay be, ne çabuk!"
 						},
 						{
 							"duration" : 5.0,
 							"sound" : "hubert_q02_02_02",
-							"text" : "You ever used one of these before? It's so easy, you could do it blindfolded."
+							"text" : "Daha önce bunlardan kullandın mı hiç? O kadar kolay ki gözün kapalı bile yaparsın."
 						},
 						{
 							"duration" : 5.0,
 							"sound" : "hubert_q02_02_03",
-							"text" : "What you need to do is stuff the produce on one end until it's full."
+							"text" : "Tek yapman gereken bir ucundan ürünü doldurmak, dolana kadar."
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "hubert_q02_02_04",
-							"text" : "When it is it'll pack them up, lickety split!"
+							"text" : "Dolduğunda hepsini şak diye paketleyiverir!"
 						},
 						{
 							"duration" : 5.0,
 							"sound" : "hubert_q02_02_05",
-							"text" : "You just gotta grow it first. Thank the stars these are Wonk brand tomatoes. They grow in a jiffy."
+							"text" : "Önce yetiştirmen lazım tabii. Şükür ki bunlar Wonk marka domates. Göz açıp kapayıncaya kadar büyürler."
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "hubert_q02_02_06",
-							"text" : "Yes sir, I pay my fees for wonders like this."
+							"text" : "Evet efendim, ben aidatlarımı böyle harikalar için ödüyorum."
 						},
 						{
 							"duration" : 5.0,
 							"sound" : "hubert_q02_02_07",
-							"text" : "Just uh, mind the Farmbot DRM. See, the License Agreement says you ain't supposed to grow things yourself."
+							"text" : "Ama şey, Farmbot DRM'ine dikkat et. Lisans Sözleşmesi'ne göre kendi başına bir şey yetiştirmemen gerekiyor."
 						},
 						{
 							"duration" : 5.0,
 							"sound" : "hubert_q02_02_08",
-							"text" : "And since the bots went all murdery, they uh, tend to use force to make sure of that. The deadly kind."
+							"text" : "Botlar da katil kesildiğinden beri bunu, şey, zor kullanarak sağlıyorlar. Ölümcül türden."
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "hubert_q02_02_09",
-							"text" : "Guess we shoulda read the fine print before acceptin' huh?"
+							"text" : "Kabul etmeden önce küçük yazıları okumamız gerekirdi herhâlde, ne dersin?"
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "hubert_q02_02_10",
-							"text" : "Anyway, make sure to secure your perimeter before you go a-plantin', alright?"
+							"text" : "Neyse, ekime başlamadan önce çevreni sağlama al, tamam mı?"
 						},
 						{
 							"callback" : "cl_e_onDialogEnd",
 							"duration" : 4.0,
 							"sound" : "hubert_q02_02_11",
-							"text" : "Good luck, Wonk man! We're all countin' on ya!"
+							"text" : "Bol şans Wonk elemanı! Hepimiz sana güveniyoruz!"
 						}
 					],
 					"name" : "ThatsAPackingStation",

@@ -12,42 +12,42 @@
 						{
 							"duration" : 3.0,
 							"sound" : "hubert_c01_02_01",
-							"text" : "Thunderation, that woc calf’s still with you?"
+							"text" : "Vay anasına, o woc buzağısı hâlâ yanında mı?"
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "hubert_c01_02_02",
-							"text" : "You musta made a real impression on it."
+							"text" : "Onu iyi etkilemiş olmalısın."
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "hubert_c01_02_03",
-							"text" : "Then again, that’s what you do, ain’t that right?"
+							"text" : "Gerçi sen zaten hep öyle yaparsın, değil mi?"
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "hubert_c01_02_04",
-							"text" : "You know, you can put that calf to good use."
+							"text" : "Biliyor musun, o buzağıyı işe yarar hâle getirebilirsin."
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "hubert_c01_02_05",
-							"text" : "I know he’s too small to ride, but he could carry his own weight."
+							"text" : "Binmek için fazla küçük, biliyorum ama kendi yükünü taşıyabilir."
 						},
 						{
 							"duration" : 5.0,
 							"sound" : "hubert_c01_02_06",
-							"text" : "Or at least a sandwich. Heck, he could feed it to you when the chips are down."
+							"text" : "Ya da en azından bir sandviç. Hatta işler kötüye gidince onu sana yedirebilir."
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "hubert_c01_02_07",
-							"text" : "How bout that, little calf? Would ya like that?"
+							"text" : "Ne dersin küçük buzağı? Hoşuna gider mi?"
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "hubert_c01_02_08",
-							"text" : "You take care of the Mechanic, y’hear? Now git along!"
+							"text" : "Tamirci'ye iyi bak, duydun mu? Hadi bakalım!"
 						}
 					],
 					"name" : "hubert_babywoc",
@@ -69,52 +69,52 @@
 						{
 							"duration" : 4.0,
 							"sound" : "hubert_c02_02_01",
-							"text" : "Hey, uh, Mechanic. I see you’re loaded with some…real strange stuff."
+							"text" : "Hey, şey, Tamirci. Bakıyorum üstün cidden... tuhaf şeylerle dolu."
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "hubert_c02_02_02",
-							"text" : "You even know what’s that you’re carryin’?"
+							"text" : "Ne taşıdığını biliyor musun bari?"
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "hubert_c02_02_03",
-							"text" : "You don’t? Butternuts!"
+							"text" : "Bilmiyor musun? Amanın!"
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "hubert_c02_02_04",
-							"text" : "That there’s solid gem. Worth its weight in gold. No, double gold!"
+							"text" : "O som mücevher. Ağırlığınca altın eder. Yok, çifte altın!"
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "hubert_c02_02_05",
-							"text" : "What do you mean you ain’t never heard of double gold?"
+							"text" : "Ne demek çifte altını hiç duymadın?"
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "hubert_c02_02_06",
-							"text" : "Yes, it’s a thing, now hush."
+							"text" : "Evet, böyle bir şey var, şimdi sus bakalım."
 						},
 						{
 							"duration" : 5.0,
 							"sound" : "hubert_c02_02_07",
-							"text" : "You’re carryin’ some real fancy stuff around. Kinda stuff that could make you rich without much hassle."
+							"text" : "Cidden kıymetli şeyler taşıyorsun. Seni fazla uğraştırmadan zengin edecek cinsten."
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "hubert_c02_02_08",
-							"text" : "If I were you,I wouldn’t lug them around too much, you hear?"
+							"text" : "Yerinde olsam onları öyle ortalıkta gezdirmezdim, duydun mu?"
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "hubert_c02_02_09",
-							"text" : "You best get ‘em out of your vehicle and in the bank, ‘fore anyone knows you got ‘em."
+							"text" : "Kimse elinde olduğunu öğrenmeden aracından çıkarıp bankaya koysan iyi olur."
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "hubert_c02_02_10",
-							"text" : "You take care out there."
+							"text" : "Dışarıda dikkatli ol."
 						}
 					],
 					"name" : "hubert_artifacts",
@@ -136,47 +136,47 @@
 						{
 							"duration" : 3.0,
 							"sound" : "hubert_c03_01_01",
-							"text" : "Don’t you take one step closer! You see that clanker over there?"
+							"text" : "Bir adım daha atma sakın! Şu tenekeyi görüyor musun?"
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "hubert_c03_01_02",
-							"text" : "Yeah, that angry red one. Ain’t ever seen one of those before, have ya?"
+							"text" : "Evet, şu kızgın kırmızı olanı. Daha önce hiç görmemiştin, değil mi?"
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "hubert_c03_01_03",
-							"text" : "I know it looks like a Totebot, but it ain’t so."
+							"text" : "Totebot'a benziyor, biliyorum ama öyle değil."
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "hubert_c03_01_04",
-							"text" : "That chassis is filled to the brim with explosives."
+							"text" : "O kasa tepesine kadar patlayıcı dolu."
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "hubert_c03_01_05",
-							"text" : "Second you go near it…KABLOOEY!"
+							"text" : "Yaklaştığın saniye... GÜÜÜM!"
 						},
 						{
 							"duration" : 5.0,
 							"sound" : "hubert_c03_01_06",
-							"text" : "Before you know it, you’re halfway to the stratosphere wonderin’ where the ground went."
+							"text" : "Bir bakmışsın stratosferin yarısına varmış, yer nereye gitti diye düşünüyorsun."
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "hubert_c03_01_07",
-							"text" : "You best pick at it from a distance, you hear?"
+							"text" : "Ona uzaktan asılsan iyi olur, duydun mu?"
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "hubert_c03_01_08",
-							"text" : "Better yet, just drive around it. Or don’t go near it at all."
+							"text" : "Daha iyisi, etrafından dolaş. Ya da hiç yaklaşma."
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "hubert_c03_01_09",
-							"text" : "It’s what I’d do, anyway."
+							"text" : "Ben olsam öyle yapardım."
 						}
 					],
 					"name" : "hubert_totebot",
@@ -198,32 +198,32 @@
 						{
 							"duration" : 3.0,
 							"sound" : "hubert_bc05_01_01",
-							"text" : "Oh the...mayo gets onto the...baguette…"
+							"text" : "Ah... mayonez... bagete sürülür..."
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "hubert_bc05_01_02",
-							"text" : "The wok steak gets layered on the...mayo..."
+							"text" : "Woc biftek... mayonezin üstüne... dizilir..."
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "hubert_bc05_01_03",
-							"text" : "The beets get slapped onto the...wok steak...with a slice of tomato on...top!"
+							"text" : "Pancarlar... woc bifteğin üstüne... konur... üstüne de bir dilim domates!"
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "hubert_bc05_01_04",
-							"text" : "Huh huh huh."
+							"text" : "Hı hı hı."
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "hubert_bc05_01_05",
-							"text" : "Oh I wish that I had a...cookbot...would be nice if I had a...cookbot!"
+							"text" : "Ah keşke bir... aşçıbotum olsa... bir aşçıbotum olsa ne güzel olurdu!"
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "hubert_bc05_01_06",
-							"text" : "Now I wait for the oven to go…"
+							"text" : "Şimdi fırının bitmesini bekliyorum..."
 						},
 						{
 							"duration" : 3.0,
@@ -233,12 +233,12 @@
 						{
 							"duration" : 4.0,
 							"sound" : "hubert_bc05_01_08",
-							"text" : "...and I can stuff...my fa-dag nabbit, I musta butt dialed with my phone!"
+							"text" : "...ve ağzıma tıkabi- hay aksi, telefonu yanlışlıkla aramış olmalıyım!"
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "hubert_bc05_01_09",
-							"text" : "Thunderation, that’s embarrassin’, real sorry about that…"
+							"text" : "Vay be, ne utanç verici, kusura bakma..."
 						}
 					],
 					"name" : "hubert_bonus_1",
@@ -260,57 +260,57 @@
 						{
 							"duration" : 5.0,
 							"sound" : "hubert_bc06_01_01",
-							"text" : "Sorry to bother ya about this. Didn’t call you at a bad time, did I? ‘Course I didn’t."
+							"text" : "Bununla rahatsız ettiğim için kusura bakma. Kötü bir zamanda aramadım, değil mi? Tabii ki aramadım."
 						},
 						{
 							"duration" : 6.0,
 							"sound" : "hubert_bc06_01_02",
-							"text" : "It’s just…I’ve been reminiscin’ lately, about the old Wonk bots. Those were some pieces of work, let me tell ya."
+							"text" : "Şey... son zamanlarda eski Wonk botlarını anıyorum. Amma iş görürlerdi, sana diyeyim."
 						},
 						{
 							"duration" : 5.0,
 							"sound" : "hubert_bc06_01_03",
-							"text" : "You know they couldn’t see cardboard? By gum, they couldn’t see it, couldn’t even get through it."
+							"text" : "Kartonu göremediklerini biliyor muydun? Vallahi göremezlerdi, içinden geçemezlerdi bile."
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "hubert_bc06_01_04",
-							"text" : "You know what we used to do, to get rid of them? Make rows of cardboard ‘round our crops."
+							"text" : "Onlardan kurtulmak için ne yapardık biliyor musun? Ekinlerimizin etrafına karton sıralar dizerdik."
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "hubert_bc06_01_05",
-							"text" : "The bots couldn’t get near it!"
+							"text" : "Botlar yaklaşamazdı bile!"
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "hubert_bc06_01_06",
-							"text" : "Hoo-ey, they’d bump against it till their batteries gave out and had to be dragged back to re-charge."
+							"text" : "Vay be, pilleri bitene kadar ona toslar dururlardı, sonra şarj için sürüklenip götürülürlerdi."
 						},
 						{
 							"duration" : 5.0,
 							"sound" : "hubert_bc06_01_07",
-							"text" : "‘Course, sometimes the retrieval bots would bump onto the cardboard and it would start all over again!"
+							"text" : "Tabii bazen toplayıcı botlar da kartona toslardı ve iş baştan başlardı!"
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "hubert_bc06_01_08",
-							"text" : "Thunderation, we’d have a real laugh about it. Looks like Wonk fixed it at some point but I’m stockpilin’ just in case."
+							"text" : "Vay be, epey gülerdik buna. Wonk bir noktada düzeltmiş gibi ama ben yine de stok yapıyorum."
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "hubert_bc06_01_09",
-							"text" : "You never know what might come back with an update."
+							"text" : "Bir güncellemeyle neyin geri geleceği belli olmaz."
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "hubert_bc06_01_10",
-							"text" : "By golly, look at the time. Looks like I’ll have ta cut this short."
+							"text" : "Amanın, saate bak. Kısa kesmem gerekecek galiba."
 						},
 						{
 							"duration" : 2.0,
 							"sound" : "hubert_bc06_01_11",
-							"text" : "Be careful out there, you hear?"
+							"text" : "Dışarıda dikkatli ol, duydun mu?"
 						}
 					],
 					"name" : "hubert_bonus_2",
@@ -332,57 +332,57 @@
 						{
 							"duration" : 4.0,
 							"sound" : "hubert_bc07_01_01",
-							"text" : "Mechanic? You there? ‘Course you are. You know, I been thinkin’ lately."
+							"text" : "Tamirci? Orada mısın? Tabii ki oradasın. Biliyor musun, son zamanlarda düşünüyorum da."
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "hubert_bc07_01_02",
-							"text" : "I didn’t mean to be a broccoli man. My pappy was a beet man, like his pappy before ‘im."
+							"text" : "Brokoli adamı olmak gibi bir niyetim yoktu. Babam pancar adamıydı, onun babası da öyle."
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "hubert_bc07_01_03",
-							"text" : "Thunderation, we were beet men all the way back to caveman times."
+							"text" : "Vay be, mağara adamı zamanlarına kadar hep pancar adamıydık."
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "hubert_bc07_01_04",
-							"text" : "We’d make ‘em big and we’d make ‘em red as a baboon’s butt."
+							"text" : "Onları kocaman yetiştirirdik, hem de babun kıçı gibi kıpkırmızı."
 						},
 						{
 							"duration" : 5.0,
 							"sound" : "hubert_bc07_01_05",
-							"text" : "Until Wonk got the patent on beets, not that I’m complaining. The freer the market, the freer the people."
+							"text" : "Ta ki Wonk pancarın patentini alana kadar; şikâyet ettiğimden değil. Piyasa ne kadar özgürse insanlar da o kadar özgür."
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "hubert_bc07_01_06",
-							"text" : "But by gum, can you think of anything more ridiculous than a beet patent?"
+							"text" : "Ama vallahi, pancar patentinden daha saçma bir şey düşünebiliyor musun?"
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "hubert_bc07_01_07",
-							"text" : "Anyway, the law is the law and we had to take whatever they’d give us."
+							"text" : "Neyse, kanun kanundur, ne verdilerse onu almak zorunda kaldık."
 						},
 						{
 							"duration" : 5.0,
 							"sound" : "hubert_bc07_01_08",
-							"text" : "So when I couldn’t make the payments for the beet subscription well...I went with the next best thing."
+							"text" : "Pancar aboneliğinin taksitlerini ödeyemeyince de... en yakın alternatife geçtim."
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "hubert_bc07_01_09",
-							"text" : "Sure am glad my pappy ain’t around to see it. Would have plum broke his heart."
+							"text" : "İyi ki babam bunu görecek kadar yaşamadı. Kalbi kırılırdı."
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "hubert_bc07_01_10",
-							"text" : "Look at me, cryin’ over spilt sunshakes, by golly. I’m gonna have to go."
+							"text" : "Bak şu hâlime, dökülen güneş kokteylinin ardından ağlıyorum. Kapatmam lazım."
 						},
 						{
 							"duration" : 2.0,
 							"sound" : "hubert_bc07_01_11",
-							"text" : "Good luck out there."
+							"text" : "Dışarıda bol şans."
 						}
 					],
 					"name" : "hubert_bonus_3",
@@ -404,52 +404,52 @@
 						{
 							"duration" : 4.0,
 							"sound" : "hubert_bc08_01_01",
-							"text" : "Mechanic? Hello? I had this idea I just gotta share with you. Now hear me out: scareclanks."
+							"text" : "Tamirci? Alo? Aklıma bir fikir geldi, seninle paylaşmam lazım. Şimdi beni dinle: korkutenekeler."
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "hubert_bc08_01_02",
-							"text" : "Now before you say nothin’, hear me out: I know we ain’t getting off this rock for a while."
+							"text" : "Bir şey demeden önce beni bir dinle: bir süre bu kayalıktan gidemeyeceğimizi biliyorum."
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "hubert_bc08_01_03",
-							"text" : "And I know that the bots ain’t the smartest tools in the workshop."
+							"text" : "Botların da atölyedeki en akıllı alet olmadığını biliyorum."
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "hubert_bc08_01_04",
-							"text" : "So maybe, instead of breaking them apart we could...scare ‘em off. "
+							"text" : "Belki onları parçalamak yerine... korkutup kaçırabiliriz."
 						},
 						{
 							"duration" : 5.0,
 							"sound" : "hubert_bc08_01_05",
-							"text" : "Just pile a bunch of bot parts on a frame, set it up in the middle of a field, with a big ol’ wrench in its hand."
+							"text" : "Bir kasnağın üstüne bir yığın bot parçası yığarsın, tarlanın ortasına dikersin, eline de kocaman bir İngiliz anahtarı verirsin."
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "hubert_bc08_01_06",
-							"text" : "Thunderation, how are they gonna tell it ain’t real? They can’t! *chuckles*"
+							"text" : "Vay be, gerçek olmadığını nasıl anlayacaklar? Anlayamazlar! *kıkırdar*"
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "hubert_bc08_01_07",
-							"text" : "You wanna know how I know? I went out and tested it."
+							"text" : "Nereden mi biliyorum? Gidip denedim."
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "hubert_bc08_01_08",
-							"text" : "Yes sir, I set one up downhill and I can see them running away from it like a buncha scared little chi-"
+							"text" : "Evet efendim, yamacın aşağısına bir tane diktim ve korkmuş küçük civcivler gibi ondan kaçtıklarını görüyor-"
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "hubert_bc08_01_09",
-							"text" : "Huh. They just blew it up. I guess I’ll leave the bot-handling to the professionals."
+							"text" : "Hı. Havaya uçurdular. Bot işlerini profesyonellere bırakayım ben."
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "hubert_bc08_01_10",
-							"text" : "Keep an eye out for me, okay?"
+							"text" : "Benim için gözünü dört aç, tamam mı?"
 						}
 					],
 					"name" : "hubert_bonus_4",

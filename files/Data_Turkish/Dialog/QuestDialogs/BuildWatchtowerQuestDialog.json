@@ -11,22 +11,22 @@
 						{
 							"duration" : 3.0,
 							"sound" : "hubert_q05_01_01",
-							"text" : "By golly, I realized I never got to thank you!"
+							"text" : "Vay canına, sana teşekkür bile edemediğimi fark ettim!"
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "hubert_q05_01_02",
-							"text" : "Yes siree bob if it weren't for you, we’d have probably gone worse’n hungry."
+							"text" : "Valla billa sen olmasaydın açlıktan beter olurduk."
 						},
 						{
 							"duration" : 5.0,
 							"sound" : "hubert_q05_01_03",
-							"text" : "Now I hate to be buggin' you like this all the time, but there's somethin' I gotta ask you."
+							"text" : "Sürekli başını şişirmek istemem ama sana soracağım bir şey var."
 						},
 						{
 							"duration" : 5.0,
 							"sound" : "hubert_q05_01_04",
-							"text" : "It's uh, not the kinda thing I can go over on the phone so, uh, just hop on over when you can."
+							"text" : "Yani, telefonda konuşulacak cinsten değil, o yüzden müsait olunca bir uğrayıver."
 						}
 					],
 					"name" : "Start",
@@ -39,67 +39,67 @@
 						{
 							"duration" : 3.0,
 							"sound" : "hubert_q05_02_01",
-							"text" : "There's our fav'rite Mechanic!"
+							"text" : "İşte en sevdiğimiz Tamirci!"
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "hubert_q05_02_02",
-							"text" : "So here's the thing..."
+							"text" : "Şöyle ki..."
 						},
 						{
 							"duration" : 6.0,
 							"sound" : "hubert_q05_02_03",
-							"text" : "Times like these, I miss my little watchtower. Bots tore it apart when they went a-stompin'."
+							"text" : "Böyle zamanlarda küçük gözetleme kulemi özlüyorum. Botlar geçerken paramparça etmişti."
 						},
 						{
 							"duration" : 5.0,
 							"sound" : "hubert_q05_02_04",
-							"text" : "Sure it was a hunk of junk, but it was my hunk of junk, you know?"
+							"text" : "Tamam, döküntünün tekiydi ama benim döküntümdü, anlarsın ya?"
 						},
 						{
 							"duration" : 6.0,
 							"sound" : "hubert_q05_02_05",
-							"text" : "Made it outta the Wonk-regulated kit, followed the company instructions an' everythin'."
+							"text" : "Wonk onaylı setten yapmıştım, şirketin talimatlarına da harfiyen uymuştum."
 						},
 						{
 							"duration" : 5.0,
 							"sound" : "hubert_q05_02_06",
-							"text" : "It would mean the world to me if I could put it back together…"
+							"text" : "Onu tekrar ayağa kaldırabilsem dünyalar benim olurdu..."
 						},
 						{
 							"duration" : 6.0,
 							"sound" : "hubert_q05_02_07",
-							"text" : "But I’m just a tiller and a gardener. Don’t got me no fancy wrenches or no training, no sir…"
+							"text" : "Ama ben sadece bir çiftçiyim. Ne süslü anahtarlarım var ne de eğitimim, yok efendim..."
 						},
 						{
 							"duration" : 6.0,
 							"sound" : "hubert_q05_02_08",
-							"text" : "Why if I did, bet I could be done in a jiffy! Say, I bet you could do it in two shakes of a woc’s tail!"
+							"text" : "Olsaydı bahse girerim çarçabuk bitirirdim! Sen zaten göz açıp kapayıncaya kadar hallederdin!"
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "hubert_q05_02_09",
-							"text" : "How about it?"
+							"text" : "Ne dersin?"
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "hubert_q05_02_10",
-							"text" : "You'll do it? Thunderation, you're a life saver!"
+							"text" : "Yapacak mısın? Vay be, hayat kurtarıyorsun!"
 						},
 						{
 							"duration" : 5.0,
 							"sound" : "hubert_q05_02_11",
-							"text" : "I went ahead and...drew up some plans. Nothin’ too fancy, hint of a hint of a blueprint."
+							"text" : "Ben de... birkaç plan çizdim. Öyle abartı bir şey değil, plan kırıntısının kırıntısı."
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "hubert_q05_02_12",
-							"text" : "Should help you get it done in a flash."
+							"text" : "Bir çırpıda bitirmene yardım eder."
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "hubert_q05_02_13",
-							"text" : "Come on, I’ll make it worth your while…"
+							"text" : "Hadi gel, karşılıksız bırakmam..."
 						}
 					],
 					"name" : "MeetHubert",
@@ -112,47 +112,47 @@
 						{
 							"duration" : 4.0,
 							"sound" : "hubert_q05_03_01",
-							"text" : "*Whistles* Whoo-ee! Would you look at that!"
+							"text" : "*Islık çalar* Vay anasına! Şuna bak sen!"
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "hubert_q05_03_02",
-							"text" : "Yes siree, now that's a place where I can stretch my legs."
+							"text" : "Valla işte şimdi ayaklarımı uzatabileceğim bir yer oldu."
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "hubert_q05_03_03",
-							"text" : "You earned this one and then some."
+							"text" : "Bunu fazlasıyla hak ettin."
 						},
 						{
 							"duration" : 6.0,
 							"sound" : "hubert_q05_03_04",
-							"text" : "See this? New and improved Spud Gun. My own design. Single fire rate, improved range."
+							"text" : "Şunu görüyor musun? Yeni ve geliştirilmiş Patates Silahı. Kendi tasarımım. Tek atış, uzun menzil."
 						},
 						{
 							"duration" : 6.0,
 							"sound" : "hubert_q05_03_05",
-							"text" : "Zero reload time, too: simply attach the feed to your backpack and watch those potatoes fly!"
+							"text" : "Doldurma süresi de sıfır: besleme hortumunu sırt çantana tak ve patateslerin uçuşunu izle!"
 						},
 						{
 							"duration" : 5.0,
 							"sound" : "hubert_q05_03_06",
-							"text" : "As for firepower? Them tubers can shoot through some walls, yes sir."
+							"text" : "Ateş gücü mü? O patatesler bazı duvarları delip geçer, valla."
 						},
 						{
 							"duration" : 5.0,
 							"sound" : "hubert_q05_03_07",
-							"text" : "You hit a bot with a couple of these and they're off to the scrap yard!"
+							"text" : "Bir bota bunlardan birkaç tane yedir, doğru hurdalığa!"
 						},
 						{
 							"duration" : 5.0,
 							"sound" : "hubert_q05_03_08",
-							"text" : "But look at me flappin' my gums. Here's the schematic. I know you're gonna need it."
+							"text" : "Neyse, yine çenem düştü. Al sana şema. Lazım olacak, biliyorum."
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "hubert_q05_03_09",
-							"text" : "Well go on! Show them clankers what for!"
+							"text" : "Hadi bakalım! Göster tenekelere gününü!"
 						}
 					],
 					"name" : "Return",

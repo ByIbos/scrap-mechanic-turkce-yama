@@ -12,7 +12,7 @@
 						{
 							"duration" : 3.0,
 							"sound" : "hubert_q19_09_01",
-							"text" : "Don’t let him get us!"
+							"text" : "Bizi yakalamasına izin verme!"
 						}
 					],
 					"name" : "hubert_dbf_fight_01",
@@ -26,7 +26,7 @@
 						{
 							"duration" : 3.0,
 							"sound" : "hubert_q19_09_02",
-							"text" : "Thunderation, it’s gettin’ closer!"
+							"text" : "Vay anasına, yaklaşıyor!"
 						}
 					],
 					"name" : "hubert_dbf_fight_02",
@@ -40,7 +40,7 @@
 						{
 							"duration" : 3.0,
 							"sound" : "hubert_q19_09_03",
-							"text" : "Oooooh, I felt that one!"
+							"text" : "Oooof, bunu hissettim!"
 						}
 					],
 					"name" : "hubert_dbf_fight_03",
@@ -54,7 +54,7 @@
 						{
 							"duration" : 3.0,
 							"sound" : "hubert_q19_09_04",
-							"text" : "Don’t let it get us!"
+							"text" : "Bizi yakalamasına izin verme!"
 						}
 					],
 					"name" : "hubert_dbf_fight_04",
@@ -68,7 +68,7 @@
 						{
 							"duration" : 3.0,
 							"sound" : "hubert_q19_09_05",
-							"text" : "Watch out, Mechanic!"
+							"text" : "Dikkat et Tamirci!"
 						}
 					],
 					"name" : "hubert_dbf_fight_05",
@@ -82,7 +82,7 @@
 						{
 							"duration" : 3.0,
 							"sound" : "hubert_q19_10_01",
-							"text" : "Hit it before it gets up!"
+							"text" : "Kalkmadan vur!"
 						}
 					],
 					"name" : "hubert_dbf_down_01",
@@ -96,7 +96,7 @@
 						{
 							"duration" : 3.0,
 							"sound" : "hubert_q19_10_02",
-							"text" : "Quick! Hit it with your wrench!"
+							"text" : "Çabuk! İngiliz anahtarınla vur!"
 						}
 					],
 					"name" : "hubert_dbf_down_02",
@@ -110,7 +110,7 @@
 						{
 							"duration" : 3.0,
 							"sound" : "hubert_q19_10_03",
-							"text" : "That part’s blinking. Smash it!"
+							"text" : "Şu parça yanıp sönüyor. Parçala!"
 						}
 					],
 					"name" : "hubert_dbf_down_03",
@@ -124,7 +124,7 @@
 						{
 							"duration" : 3.0,
 							"sound" : "hubert_q19_10_04",
-							"text" : "Thunderation, it’s still movin’. Hit it again!"
+							"text" : "Vay be, hâlâ hareket ediyor. Bir daha vur!"
 						}
 					],
 					"name" : "hubert_dbf_down_04",
@@ -138,7 +138,7 @@
 						{
 							"duration" : 3.0,
 							"sound" : "hubert_q19_11_01",
-							"text" : "You got it. Now RUUUUN!"
+							"text" : "Hallettin. Şimdi KAAAAÇ!"
 						}
 					],
 					"name" : "hubert_dbf_transition_01",
@@ -152,7 +152,7 @@
 						{
 							"duration" : 3.0,
 							"sound" : "hubert_q19_11_02",
-							"text" : "Oh no, it’s getting up again."
+							"text" : "Ah hayır, yine kalkıyor."
 						}
 					],
 					"name" : "hubert_dbf_transition_02",
@@ -166,7 +166,7 @@
 						{
 							"duration" : 3.0,
 							"sound" : "hubert_q19_11_03",
-							"text" : "Don’t let it catch me, don’t let it catch me!"
+							"text" : "Beni yakalamasına izin verme, beni yakalamasına izin verme!"
 						}
 					],
 					"name" : "hubert_dbf_transition_03",
@@ -180,7 +180,7 @@
 						{
 							"duration" : 3.0,
 							"sound" : "hubert_q19_11_04",
-							"text" : "No no no, get away, get away!"
+							"text" : "Yok yok yok, çekil, çekil!"
 						}
 					],
 					"name" : "hubert_dbf_transition_04",
@@ -194,7 +194,7 @@
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_q19_09_06",
-							"text" : "Smash that clanker’s head!"
+							"text" : "Parçala şu tenekenin kafasını!"
 						}
 					],
 					"name" : "lorenzo_dbf_fight_01",
@@ -208,7 +208,7 @@
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_q19_09_07",
-							"text" : "The bigger they are, the harder they fall!"
+							"text" : "Ne kadar büyükse o kadar sert düşer!"
 						}
 					],
 					"name" : "lorenzo_dbf_fight_02",
@@ -222,7 +222,7 @@
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_q19_09_08",
-							"text" : "Oh yeah, hotshot. You show it who’s boss!"
+							"text" : "Oh be kaptan. Göster ona patron kimmiş!"
 						}
 					],
 					"name" : "lorenzo_dbf_fight_03",
@@ -236,7 +236,7 @@
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_q19_09_09",
-							"text" : "Yeeeeah! Get some!"
+							"text" : "Eveeeet! Ver gitsin!"
 						}
 					],
 					"name" : "lorenzo_dbf_fight_04",
@@ -250,7 +250,7 @@
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_q19_09_10",
-							"text" : "Suffering sprockets, I felt that one!"
+							"text" : "Amanın, bunu ben bile hissettim!"
 						}
 					],
 					"name" : "lorenzo_dbf_fight_05",
@@ -264,7 +264,7 @@
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_q19_10_05",
-							"text" : "Bash its visor in!"
+							"text" : "Vizörünü ez!"
 						}
 					],
 					"name" : "lorenzo_dbf_down_01",
@@ -278,7 +278,7 @@
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_q19_10_06",
-							"text" : "It’s down, hotshot! Now finish it off!"
+							"text" : "Yere serildi kaptan! Şimdi işini bitir!"
 						}
 					],
 					"name" : "lorenzo_dbf_down_02",
@@ -292,7 +292,7 @@
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_q19_10_07",
-							"text" : "Scrap that clanker, hotshot!"
+							"text" : "Hurdaya çevir şu tenekeyi kaptan!"
 						}
 					],
 					"name" : "lorenzo_dbf_down_03",
@@ -306,7 +306,7 @@
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_q19_10_08",
-							"text" : "Bash it up. Bash it up!"
+							"text" : "Vur parçala. Vur parçala!"
 						}
 					],
 					"name" : "lorenzo_dbf_down_04",
@@ -320,7 +320,7 @@
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_q19_11_05",
-							"text" : "Lets dump this clanker!"
+							"text" : "Hadi atalım şu tenekeyi!"
 						}
 					],
 					"name" : "lorenzo_dbf_transition_01",
@@ -334,7 +334,7 @@
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_q19_11_06",
-							"text" : "That’s it, I’m cutting it off!"
+							"text" : "Yeter artık, kesiyorum bunu!"
 						}
 					],
 					"name" : "lorenzo_dbf_transition_02",
@@ -348,7 +348,7 @@
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_q19_11_07",
-							"text" : "So long, you evil little robot."
+							"text" : "Elveda, seni şeytani küçük robot."
 						}
 					],
 					"name" : "lorenzo_dbf_transition_03",
@@ -362,7 +362,7 @@
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_q19_11_08",
-							"text" : "Catch you on the scrap heap!"
+							"text" : "Hurda yığınında görüşürüz!"
 						}
 					],
 					"name" : "lorenzo_dbf_transition_04",
@@ -376,12 +376,12 @@
 						{
 							"duration" : 3.0,
 							"sound" : "phae_q19_09_01",
-							"text" : "Get your greasy drill away from our dynamo!"
+							"text" : "Çek şu yağlı matkabını dinamomuzun üstünden!"
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "phae_q19_09_02",
-							"text" : "We ain’t done yet."
+							"text" : "Daha bitmedi."
 						}
 					],
 					"name" : "phae_dbf_cutscene_01",
@@ -395,7 +395,7 @@
 						{
 							"duration" : 3.0,
 							"sound" : "phae_q19_09_03",
-							"text" : "What are you waiting for? Smoke that clanker!"
+							"text" : "Ne bekliyorsun? Tüttür şu tenekeyi!"
 						}
 					],
 					"name" : "phae_dbf_cutscene_02",
@@ -409,7 +409,7 @@
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_q19_12_01",
-							"text" : "Loooook Ouuut!"
+							"text" : "Diiiikkaaaat!"
 						}
 					],
 					"name" : "lorenzo_dbf_cutscene_01",

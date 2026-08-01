@@ -11,47 +11,47 @@
 						{
 							"duration" : 5.0,
 							"sound" : "hubert_q10_01_01",
-							"text" : "So, fire's out. Eventually. 'Cept the bots had gotten to it already."
+							"text" : "Neyse, yangın söndü. Sonunda. Ama botlar çoktan işini bitirmişti."
 						},
 						{
 							"duration" : 5.0,
 							"sound" : "hubert_q10_01_02",
-							"text" : "Augh, I can't stand to look at it. You'd done such a good job of it too."
+							"text" : "Ah, bakmaya bile yüreğim el vermiyor. Hem de ne güzel yapmıştın."
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "hubert_q10_01_03",
-							"text" : "Kinda place I called home."
+							"text" : "Ev dediğim yerdi burası."
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "hubert_q10_01_04",
-							"text" : "Now it's just ashes."
+							"text" : "Şimdi kül olmuş."
 						},
 						{
 							"duration" : 5.0,
 							"sound" : "hubert_q10_01_05",
-							"text" : "Why if I knew how, I'd build it back up and make it clanker-proof, yes sir."
+							"text" : "Bilsem tekrar dikerdim, hem de tenekelerin sökemeyeceği gibi, valla."
 						},
 						{
 							"duration" : 5.0,
 							"sound" : "hubert_q10_01_06",
-							"text" : "Put some 'crete round that frame to hold it up, maybe add a tennis court."
+							"text" : "İskeletin etrafına biraz beton dökerdim, belki bir de tenis kortu eklerdim."
 						},
 						{
 							"duration" : 5.0,
 							"sound" : "hubert_q10_01_07",
-							"text" : "But what do I know? I'm just some ole tiller. Ain't no builder. Not like you."
+							"text" : "Ama ben ne anlarım? Yaşlı bir çiftçiyim işte. İnşaatçı değilim. Senin gibi değilim."
 						},
 						{
 							"duration" : 5.0,
 							"sound" : "hubert_q10_01_08",
-							"text" : "Say, I hate to ask you this but…could you put the tower back together? It'd mean a lot."
+							"text" : "Bak, sormaya utanıyorum ama... kuleyi tekrar yapabilir misin? Benim için çok şey ifade eder."
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "hubert_q10_01_09",
-							"text" : "I managed to save a little something special that I kept from the others. I bet you’re gonna like it…"
+							"text" : "Diğerlerinden sakladığım özel bir şeyi kurtarmayı başardım. Bahse girerim hoşuna gidecek..."
 						}
 					],
 					"name" : "Start",
@@ -64,23 +64,23 @@
 						{
 							"duration" : 4.0,
 							"sound" : "hubert_q10_02_01",
-							"text" : "Would you look. At. That! What a beauty! Sturdy too!"
+							"text" : "Şuna. Bir. Bak! Ne güzellik ama! Sapasağlam da!"
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "hubert_q10_02_02",
-							"text" : "Aw I knew I could count on you."
+							"text" : "Sana güvenebileceğimi biliyordum."
 						},
 						{
 							"duration" : 6.0,
 							"sound" : "hubert_q10_02_03",
-							"text" : "Look at that! Them clankers gonna huff and puff but they ain’t never blowing this place down!"
+							"text" : "Şuna bak! Tenekeler üfleyip püfleseler de burayı bir daha yıkamazlar!"
 						},
 						{
 							"callback" : "cl_e_onFinishQuest",
 							"duration" : 3.0,
 							"sound" : "hubert_q10_02_04",
-							"text" : "Here you go, you earned this."
+							"text" : "Al bakalım, bunu hak ettin."
 						}
 					],
 					"name" : "RecieveReward",

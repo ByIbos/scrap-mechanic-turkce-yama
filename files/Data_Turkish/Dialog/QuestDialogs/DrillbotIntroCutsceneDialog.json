@@ -12,7 +12,7 @@
 						{
 							"duration" : 3.0,
 							"sound" : "hubert_q19_08_01",
-							"text" : "Shiver my shallots, look at that thing!"
+							"text" : "Amanın, şu şeye bak!"
 						}
 					],
 					"name" : "hubert_dbi_01",
@@ -26,7 +26,7 @@
 						{
 							"duration" : 4.0,
 							"sound" : "hubert_q19_08_02",
-							"text" : "Oh no no no no, get us outta here!"
+							"text" : "Yok yok yok yok, çıkarın bizi buradan!"
 						}
 					],
 					"name" : "hubert_dbi_02",
@@ -40,7 +40,7 @@
 						{
 							"duration" : 4.0,
 							"sound" : "hubert_q19_08_03",
-							"text" : "Get us out, get us out, get us out!"
+							"text" : "Çıkarın bizi, çıkarın bizi, çıkarın bizi!"
 						}
 					],
 					"name" : "hubert_dbi_03",
@@ -54,12 +54,12 @@
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_q19_08_04",
-							"text" : "Rack my wrenches, it’s huge."
+							"text" : "Vay anahtarlarıma, kocaman."
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "lorenzo_q19_08_05",
-							"text" : "Kinda thing could move a planet."
+							"text" : "Bu şey gezegen yerinden oynatır."
 						}
 					],
 					"name" : "lorenzo_dbi_01",
@@ -73,7 +73,7 @@
 						{
 							"duration" : 4.0,
 							"sound" : "lorenzo_q19_08_06",
-							"text" : "We’re gettin’ outta here, hotshot! Pronto!"
+							"text" : "Buradan gidiyoruz kaptan! Derhâl!"
 						}
 					],
 					"name" : "lorenzo_dbi_02",

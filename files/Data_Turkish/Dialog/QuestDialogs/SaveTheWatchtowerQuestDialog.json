@@ -11,47 +11,47 @@
 						{
 							"duration" : 4.0,
 							"sound" : "hubert_q09_01_01",
-							"text" : "Hello? Mechanic? Thunderation, am I glad you picked up!"
+							"text" : "Alo? Tamirci? Vay be, açtığına ne kadar sevindim bilemezsin!"
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "hubert_q09_01_02",
-							"text" : "You gotta get here right away!"
+							"text" : "Hemen buraya gelmen lazım!"
 						},
 						{
 							"duration" : 7.0,
 							"sound" : "hubert_q09_01_03",
-							"text" : "There's a whole posse of clankers that's got me pinned down. Rolled out after the Warehouse blew up!"
+							"text" : "Bir sürü teneke beni burada kıstırdı. Depo havaya uçtuktan sonra üşüştüler!"
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "hubert_q09_01_04",
-							"text" : "That wasn't you, was it? I never seen them this mean before!"
+							"text" : "O sen değildin, değil mi? Bunları hiç bu kadar azgın görmemiştim!"
 						},
 						{
 							"duration" : 5.0,
 							"sound" : "hubert_q09_01_05",
-							"text" : "Barely had time to haul my butt outta there before they put the whole thing to the torch."
+							"text" : "Her tarafı ateşe vermeden kendimi zar zor dışarı attım."
 						},
 						{
 							"duration" : 7.0,
 							"sound" : "hubert_q09_01_06",
-							"text" : "I hadda hide in some bushes till they was gone. You gotta give me a hand before the fire spreads or things are gonna turn nasty."
+							"text" : "Onlar gidene kadar çalıların arasına saklandım. Yangın büyümeden bana el atman lazım, yoksa işler sarpa saracak."
 						},
 						{
 							"duration" : 7.0,
 							"sound" : "hubert_q09_01_07",
-							"text" : "Found somethin’ I can use to put the fire out, I just…I can’t figure out how to use the dang thing!"
+							"text" : "Yangını söndürmek için bir şey buldum ama... şu lanet şeyi nasıl kullanacağımı bir türlü çözemedim!"
 						},
 						{
 							"duration" : 4.0,
 							"sound" : "hubert_q09_01_08",
-							"text" : "Please, Mechanic. You coming? I think we could still-"
+							"text" : "Lütfen Tamirci. Geliyor musun? Bence hâlâ-"
 						},
 						{
 							"duration" : 3.0,
 							"sound" : "hubert_q09_01_09",
-							"text" : "Nevermind. Just get over here, quick as you can."
+							"text" : "Boş ver. Sen elini çabuk tut da buraya gel yeter."
 						}
 					],
 					"name" : "Start",
@@ -64,7 +64,7 @@
 						{
 							"duration" : 4.0,
 							"sound" : "hubert_q09_02_01",
-							"text" : "Well don't just gawk at it! Put the fire out!"
+							"text" : "Öyle bakıp durma! Söndür şu yangını!"
 						}
 					],
 					"name" : "HelpFire",
