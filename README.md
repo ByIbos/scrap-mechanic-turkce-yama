@@ -34,8 +34,8 @@ local files**.
 
 ## Uninstall
 
-Run **`uninstall.bat`** — it restores the originals that `install.bat` saved to
-`backup\`.
+Run **`uninstall.bat`** — it deletes the `Turkish` folders the installer created
+and puts back the `languages.json` saved in `backup\`.
 
 If you no longer have that folder, use Steam instead:
 
@@ -58,7 +58,7 @@ Steam replaces every modified file. Saved worlds and blueprints are untouched.
 ## Requirements
 
 - Windows 7 or newer
-- Scrap Mechanic (any language setting)
+- Scrap Mechanic, with its in-game language set to **Türkçe** after installing
 
 ## Compatibility
 
@@ -72,23 +72,26 @@ just run `install.bat` again.
 
 ## How it works
 
-The game picks its language folder based on your Steam language setting. Rather
-than depending on that, the patch writes the same Turkish content into three
-folders — `Turkish`, `English` and `Polish` — so the game shows Turkish no
-matter how Steam is configured:
+The translation goes into a `Turkish` folder, which the game does not ship —
+`languages.json` maps the `turkish` locale to `English` out of the box:
 
 ```
-Data\Gui\Language\{Turkish,English,Polish}\
-Survival\Gui\Language\{Turkish,English,Polish}\
-ChallengeData\Gui\Language\{Turkish,English,Polish}\
+Data\Gui\Language\Turkish\
+Survival\Gui\Language\Turkish\
+ChallengeData\Gui\Language\Turkish\
 ```
 
-It also updates two files:
+One shipped file is edited, `Data\Gui\Language\languages.json`, so that the
+`turkish` locale points at the new folder. Pick **Türkçe** in the game's
+language setting afterwards.
 
-- `Data\Gui\Language\languages.json` — maps Steam's `turkish` locale to the
-  `Turkish` folder instead of `English`
-- `Data\Gui\Fonts\ManualFontDataInput.xml` — widens the font atlas character
-  range so Turkish glyphs (Ç Ğ İ Ö Ş Ü) are rendered
+**Nothing else the game ships may be touched.** The client checksums its own
+data files against the host's when you join a multiplayer world, and a single
+modified file throws `InvalidChecksumException` and drops you back to the menu.
+Single player keeps working, so a bad install looks fine until a friend invites
+you. That rules out two things earlier versions of this patch did: copying the
+translation over the `English` and `Polish` folders, and adding the native
+Turkish menu label to `Data\Gui\Fonts\ManualFontDataInput.xml`.
 
 If you are curious about why a naive file copy is *not* enough, read
 [docs/TECHNICAL.md](docs/TECHNICAL.md). It documents four non-obvious traps in
@@ -104,7 +107,7 @@ your changes appear to do nothing.
 | Nothing changed in game | The game is still running an older session, or file timestamps were preserved | Fully close the game and run `install.bat` again |
 | Garbled letters (`PARÃ‡ALAR`, `SÄ°L`) | A `.txt` file lost its UTF-8 BOM | Reinstall — the shipped files have the BOM |
 | Raw tag shown, e.g. `#{PART_FILTER_PARTS}` | `InterfaceTags.txt` did not copy | Reinstall |
-| `InvalidChecksumException` on world load | The `Cache` folder was deleted by hand | Verify game files through Steam |
+| `InvalidChecksumException` when joining a friend's world | A file the game ships was modified — usually an old install that wrote into `English`/`Polish`, or a hand-deleted `Cache` folder | Verify game files through Steam, then run `install.bat` again |
 | Game crashes when picking Turkish in the language list | Partial install — `languages.json` present without its tags | Reinstall |
 
 If none of these fit, open an issue and include the newest file from the

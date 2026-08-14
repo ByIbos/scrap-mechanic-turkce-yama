@@ -9,9 +9,17 @@ $ErrorActionPreference = 'Stop'
 $Root  = Split-Path -Parent (Split-Path -Parent $MyInvocation.MyCommand.Path)
 $Files = Join-Path $Root 'files'
 
-# Same content is written to all three folders so the patch works no matter
-# which language Steam is set to.
-$TargetLanguages = @('Turkish', 'English', 'Polish')
+<#
+    Only the Turkish folder is written to. It does not ship with the game, so
+    nothing the game checksums is touched.
+
+    Writing into English (or Polish, or any shipped folder) makes the game
+    throw InvalidChecksumException and drop you out of a friend's world the
+    moment you join it - the client verifies its own data files against the
+    host's. Single player looks fine, so the damage only shows up in
+    multiplayer. Do not add shipped language folders back to this list.
+#>
+$TargetLanguages = @('Turkish')
 
 $Copies = @(
     @{ Source = 'Data_Turkish';      Target = 'Data\Gui\Language' },
@@ -81,31 +89,25 @@ function Reset-Timestamps($path) {
     return $count
 }
 
+<#
+    languages.json is the only shipped file the patch overwrites, so it is the
+    only one worth backing up. The language folders are left alone.
+#>
 function Backup-Original($game) {
     $backup = Join-Path $Root 'backup'
-    if (Test-Path $backup) {
-        Write-Warn 'Backup already exists, skipping.'
-        return
-    }
     New-Item -ItemType Directory -Path $backup -Force | Out-Null
 
-    foreach ($c in $Copies) {
-        $langRoot = Join-Path $game $c.Target
-        if (-not (Test-Path $langRoot)) { continue }
-        foreach ($lang in $TargetLanguages) {
-            $src = Join-Path $langRoot $lang
-            if (Test-Path $src) {
-                $dst = Join-Path $backup ($c.Target.Replace('\', '_') + "\$lang")
-                New-Item -ItemType Directory -Path (Split-Path $dst) -Force | Out-Null
-                Copy-Item $src -Destination $dst -Recurse -Force
-            }
-        }
+    $dst = Join-Path $backup 'languages.json'
+    if (Test-Path $dst) {
+        Write-Warn 'languages.json backup already exists, keeping it.'
+        return
     }
-    foreach ($extra in @('Data\Gui\Language\languages.json', 'Data\Gui\Fonts\ManualFontDataInput.xml')) {
-        $src = Join-Path $game $extra
-        if (Test-Path $src) { Copy-Item $src -Destination (Join-Path $backup (Split-Path $extra -Leaf)) -Force }
+
+    $src = Join-Path $game 'Data\Gui\Language\languages.json'
+    if (Test-Path $src) {
+        Copy-Item $src -Destination $dst -Force
+        Write-Ok 'languages.json backed up to backup\'
     }
-    Write-Ok 'Original files backed up to backup\'
 }
 
 function Install-Patch($game) {
@@ -136,14 +138,13 @@ function Install-Patch($game) {
         Write-Ok 'languages.json  -> turkish mapped to Turkish folder'
     }
 
-    # Widens the font atlas character range so Turkish glyphs are rendered.
-    $lf = Join-Path $Files 'ManualFontDataInput.xml'
-    if (Test-Path $lf) {
-        $dst = Join-Path $game 'Data\Gui\Fonts\ManualFontDataInput.xml'
-        Copy-Item $lf -Destination $dst -Force
-        (Get-Item $dst).LastWriteTime = Get-Date
-        Write-Ok 'ManualFontDataInput.xml -> font character range widened'
-    }
+    <#
+        ManualFontDataInput.xml is deliberately not installed. Adding the
+        native Turkish menu label to it is cosmetic, and the game checksums
+        that file - patching it kicks you out of multiplayer worlds. The
+        in-game text does not need it; the font cache is built from the
+        language files themselves.
+    #>
 
     return $written
 }

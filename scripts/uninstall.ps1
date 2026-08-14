@@ -9,11 +9,15 @@ $ErrorActionPreference = 'Stop'
 $Root   = Split-Path -Parent (Split-Path -Parent $MyInvocation.MyCommand.Path)
 $Backup = Join-Path $Root 'backup'
 
-$TargetLanguages = @('Turkish', 'English', 'Polish')
+<#
+    The installer only creates the Turkish folders, which the game does not
+    ship, so uninstalling is a delete plus putting languages.json back.
+#>
+$TargetLanguages = @('Turkish')
 $Copies = @(
-    @{ Backup = 'Data_Gui_Language';          Target = 'Data\Gui\Language' },
-    @{ Backup = 'Survival_Gui_Language';      Target = 'Survival\Gui\Language' },
-    @{ Backup = 'ChallengeData_Gui_Language'; Target = 'ChallengeData\Gui\Language' }
+    @{ Target = 'Data\Gui\Language' },
+    @{ Target = 'Survival\Gui\Language' },
+    @{ Target = 'ChallengeData\Gui\Language' }
 )
 
 function Write-Ok($t)   { Write-Host "  $t" -ForegroundColor Green }
@@ -70,32 +74,25 @@ Write-Host 'Restoring...' -ForegroundColor Cyan
 $restored = 0
 foreach ($c in $Copies) {
     foreach ($lang in $TargetLanguages) {
-        $src = Join-Path $Backup "$($c.Backup)\$lang"
-        if (-not (Test-Path $src)) { continue }
         $dst = Join-Path $game "$($c.Target)\$lang"
-        if (Test-Path $dst) { Remove-Item $dst -Recurse -Force }
-        Copy-Item $src -Destination $dst -Recurse -Force
-        foreach ($f in (Get-ChildItem $dst -Recurse -File)) { $f.LastWriteTime = Get-Date }
+        if (-not (Test-Path $dst)) { continue }
+        Remove-Item $dst -Recurse -Force
         $restored++
     }
     Write-Ok "$($c.Target)"
 }
 
-foreach ($pair in @(
-    @{ File = 'languages.json';          Target = 'Data\Gui\Language\languages.json' },
-    @{ File = 'ManualFontDataInput.xml'; Target = 'Data\Gui\Fonts\ManualFontDataInput.xml' })) {
-    $src = Join-Path $Backup $pair.File
-    if (Test-Path $src) {
-        $dst = Join-Path $game $pair.Target
-        Copy-Item $src -Destination $dst -Force
-        (Get-Item $dst).LastWriteTime = Get-Date
-        Write-Ok $pair.File
-    }
+$src = Join-Path $Backup 'languages.json'
+if (Test-Path $src) {
+    $dst = Join-Path $game 'Data\Gui\Language\languages.json'
+    Copy-Item $src -Destination $dst -Force
+    (Get-Item $dst).LastWriteTime = Get-Date
+    Write-Ok 'languages.json'
 }
 
 Write-Host ''
 Write-Host '============================================================' -ForegroundColor Green
-Write-Host "  Done - $restored language folders restored" -ForegroundColor Green
+Write-Host "  Done - $restored Turkish folders removed" -ForegroundColor Green
 Write-Host '============================================================' -ForegroundColor Green
 Write-Host ''
 Write-Host '  If anything still looks wrong, verify the game files'
